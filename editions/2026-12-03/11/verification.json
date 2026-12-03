@@ -1,0 +1,103 @@
+{
+  "identifier": "ACR-OV-11",
+  "issue_record": "https://kirtusj.github.io/scarlett/records/acr-ov-11/",
+  "browser_edition": "https://kirtusj.github.io/scarlett/editions/11/read/acr/",
+  "browser_sha256": "a3b46946622c65478efa4b77daebe1537498002ee8dfe3af56159bc5fa529fa9",
+  "pdfs": {
+    "acr": {
+      "sha256": "8c61eb314788ba4930b2ce1497c7517a66f407a31f772434733679d71c0f21a0",
+      "pages": 9,
+      "errors": [],
+      "p3_body_footer_gap_pt": 31.75,
+      "structure": {
+        "bookmarks": 29,
+        "toc_rows": 8,
+        "named_links": 41,
+        "all_links": 41,
+        "leaf_images_with_alt": 1,
+        "scoped_headers": 19
+      },
+      "plate": {
+        "archival_file": "acr-splash.pdf",
+        "sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501",
+        "native_content_identical": true
+      },
+      "evidence": {
+        "whole_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "clipped_control_omits": "D1",
+        "example_authority_checked": true,
+        "appendix_rows_and_scope_checked": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1
+      },
+      "treatment_body_parity": true
+    },
+    "acr-relief": {
+      "sha256": "29e8c80c65a435a46bc13bcb6c641b99bd264e00cd583dc5697209ced1ceb612",
+      "pages": 9,
+      "errors": [],
+      "p3_body_footer_gap_pt": 31.75,
+      "structure": {
+        "bookmarks": 29,
+        "toc_rows": 8,
+        "named_links": 41,
+        "all_links": 41,
+        "leaf_images_with_alt": 1,
+        "scoped_headers": 19
+      },
+      "plate": {
+        "archival_file": "acr-cover-relief.png",
+        "sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+        "native_content_identical": true
+      },
+      "evidence": {
+        "whole_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "clipped_control_omits": "D1",
+        "example_authority_checked": true,
+        "appendix_rows_and_scope_checked": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1,
+        "max_neutral_channel_spread": 0
+      },
+      "treatment_body_parity": true
+    }
+  },
+  "package": [
+    {
+      "path": "acr-relief.html",
+      "sha256": "9f678f56e8868836e23b9c9f20bc7338d0ee3a7f736b642db4b62c2e1a557db2",
+      "bytes": 205022
+    },
+    {
+      "path": "acr-relief.pdf",
+      "sha256": "29e8c80c65a435a46bc13bcb6c641b99bd264e00cd583dc5697209ced1ceb612",
+      "bytes": 340920
+    },
+    {
+      "path": "acr.html",
+      "sha256": "622216fc19394c86f76ebfdc6654f4d5403f76063c8e34cf9e7d3ca2fd85151e",
+      "bytes": 82336
+    },
+    {
+      "path": "acr.pdf",
+      "sha256": "8c61eb314788ba4930b2ce1497c7517a66f407a31f772434733679d71c0f21a0",
+      "bytes": 220507
+    }
+  ]
+}
