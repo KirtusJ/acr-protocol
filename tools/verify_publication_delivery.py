@@ -122,7 +122,7 @@ def main():
     verify_case_material(checks["west_hall_exhibits"]["downloads"],
                          {case_dir + name for name in ("pm-2-placements.csv", "ir-7-checks.csv")})
     verify_case_material(checks["west_hall_exercise"]["downloads"],
-                         {exercise_dir + name for name in ("index.html", "worksheet.html", "wh-01.txt", "wh-02.txt", "wh-03.txt")})
+                         {exercise_dir + name for name in ("index.html", "worksheet.html", "wh-01.txt", "wh-02.txt", "wh-03.txt", "wh-03-worked-assessment.json")})
 
 
 if __name__ == "__main__":

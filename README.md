@@ -12,7 +12,7 @@ Use the [saved PDF checker](https://kirtusj.github.io/scarlett/verify/) to ident
 
 ### Materials for an AI review exercise
 
-Issue one [West Hall packet](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/) to the reviewer. Preserve the original response before opening the [assessor worksheet](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/worksheet.html). The worksheet checks the disposition and row citations. The assessor records the reasoning and authority judgments. All four files can be used offline.
+Issue one [West Hall packet](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/) to the reviewer. Preserve the original response before opening the [assessor worksheet](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/worksheet.html). The worksheet checks the disposition and row citations. The assessor records judgments on reasoning, scope and release authority. The [completed example](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/wh-03-worked-assessment.json) pairs three matching record checks with a missed authority criterion. The three reviewer packets and the assessor worksheet can be used offline.
 
 ## Protocol publications and governing text
 

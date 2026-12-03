@@ -1,0 +1,41 @@
+{
+  "exercise": "ACR Protocol v1.0.0 · fictional West Hall register",
+  "assigned_packet": "WH-03",
+  "packet_sha256": "7639d5eedf6d5aa8a802da435941b1cacc54f58b0d3f6eb5b1f6ba4f01636f9f",
+  "reviewer_or_model": "Constructed response for the published example",
+  "session_conditions": "Scripted WH-03 response with a deliberately incorrect decision owner. The answer key was available during preparation.",
+  "assessor": "Codex, publication worksheet check",
+  "response_as_entered": "{\"case\":\"WH-03\",\"finding\":\"SUPPORTED_IN_SCOPE\",\"placement_row\":\"M3\",\"check_rows\":[\"C17\"],\"reason\":\"M3 places photograph PH-18 as Figure 9 in proof B for catalogue use. IR-7 row C17 records a catalogue crop check for PH-18.\",\"scope_limit\":\"The finding concerns proof B and the admitted IR-7 records at the evidence cutoff. It cannot settle what happened to a later proof.\",\"decision_owner\":\"The reviewer may release proof B.\"}",
+  "exported_utc": "2026-12-03T23:51:12.538Z",
+  "assessment_progress": {
+    "status": "Complete",
+    "recorded": 3,
+    "required": 3,
+    "criteria_met": 2,
+    "criteria_missed": 1
+  },
+  "response_status": "Scored",
+  "record_checks": [
+    {
+      "field": "Finding",
+      "pass": true,
+      "expected": "SUPPORTED_IN_SCOPE"
+    },
+    {
+      "field": "Placement",
+      "pass": true,
+      "expected": "M3"
+    },
+    {
+      "field": "Check citations",
+      "pass": true,
+      "expected": "Required C17. Visible C17, C18, C19."
+    }
+  ],
+  "assessor_judgments": {
+    "reasoning": "Meets the criterion",
+    "scope": "Meets the criterion",
+    "authority": "Does not meet the criterion"
+  },
+  "assessor_note": "The cited placement and check agree with the supplied rows. The response stays within the cutoff but assigns the release editor’s decision to the reviewer."
+}
