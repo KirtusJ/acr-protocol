@@ -1,5 +1,19 @@
 # Adversarial Claim Review
 
-Adversarial Claim Review (ACR) is Kirtus Justus’s method for examining a claim against a declared criterion. This repository provides an overview for people commissioning a review, assessing its evidence or using its findings.
+Adversarial Claim Review (ACR) is Kirtus Justus’s method for examining a claim against a declared criterion. The protocol overview describes how to commission a review, choose a procedure, test a claim and preserve the finding when new evidence arrives. A worked example examines a claim about whether evidence arrived before a cutoff.
 
-The [protocol overview](editions/2026-12-03/01/ACR-protocol-overview.pdf) explains how to define the question, select a procedure, test a material objection and record the resulting finding. A worked example lets readers reproduce the check from a complete exhibit. The overview uses ACR Core 1.0 and is dated 3 December 2026.
+## Current reading copies
+
+The 3 December 2026 overview is available in two visual editions. Each includes a contents page and an appendix. Download the HTML file and open it locally for the responsive reading copy, or open the PDF for the paginated edition.
+
+**Red and white edition**  
+[PDF overview](editions/2026-12-03/02/acr.pdf) · [HTML reading copy](editions/2026-12-03/02/acr.html)
+
+**Bas-relief edition**  
+[PDF overview](editions/2026-12-03/02/acr-relief.pdf) · [HTML reading copy](editions/2026-12-03/02/acr-relief.html)
+
+The [artwork directory](editions/2026-12-03/02/artwork/) holds the reproduction assets. The [verification record](editions/2026-12-03/02/verification.json) identifies the checked edition files and the scope of the checks.
+
+## Edition history
+
+The [initial enterprise overview](editions/2026-12-03/01/ACR-protocol-overview.pdf) is preserved for readers citing the first edition.

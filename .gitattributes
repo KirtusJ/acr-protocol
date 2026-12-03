@@ -1,1 +1,4 @@
 *.pdf binary
+*.png binary
+*.html -text
+*.json -text
