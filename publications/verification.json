@@ -1,7 +1,7 @@
 {
-  "scope": "Offline collection integrity, online publication status, website footers and the square Scarlett portrait.",
+  "scope": "Identification of cited PDFs, direct file verification and access to applicable publication notices.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-03T23:32:13.652875+00:00",
+  "checked_utc": "2026-12-03T23:42:39.235588+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,8 +11,8 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 55283980,
-        "sha256": "054c43046b389d872b6b872d89c704bf67319322e19f6225f151373dcb700ef6",
+        "bytes": 55284760,
+        "sha256": "a79c9cb901c173d987fdab2ce6299657b94d4b4808e798753cd9550f321b66c1",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527,
@@ -20,8 +20,8 @@
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 30815137,
-        "sha256": "209b6aef135573ae6964c73b95441b4d570fdf6ec6468ab35dfe23e66fb7bc25",
+        "bytes": 30816111,
+        "sha256": "d374deb9ec9a4f0674ad5c0d69458db7bd051fd6f2ad0939d34e96ab1ea08bfb",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527,
@@ -202,14 +202,14 @@
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "51e23c7f5f93ff503fd5f85d65df867d40d30cf921abaffe8b7035d067160920",
+      "sha256": "c7966a209555590be2487e21ff98b297e18beededd0d7a82d91dee241bec8c9d",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "a6b8d00c5070a8ed022de45b610f120fe0202a62238095648ca4b4223257f7c0",
+      "sha256": "b8deeed51898d4410bf40e30ee69671b018729e3b3a14ab23ab15da8d5702643",
       "pages": 10
     },
     {
@@ -314,14 +314,14 @@
       "path": "/scarlett/publications/scarlett/brand/colour.pdf",
       "name": "scarlett-brand-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "63275da33cce9574279a4e17296bcb88a1656480da674f789da5791551eda7f0",
+      "sha256": "d25ae01d607542e1aa4ba0dfbfe22dba23e13a4a7c114a3e12c6b3c8bd71cc55",
       "pages": 7
     },
     {
       "path": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "name": "scarlett-brand-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "db09e9aaea4c65a76fd739bd5d7181011e7cfc6b5047a966a6c56ce9df4ab322",
+      "sha256": "4012e14e73c7df1593d121d28c9e510e0cd87f6378356efa2d5aebdaa65a488f",
       "pages": 7
     }
   ],
@@ -338,11 +338,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 398,
+    "registered_saved_copies": 402,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 449,
+    "html_pages_checked": 453,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -592,7 +592,7 @@
       "Statistics"
     ],
     "notice_census": {
-      "registered_file_identities": 398,
+      "registered_file_identities": 402,
       "current": 42,
       "files_with_one_or_more_indexed_notices": 272,
       "assignments_by_notice": {
@@ -641,10 +641,10 @@
     ],
     "other_current_pdfs_preserved_by_digest": 38,
     "prior_overview_records": [
-      "records/deposit/e3d186aab1223940386c14138f04913449d8c588dffc678b39ef542edbbae2df/",
-      "records/deposit/0db38d04aaca6cec4ec4f95b328ef890690311070c30cfbd7a207eeed7e2106f/",
-      "records/deposit/7fb925f7e5c66a690a1bb2374d30a2385105cca07ff79fd328259b28ad307f55/",
-      "records/deposit/57715af3e6fd79c3b18303c30d35a02650e119f168aad493c6114ebf9d2f9659/"
+      "records/deposit/51e23c7f5f93ff503fd5f85d65df867d40d30cf921abaffe8b7035d067160920/",
+      "records/deposit/a6b8d00c5070a8ed022de45b610f120fe0202a62238095648ca4b4223257f7c0/",
+      "records/deposit/63275da33cce9574279a4e17296bcb88a1656480da674f789da5791551eda7f0/",
+      "records/deposit/db09e9aaea4c65a76fd739bd5d7181011e7cfc6b5047a966a6c56ce9df4ab322/"
     ],
     "website": {
       "address": "https://kirtusj.github.io/scarlett/scarlett/",
@@ -1079,10 +1079,10 @@
       }
     },
     "prior_publication_records": [
-      "/scarlett/records/deposit/e3d186aab1223940386c14138f04913449d8c588dffc678b39ef542edbbae2df/",
-      "/scarlett/records/deposit/0db38d04aaca6cec4ec4f95b328ef890690311070c30cfbd7a207eeed7e2106f/",
-      "/scarlett/records/deposit/7fb925f7e5c66a690a1bb2374d30a2385105cca07ff79fd328259b28ad307f55/",
-      "/scarlett/records/deposit/57715af3e6fd79c3b18303c30d35a02650e119f168aad493c6114ebf9d2f9659/"
+      "/scarlett/records/deposit/51e23c7f5f93ff503fd5f85d65df867d40d30cf921abaffe8b7035d067160920/",
+      "/scarlett/records/deposit/a6b8d00c5070a8ed022de45b610f120fe0202a62238095648ca4b4223257f7c0/",
+      "/scarlett/records/deposit/63275da33cce9574279a4e17296bcb88a1656480da674f789da5791551eda7f0/",
+      "/scarlett/records/deposit/db09e9aaea4c65a76fd739bd5d7181011e7cfc6b5047a966a6c56ce9df4ab322/"
     ],
     "west_hall_exercise": {
       "downloads": [
@@ -1297,22 +1297,22 @@
       }
     },
     "archive_record_notices": {
-      "permanent_pages": 294,
-      "files": 356,
+      "permanent_pages": 298,
+      "files": 360,
       "shared_pages": 22,
       "file_notice_links": 320
     },
     "download_collection_checks": {
       "colour": {
         "pdf_count": 21,
-        "zip_sha256": "054c43046b389d872b6b872d89c704bf67319322e19f6225f151373dcb700ef6",
+        "zip_sha256": "a79c9cb901c173d987fdab2ce6299657b94d4b4808e798753cd9550f321b66c1",
         "printed_page_links": 527,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip.sha256",
         "gnu_checks": 21
       },
       "bas-relief": {
         "pdf_count": 21,
-        "zip_sha256": "209b6aef135573ae6964c73b95441b4d570fdf6ec6468ab35dfe23e66fb7bc25",
+        "zip_sha256": "d374deb9ec9a4f0674ad5c0d69458db7bd051fd6f2ad0939d34e96ab1ea08bfb",
         "printed_page_links": 527,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip.sha256",
         "gnu_checks": 21
@@ -1345,6 +1345,24 @@
         "offline_network_requests": 0,
         "no_script_page_links": 527
       }
+    },
+    "pdf_links_to_portal": {
+      "current_pdfs": 42,
+      "annotation_occurrences": 486,
+      "unique_destinations": 119,
+      "unresolved": 0
+    },
+    "citation_lookup": {
+      "registered_digests_checked": 402,
+      "current": 42,
+      "archived": 360,
+      "malformed_inputs": 5,
+      "unregistered_digest_rejected": true,
+      "uppercase_and_outer_spaces_accepted": true,
+      "actual_file_result_separate": true,
+      "lookup_without_file_hash_support": true,
+      "no_script_register_link": true,
+      "narrow_width": 320
     }
   }
 }
