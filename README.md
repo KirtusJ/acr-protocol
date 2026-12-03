@@ -34,6 +34,8 @@ For a paper check, transcribe the object, intended use and recorded words from o
 
 ## Publication records and reference materials
 
+A permanent record identifies the deposited PDF and lists notices that apply to its digest. This [example from the protocol overview](https://kirtusj.github.io/scarlett/records/deposit/58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943/#file-58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943) links directly to the affected file’s reading advisory.
+
 Use a printed section reference to recover its passage, or identify a complete saved PDF by its contents. Publication notices describe the affected material and the scope of a correction. [Printed reference index](https://kirtusj.github.io/scarlett/publications/documents/requirements/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Design system](https://kirtusj.github.io/scarlett/design-system/)
 
 The ACR printed references can be recovered from a loose sheet or from the index included in either complete PDF collection. [Find a printed passage](https://kirtusj.github.io/scarlett/design-system/section-finder/) · [Download the indexed collections](https://kirtusj.github.io/scarlett/publications/documents/#collections)
