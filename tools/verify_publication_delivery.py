@@ -14,14 +14,24 @@ REPOS = ("scarlett", "acr-protocol")
 def request(url):
     return urlopen(Request(url, headers={"User-Agent": "ACR-publication-verifier", "Accept-Encoding": "identity"}), timeout=90)
 
-def remote_digest(url):
+def remote_digest(url, inspect_tags=False):
     result = sha256()
+    structure = bytearray()
     with request(url) as response:
-        if response.read(5) != b"%PDF-":
-            raise ValueError(f"Expected a PDF at {url}")
-        result.update(b"%PDF-")
+        header = response.read(8)
+        if header != b"%PDF-1.7":
+            raise ValueError(f"Unexpected PDF header at {url}")
+        result.update(header)
+        if inspect_tags:
+            structure.extend(header)
         for chunk in iter(lambda: response.read(1024 * 1024), b""):
             result.update(chunk)
+            if inspect_tags:
+                structure.extend(chunk)
+    if inspect_tags:
+        check = subprocess.run(["pdfinfo", "-struct", "-"], input=structure, capture_output=True, timeout=60)
+        if check.returncode or check.stderr.strip() or b"Document" not in check.stdout:
+            raise ValueError(f"Could not read the tagged structure at {url}: {check.stderr.decode(errors='replace')}")
     return result.hexdigest()
 
 def verify_case_material(records, expected_paths):
@@ -60,14 +70,14 @@ def main():
         relative = path.removeprefix("/scarlett/")
         repo = "acr-protocol" if relative.startswith("publications/acr/") else "scarlett"
         raw = f"https://raw.githubusercontent.com/KirtusJ/{repo}/{refs[repo]}/{relative}"
-        if remote_digest(raw) != row["sha256"] or remote_digest(PORTAL + path) != row["sha256"]:
+        if remote_digest(raw) != row["sha256"] or remote_digest(PORTAL + path, inspect_tags=True) != row["sha256"]:
             raise ValueError(f"Repository or portal bytes differ for {path}")
         return path
 
     with ThreadPoolExecutor(max_workers=4) as pool:
         for path in pool.map(verify, records):
             print(f"Verified {path}", flush=True)
-    print(f"Verified {len(records)} PDFs against the public register and both repository snapshots.")
+    print(f"Verified {len(records)} PDFs against the public register and both repository snapshots. Poppler read each published tag tree.")
 
     checks = report["current_release_checks"]
     case_dir = "/scarlett/publications/acr/evidence/"

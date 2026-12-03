@@ -1,7 +1,7 @@
 {
-  "scope": "Public delivery of the Scarlett and ACR publications, fixed review packets, the assessor worksheet, portrait reproductions and the organizational website.",
+  "scope": "Tagged PDF compatibility, row and column relationships in the four overviews, and recorded office-printer inspections.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-03T22:52:48.782286+00:00",
+  "checked_utc": "2026-12-03T23:08:13.487998+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,16 +11,16 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 55279385,
-        "sha256": "21899cadc37b495e38681457e51031cdbe06e39ab281440da4f70566f34494f5",
+        "bytes": 55277592,
+        "sha256": "05d05a77b804b29ce57e0ab36f066141c58081ddf9240766bedf1807a4093648",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 30810505,
-        "sha256": "b3912f588b07ff32e8ea76941d86689e81d25705c737b7472d5814495fa7e9b8",
+        "bytes": 30809310,
+        "sha256": "9d667db892824d6fce48499f50cb6d2a546542e6144c56c7269e1d7c8fc382b4",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527
@@ -32,294 +32,294 @@
       "path": "/scarlett/publications/scarlett/modules/science/overview/colour.pdf",
       "name": "scarlett-science-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "68d8ee4991ae2297edd212a4a14ece50a6d0b8007553fbe1763e3f999ad8d4b5",
+      "sha256": "341c3eca8b142cbf528d87d30bac06327308aaa72f77ff72c3bd5b7b2b561fc1",
       "pages": 11
     },
     {
       "path": "/scarlett/publications/scarlett/modules/science/overview/bas-relief.pdf",
       "name": "scarlett-science-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "ddfd3940acf7af216534060c5d02860dc367cfddd7fb4f816f55e1d2c5aecc06",
+      "sha256": "3d7fc646ea6a80b74392a036d966398c04046e26ae7c05180c80c471e2391a26",
       "pages": 11
     },
     {
       "path": "/scarlett/publications/scarlett/modules/science/specification/colour.pdf",
       "name": "scarlett-science-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "7d8b3e9dbc42afc60a701cd7eaa3b3d66de019331b792f29b7b0ba5be400e517",
+      "sha256": "fb23fe2674b675a62fb1272458f71822d1b68e249a4cd63afd0b39a28e017220",
       "pages": 17
     },
     {
       "path": "/scarlett/publications/scarlett/modules/science/specification/bas-relief.pdf",
       "name": "scarlett-science-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "19e5390f7f4be5055266cd789d694637a5171736715dd5ded1422f487c544887",
+      "sha256": "135747037ce25a4f15e20985ec29d4f58af483667fe9e7f45c0f3f08c8d9810e",
       "pages": 17
     },
     {
       "path": "/scarlett/publications/scarlett/modules/mathematics/overview/colour.pdf",
       "name": "scarlett-mathematics-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "0943ccd4121adf605715227be1856b8545118883a42f6b400e8565fcf2eef201",
+      "sha256": "d1f67b17057d29b030909a6447a1a84422ad57790ba0a1e6e06a497fcc51536e",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/scarlett/modules/mathematics/overview/bas-relief.pdf",
       "name": "scarlett-mathematics-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "bcb66c5c65bb70ff0a9ea36d804bc3e7d761c174f7b064fd0d79881187aeaa1b",
+      "sha256": "30c770cd07ce926ec3a0fa9b4cfc8ef4a8bf9ae5a25d53fa3f69836983d01069",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/scarlett/modules/mathematics/specification/colour.pdf",
       "name": "scarlett-mathematics-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "e23bcb2acd2fa07abe56632161b4e7854cd13d0ad974f6654cfef28c6e639161",
+      "sha256": "6be2cdfc3fb1abe45af6e7eb5e34f78cc68bb8f88c4888fd38408a89947a3434",
       "pages": 12
     },
     {
       "path": "/scarlett/publications/scarlett/modules/mathematics/specification/bas-relief.pdf",
       "name": "scarlett-mathematics-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "ca7164bbcd3fc26e1c84d03521749a717ab570a45372092bf346d26ea6f9fa5f",
+      "sha256": "15723d67d6f49a7124af8782624eab1cd5f7142beb9b6b5d56bbc61cb8e02c5c",
       "pages": 12
     },
     {
       "path": "/scarlett/publications/scarlett/modules/engineering/overview/colour.pdf",
       "name": "scarlett-engineering-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "46f34854a5ef413ba52a42d62d9fe836f8f92f3ccde11d8e9fc3c30f5c8d546e",
+      "sha256": "b9d1fdd23c4233a9320cbb92b7fbb75ee988824c758827b1e8daaac5298b070e",
       "pages": 14
     },
     {
       "path": "/scarlett/publications/scarlett/modules/engineering/overview/bas-relief.pdf",
       "name": "scarlett-engineering-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "f46b0a651b30baa0f095bbf0c5037bfad3ae9e975d711c7038fbffcd6c3e3fea",
+      "sha256": "590354f96ea23aae0ac465ff282c79214c2e1ba9173587101eba8028eeeb4e98",
       "pages": 14
     },
     {
       "path": "/scarlett/publications/scarlett/modules/engineering/specification/colour.pdf",
       "name": "scarlett-engineering-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "8a93b4ff6d54431ec4bda6cc51a2c7b914b2d00baf3c9bc13b3a1f1e28d3fa39",
+      "sha256": "7e74ac9542ee2b219b654b7e0d1b4af60b27d1597a5e1616af0e0a1bdadc1a9a",
       "pages": 14
     },
     {
       "path": "/scarlett/publications/scarlett/modules/engineering/specification/bas-relief.pdf",
       "name": "scarlett-engineering-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "41f095618b8fbcc0724b3ef09077a9cd541ae2ada658453d37b4a5ff07c37f21",
+      "sha256": "b38532a6cd28ef73ed6ff2b5cc02c23a0b1402e256707dec4482569b1d5acf2c",
       "pages": 14
     },
     {
       "path": "/scarlett/publications/scarlett/modules/statistics/overview/colour.pdf",
       "name": "scarlett-statistics-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "17e18146e58643b1afda1fa5182f245559c2cfe51005bce9cb4d2ef8d388925d",
+      "sha256": "8fd6025d3c1b3a6573cf42149936e66e366d2d8abc8a0db3467f82b7bfb91387",
       "pages": 11
     },
     {
       "path": "/scarlett/publications/scarlett/modules/statistics/overview/bas-relief.pdf",
       "name": "scarlett-statistics-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "d0527a4ea483e93bb4183be67573a1c9f1dbce94205aefedfbf0ba5d5fbfba1d",
+      "sha256": "36a186249f42c9bee262b2404d8f8a9574f2887309501c99cbf904a7744cb3a7",
       "pages": 11
     },
     {
       "path": "/scarlett/publications/scarlett/modules/statistics/specification/colour.pdf",
       "name": "scarlett-statistics-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "2874220c784959d3f39fc8db22e86bf05e3d0a988710f5cae4190db6c82cfc3a",
+      "sha256": "f46bc964388b086023f31765da97c8d384ff8e08f877883b226531dd68be8123",
       "pages": 14
     },
     {
       "path": "/scarlett/publications/scarlett/modules/statistics/specification/bas-relief.pdf",
       "name": "scarlett-statistics-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "112af7103ee9ea3da548c3370d6585b17f6ed12aad7dc6ad94106f7d34305a65",
+      "sha256": "7866ec9d30ce332c318d7d229be8499882c4346dfbba706948427a4652b3a7b5",
       "pages": 14
     },
     {
       "path": "/scarlett/publications/scarlett/modules/quality-assurance/overview/colour.pdf",
       "name": "scarlett-quality-assurance-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "5291ef16ff49c59964c8d1ceb4c46dec7ea44ec55d5f26cf31dfb59c1dbf3bba",
+      "sha256": "b05fa464bdbfd37439a34489ce058ba197724c7ca2f305d80781d3af2ddffd45",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/scarlett/modules/quality-assurance/overview/bas-relief.pdf",
       "name": "scarlett-quality-assurance-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "f0000163cc148ddc6b65bebe4cee1c8c4f0bfdc2a65108c2d238cab8a9222a27",
+      "sha256": "bd64ce86ea345b2885366cc80f9983f632f7591cfc35ff196a01f27df5524cf9",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/scarlett/modules/quality-assurance/specification/colour.pdf",
       "name": "scarlett-quality-assurance-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "081813392e61b4b068544195ee0cf14984ba61fb1deebd6b4776da157bd16e44",
+      "sha256": "455c6869bd972331ae9f388b4a0da12679ea558b1c2ebde585c2e24961520100",
       "pages": 13
     },
     {
       "path": "/scarlett/publications/scarlett/modules/quality-assurance/specification/bas-relief.pdf",
       "name": "scarlett-quality-assurance-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "7b14be66053a483717e524243819171beadfb5528a5048073777fa54672af3ab",
+      "sha256": "389f8359328270f796c74d355712f21409267546deac4920660f26de775e346a",
       "pages": 13
     },
     {
       "path": "/scarlett/publications/scarlett/modules/cryptography/overview/colour.pdf",
       "name": "scarlett-cryptography-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "fc39b8722ceaf015e8ac52f55752fcd968da6cdd4fd049ca658c6b78b2b356fe",
+      "sha256": "820805d860ba92522be63af64e785c11b6fea480abef93b0ee71ce4981a49c94",
       "pages": 11
     },
     {
       "path": "/scarlett/publications/scarlett/modules/cryptography/overview/bas-relief.pdf",
       "name": "scarlett-cryptography-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "2885c25c9c43b966cd332a65648dcb2e27228c3eb34e83ee06f009a934d48066",
+      "sha256": "54956bd36aae253ad7c0351957e65e9de6d20ea8bf1f899a996cfc8c64c4d696",
       "pages": 11
     },
     {
       "path": "/scarlett/publications/scarlett/modules/cryptography/specification/colour.pdf",
       "name": "scarlett-cryptography-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "4cea481296bff0134b30f68c1a2db8063003cc82cf01bad0e2c1a8a8f232813e",
+      "sha256": "0de2686daa81d2d15ad7ba8febf46398a5366b9e3a53f61946637f1ed7759760",
       "pages": 14
     },
     {
       "path": "/scarlett/publications/scarlett/modules/cryptography/specification/bas-relief.pdf",
       "name": "scarlett-cryptography-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "44fa8459101dec75f3319cd9d0665b17abd3a4012465066832040faff541470f",
+      "sha256": "baaccda4fd73a00cec7256d6a91b59670bbc49a45bc01a206b645c61f51e47d4",
       "pages": 14
     },
     {
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943",
+      "sha256": "237871328031ad26d8888c6be1098f77518b8e8f374d234487b61251a933ab2c",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "633aabe9cd8cfc4b3b181dbfac826eaa6a5e93d5840425181ef6b3c410a53970",
+      "sha256": "afbd546b0342be6bce041faa2d443b183e980e9b12edcbbed20d631504e01a84",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/specification/red-and-white.pdf",
       "name": "acr-specification-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "dd7df109802913a67492ba2105c06d379669cbee239540215550a08ddabbb27b",
+      "sha256": "78259e425e6cf152b4be962636ebd5992f19ed7490490261feb89f53b9b3e79c",
       "pages": 5
     },
     {
       "path": "/scarlett/publications/acr/specification/bas-relief.pdf",
       "name": "acr-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "4aca0d9183d2e13353ec454b19ad3220b2280b60d701e4b62f8c8116d37bcb24",
+      "sha256": "9be78b6a3bb4185f6e5ccb3a09b12ee29ac4e796d42970283e86c83b0c62b289",
       "pages": 5
     },
     {
       "path": "/scarlett/publications/scarlett/personal/overview/colour.pdf",
       "name": "scarlett-personal-core-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "6a663b342730f21464dc4ccb4398a875695e971314e8650f6d527daf0e3f4ec3",
+      "sha256": "7b3d3713aed28ab526bc28eb056fcd90e577361035dd916960f4201499302e3f",
       "pages": 35
     },
     {
       "path": "/scarlett/publications/scarlett/personal/overview/bas-relief.pdf",
       "name": "scarlett-personal-core-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "f4531c163bec63f49f0328917f212c484bff61f7cb9d949d761ef4118b91fce8",
+      "sha256": "ba43d779baa190c3b3e39f984cfb86f3b957b051fa47fa2bbffafed0a9087129",
       "pages": 35
     },
     {
       "path": "/scarlett/publications/scarlett/personal/specification/colour.pdf",
       "name": "scarlett-personal-core-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "4e6a53f744e33f5fab36b66bde3bbaee548ee984738ff1233788987d2ba9a759",
+      "sha256": "dd3335f642fdeb27b17765c4cb000498c553c9e45f903acdaaabd047540d2784",
       "pages": 44
     },
     {
       "path": "/scarlett/publications/scarlett/personal/specification/bas-relief.pdf",
       "name": "scarlett-personal-core-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "79e7e29f9a88ffd0148b4bf764a741b7360a9dac07df3e45614e044b59035379",
+      "sha256": "eff39dc24aee33174ecfd224da29156e2d2955697dd465ba58af2afdeda0576f",
       "pages": 44
     },
     {
       "path": "/scarlett/publications/scarlett/commercial/overview/colour.pdf",
       "name": "scarlett-commercial-core-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "90ef848769651b338e4bdc927e4846df7c1b642c45ed29722b358622c3f79dc4",
+      "sha256": "8cc949fc1e2b6ea8a19531fe3af78f74ceaee9e6f1f4afccaa7aa5edfcf1b065",
       "pages": 35
     },
     {
       "path": "/scarlett/publications/scarlett/commercial/overview/bas-relief.pdf",
       "name": "scarlett-commercial-core-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "796a0cb93d3c445fb2ef89fd7d838993b9061dead6c4d2cc157996aa05e1a4e6",
+      "sha256": "ff424956acd47618926cbf4beda9bed541e343b2b3f995d794b76e87183d1da2",
       "pages": 35
     },
     {
       "path": "/scarlett/publications/scarlett/commercial/specification/colour.pdf",
       "name": "scarlett-commercial-core-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "62e5dd4e513ececadda36ac1532a8e3032c01f9f28727f0664405e65e4215fab",
+      "sha256": "8181811d38ba43411558477702de5ac59fcc2b1d3446693721bd6111a009daaf",
       "pages": 44
     },
     {
       "path": "/scarlett/publications/scarlett/commercial/specification/bas-relief.pdf",
       "name": "scarlett-commercial-core-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "0216f53e2b45bfbb8b5fd786d834fec765616f75f0ac67a8d96bd5a46da6fc71",
+      "sha256": "608de3c414c609c26450db3a09a4a2c50fe9ce2c20a16b9d1414e0fd2c340856",
       "pages": 44
     },
     {
       "path": "/scarlett/publications/scarlett/enterprise/overview/colour.pdf",
       "name": "scarlett-enterprise-core-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "0d61fe9017581bc15a7fac0da510e5f3105da8917b1eb0b88f619f85c5c30d94",
+      "sha256": "bc4b4e0930883aa2faf2653158a9c5f2b7538f7196945e486c4c2d12d6de9b38",
       "pages": 35
     },
     {
       "path": "/scarlett/publications/scarlett/enterprise/overview/bas-relief.pdf",
       "name": "scarlett-enterprise-core-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "19e1e8349f7d4dfe94c34b0b6fae0b2073071de09fbecb738d5452288413060c",
+      "sha256": "e8f1cde1118ebe5da726c8b9b78cf16045ea62dc9b36c030517e34bb3ac31642",
       "pages": 35
     },
     {
       "path": "/scarlett/publications/scarlett/enterprise/specification/colour.pdf",
       "name": "scarlett-enterprise-core-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "efe05c095eb406996ad5e70ede4fb174a3dd3bf45ebc49d5099832912137c3fb",
+      "sha256": "c04e4b73848033e772d1cc393430baf3e845f824d1141466941653085a91329d",
       "pages": 44
     },
     {
       "path": "/scarlett/publications/scarlett/enterprise/specification/bas-relief.pdf",
       "name": "scarlett-enterprise-core-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "63e3c48084e1fa9ecbc3bc5d33898817930bfc6ae176747d054ed85a04a8ac65",
+      "sha256": "2449b95beba43b2326c936da895583a836380137507334149cfa398da46ba3a6",
       "pages": 44
     },
     {
       "path": "/scarlett/publications/scarlett/brand/colour.pdf",
       "name": "scarlett-brand-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "361225c6de34ceaebfd7dcd4ac3308aadfae13fee77bc8e7a6d3c6c58e014815",
+      "sha256": "4062d79dc81db403f619e169ca9da4f8fb73cbdf2d8c89048eaea65e040fc1fc",
       "pages": 7
     },
     {
       "path": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "name": "scarlett-brand-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e",
+      "sha256": "29a5131eeb69a8fdb3fba85d73795c1ec631f0ba120f3fa419cab3d9eace8d4f",
       "pages": 7
     }
   ],
@@ -336,11 +336,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 348,
+    "registered_saved_copies": 390,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 399,
+    "html_pages_checked": 441,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -494,6 +494,7 @@
         ]
       }
     ],
+    "emphasis_notice_controls": 2,
     "footerChecks": [
       {
         "width": 320,
@@ -587,65 +588,437 @@
       "Statistics"
     ],
     "notice_census": {
-      "registered_file_identities": 348,
+      "registered_file_identities": 390,
       "current": 42,
-      "files_with_one_or_more_indexed_notices": 50,
+      "files_with_one_or_more_indexed_notices": 272,
       "assignments_by_notice": {
+        "pdf-inline-emphasis": 268,
         "sc-cat-06-01": 4,
         "cover-08-paper": 4,
         "paper-record-address": 4,
         "pdf-bookmarks": 40
       },
       "repeated_bookmark_labels": 262,
-      "scope": "Counts cover registered PDFs and the four indexed notice types. A file can be associated with more than one notice."
+      "scope": "Counts cover every registered file and each indexed notice. One file can have several notices."
     },
     "updated_pdfs": [
       {
-        "path": "publications/scarlett/brand/colour.pdf",
-        "pages": 7,
-        "bookmarks": 8,
-        "changed_pages": [
-          2
-        ]
+        "path": "publications/scarlett/modules/science/overview/colour.pdf",
+        "pages": 11,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 13
+        },
+        "emphasis_elements": 13
       },
       {
-        "path": "publications/scarlett/brand/bas-relief.pdf",
-        "pages": 7,
-        "bookmarks": 8,
-        "changed_pages": [
-          2,
-          4
-        ]
+        "path": "publications/scarlett/modules/science/overview/bas-relief.pdf",
+        "pages": 11,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 13
+        },
+        "emphasis_elements": 13
+      },
+      {
+        "path": "publications/scarlett/modules/science/specification/colour.pdf",
+        "pages": 17,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 44,
+          "Syntax Error: StructElem object is wrong type (Em)": 26
+        },
+        "emphasis_elements": 70
+      },
+      {
+        "path": "publications/scarlett/modules/science/specification/bas-relief.pdf",
+        "pages": 17,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 44,
+          "Syntax Error: StructElem object is wrong type (Em)": 26
+        },
+        "emphasis_elements": 70
+      },
+      {
+        "path": "publications/scarlett/modules/mathematics/overview/colour.pdf",
+        "pages": 10,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 10
+        },
+        "emphasis_elements": 10
+      },
+      {
+        "path": "publications/scarlett/modules/mathematics/overview/bas-relief.pdf",
+        "pages": 10,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 10
+        },
+        "emphasis_elements": 10
+      },
+      {
+        "path": "publications/scarlett/modules/mathematics/specification/colour.pdf",
+        "pages": 12,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 26
+        },
+        "emphasis_elements": 26
+      },
+      {
+        "path": "publications/scarlett/modules/mathematics/specification/bas-relief.pdf",
+        "pages": 12,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 26
+        },
+        "emphasis_elements": 26
+      },
+      {
+        "path": "publications/scarlett/modules/engineering/overview/colour.pdf",
+        "pages": 14,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 18
+        },
+        "emphasis_elements": 18
+      },
+      {
+        "path": "publications/scarlett/modules/engineering/overview/bas-relief.pdf",
+        "pages": 14,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 18
+        },
+        "emphasis_elements": 18
+      },
+      {
+        "path": "publications/scarlett/modules/engineering/specification/colour.pdf",
+        "pages": 14,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 38
+        },
+        "emphasis_elements": 38
+      },
+      {
+        "path": "publications/scarlett/modules/engineering/specification/bas-relief.pdf",
+        "pages": 14,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 38
+        },
+        "emphasis_elements": 38
+      },
+      {
+        "path": "publications/scarlett/modules/statistics/overview/colour.pdf",
+        "pages": 11,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 12
+        },
+        "emphasis_elements": 12
+      },
+      {
+        "path": "publications/scarlett/modules/statistics/overview/bas-relief.pdf",
+        "pages": 11,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 12
+        },
+        "emphasis_elements": 12
+      },
+      {
+        "path": "publications/scarlett/modules/statistics/specification/colour.pdf",
+        "pages": 14,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 63,
+          "Syntax Error: StructElem object is wrong type (Em)": 18
+        },
+        "emphasis_elements": 81
+      },
+      {
+        "path": "publications/scarlett/modules/statistics/specification/bas-relief.pdf",
+        "pages": 14,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 63,
+          "Syntax Error: StructElem object is wrong type (Em)": 18
+        },
+        "emphasis_elements": 81
+      },
+      {
+        "path": "publications/scarlett/modules/quality-assurance/overview/colour.pdf",
+        "pages": 10,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 10
+        },
+        "emphasis_elements": 10
+      },
+      {
+        "path": "publications/scarlett/modules/quality-assurance/overview/bas-relief.pdf",
+        "pages": 10,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 10
+        },
+        "emphasis_elements": 10
+      },
+      {
+        "path": "publications/scarlett/modules/quality-assurance/specification/colour.pdf",
+        "pages": 13,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 64,
+          "Syntax Error: StructElem object is wrong type (Em)": 12
+        },
+        "emphasis_elements": 76
+      },
+      {
+        "path": "publications/scarlett/modules/quality-assurance/specification/bas-relief.pdf",
+        "pages": 13,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 64,
+          "Syntax Error: StructElem object is wrong type (Em)": 12
+        },
+        "emphasis_elements": 76
+      },
+      {
+        "path": "publications/scarlett/modules/cryptography/overview/colour.pdf",
+        "pages": 11,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 10
+        },
+        "emphasis_elements": 10
+      },
+      {
+        "path": "publications/scarlett/modules/cryptography/overview/bas-relief.pdf",
+        "pages": 11,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 10
+        },
+        "emphasis_elements": 10
+      },
+      {
+        "path": "publications/scarlett/modules/cryptography/specification/colour.pdf",
+        "pages": 14,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 39,
+          "Syntax Error: StructElem object is wrong type (Em)": 2
+        },
+        "emphasis_elements": 41
+      },
+      {
+        "path": "publications/scarlett/modules/cryptography/specification/bas-relief.pdf",
+        "pages": 14,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 39,
+          "Syntax Error: StructElem object is wrong type (Em)": 2
+        },
+        "emphasis_elements": 41
       },
       {
         "path": "publications/acr/red-and-white.pdf",
         "pages": 10,
-        "bookmarks": 33,
         "changed_pages": [
-          8
-        ]
+          4,
+          5,
+          7,
+          8,
+          9
+        ],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 2
+        },
+        "emphasis_elements": 2
       },
       {
         "path": "publications/acr/bas-relief.pdf",
         "pages": 10,
-        "bookmarks": 33,
         "changed_pages": [
-          8
-        ]
+          4,
+          5,
+          7,
+          8,
+          9
+        ],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 2
+        },
+        "emphasis_elements": 2
+      },
+      {
+        "path": "publications/acr/specification/red-and-white.pdf",
+        "pages": 5,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 5
+        },
+        "emphasis_elements": 5
+      },
+      {
+        "path": "publications/acr/specification/bas-relief.pdf",
+        "pages": 5,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 5
+        },
+        "emphasis_elements": 5
+      },
+      {
+        "path": "publications/scarlett/personal/overview/colour.pdf",
+        "pages": 35,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 29
+        },
+        "emphasis_elements": 29
+      },
+      {
+        "path": "publications/scarlett/personal/overview/bas-relief.pdf",
+        "pages": 35,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 29
+        },
+        "emphasis_elements": 29
+      },
+      {
+        "path": "publications/scarlett/personal/specification/colour.pdf",
+        "pages": 44,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 102
+        },
+        "emphasis_elements": 102
+      },
+      {
+        "path": "publications/scarlett/personal/specification/bas-relief.pdf",
+        "pages": 44,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 102
+        },
+        "emphasis_elements": 102
+      },
+      {
+        "path": "publications/scarlett/commercial/overview/colour.pdf",
+        "pages": 35,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 29
+        },
+        "emphasis_elements": 29
+      },
+      {
+        "path": "publications/scarlett/commercial/overview/bas-relief.pdf",
+        "pages": 35,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 29
+        },
+        "emphasis_elements": 29
+      },
+      {
+        "path": "publications/scarlett/commercial/specification/colour.pdf",
+        "pages": 44,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 102
+        },
+        "emphasis_elements": 102
+      },
+      {
+        "path": "publications/scarlett/commercial/specification/bas-relief.pdf",
+        "pages": 44,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 102
+        },
+        "emphasis_elements": 102
+      },
+      {
+        "path": "publications/scarlett/enterprise/overview/colour.pdf",
+        "pages": 35,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 29
+        },
+        "emphasis_elements": 29
+      },
+      {
+        "path": "publications/scarlett/enterprise/overview/bas-relief.pdf",
+        "pages": 35,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 29
+        },
+        "emphasis_elements": 29
+      },
+      {
+        "path": "publications/scarlett/enterprise/specification/colour.pdf",
+        "pages": 44,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 102
+        },
+        "emphasis_elements": 102
+      },
+      {
+        "path": "publications/scarlett/enterprise/specification/bas-relief.pdf",
+        "pages": 44,
+        "changed_pages": [],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 102
+        },
+        "emphasis_elements": 102
+      },
+      {
+        "path": "publications/scarlett/brand/colour.pdf",
+        "pages": 7,
+        "changed_pages": [
+          6,
+          7
+        ],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 7
+        },
+        "emphasis_elements": 7
+      },
+      {
+        "path": "publications/scarlett/brand/bas-relief.pdf",
+        "pages": 7,
+        "changed_pages": [
+          6,
+          7
+        ],
+        "prior_reader_diagnostics": {
+          "Syntax Error: StructElem object is wrong type (Strong)": 7
+        },
+        "emphasis_elements": 7
       }
     ],
-    "other_current_pdfs_preserved_by_digest": 38,
+    "other_current_pdfs_preserved_by_digest": 0,
     "prior_overview_records": [
-      "records/deposit/8aa06ece802f0634682b63d8121963cda11e5118e1c000d9e838cec0cc5e6587/",
-      "records/deposit/19726a116c3ade3efecbd5a0d2557b793840e8238bf10e9d7c795b9188c462cb/",
-      "records/deposit/d5c65abfd5fb020c7bbd20990d780b26c8fef87c5bd49ede53eca5cf7e94385c/",
-      "records/deposit/03491ba66cbd2fd37892ff7cfb0f51652fa960e453438297e2b6b66bf8ed4662/"
+      "/scarlett/records/deposit/58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943/",
+      "/scarlett/records/deposit/633aabe9cd8cfc4b3b181dbfac826eaa6a5e93d5840425181ef6b3c410a53970/",
+      "/scarlett/records/deposit/361225c6de34ceaebfd7dcd4ac3308aadfae13fee77bc8e7a6d3c6c58e014815/",
+      "/scarlett/records/deposit/120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e/"
     ],
     "website": {
       "address": "https://kirtusj.github.io/scarlett/scarlett/",
       "website_pages": 6,
       "public_source_files": 18,
-      "unique_site_destinations_checked": 49,
+      "unique_site_destinations_checked": 50,
       "site_fragment_occurrences_checked": 25,
       "heading_hierarchy_checked": true,
       "footer_notice": "© 2026 Scarlett. All rights reserved.",
@@ -962,8 +1335,27 @@
         }
       }
     },
-    "prior_pdfs_deposited": 4,
-    "additional_download_aliases": [],
+    "prior_pdfs_deposited": 42,
+    "additional_download_aliases": [
+      "publications/scarlett/bas-relief.pdf",
+      "publications/scarlett/colour.pdf",
+      "publications/acr/specification/document.pdf",
+      "publications/scarlett/modules/core/specification/bas-relief.pdf",
+      "publications/scarlett/modules/core/specification/colour.pdf",
+      "publications/scarlett/modules/core/specification/document.pdf",
+      "publications/scarlett/modules/cryptography/overview/document.pdf",
+      "publications/scarlett/modules/cryptography/specification/document.pdf",
+      "publications/scarlett/modules/engineering/overview/document.pdf",
+      "publications/scarlett/modules/engineering/specification/document.pdf",
+      "publications/scarlett/modules/mathematics/overview/document.pdf",
+      "publications/scarlett/modules/mathematics/specification/document.pdf",
+      "publications/scarlett/modules/quality-assurance/overview/document.pdf",
+      "publications/scarlett/modules/quality-assurance/specification/document.pdf",
+      "publications/scarlett/modules/science/overview/document.pdf",
+      "publications/scarlett/modules/science/specification/document.pdf",
+      "publications/scarlett/modules/statistics/overview/document.pdf",
+      "publications/scarlett/modules/statistics/specification/document.pdf"
+    ],
     "ai_publication_coverage": {
       "active_publications": [
         {
@@ -1074,10 +1466,48 @@
       }
     },
     "prior_publication_records": [
-      "/scarlett/records/deposit/8aa06ece802f0634682b63d8121963cda11e5118e1c000d9e838cec0cc5e6587/",
-      "/scarlett/records/deposit/19726a116c3ade3efecbd5a0d2557b793840e8238bf10e9d7c795b9188c462cb/",
-      "/scarlett/records/deposit/d5c65abfd5fb020c7bbd20990d780b26c8fef87c5bd49ede53eca5cf7e94385c/",
-      "/scarlett/records/deposit/03491ba66cbd2fd37892ff7cfb0f51652fa960e453438297e2b6b66bf8ed4662/"
+      "/scarlett/records/deposit/58aa2345d4e3dd98c970b81d23e69f8298bb4b242b83023542a14c0a8a65f943/",
+      "/scarlett/records/deposit/633aabe9cd8cfc4b3b181dbfac826eaa6a5e93d5840425181ef6b3c410a53970/",
+      "/scarlett/records/deposit/6a663b342730f21464dc4ccb4398a875695e971314e8650f6d527daf0e3f4ec3/",
+      "/scarlett/records/deposit/f4531c163bec63f49f0328917f212c484bff61f7cb9d949d761ef4118b91fce8/",
+      "/scarlett/records/deposit/4e6a53f744e33f5fab36b66bde3bbaee548ee984738ff1233788987d2ba9a759/",
+      "/scarlett/records/deposit/79e7e29f9a88ffd0148b4bf764a741b7360a9dac07df3e45614e044b59035379/",
+      "/scarlett/records/deposit/90ef848769651b338e4bdc927e4846df7c1b642c45ed29722b358622c3f79dc4/",
+      "/scarlett/records/deposit/796a0cb93d3c445fb2ef89fd7d838993b9061dead6c4d2cc157996aa05e1a4e6/",
+      "/scarlett/records/deposit/62e5dd4e513ececadda36ac1532a8e3032c01f9f28727f0664405e65e4215fab/",
+      "/scarlett/records/deposit/0216f53e2b45bfbb8b5fd786d834fec765616f75f0ac67a8d96bd5a46da6fc71/",
+      "/scarlett/records/deposit/0d61fe9017581bc15a7fac0da510e5f3105da8917b1eb0b88f619f85c5c30d94/",
+      "/scarlett/records/deposit/19e1e8349f7d4dfe94c34b0b6fae0b2073071de09fbecb738d5452288413060c/",
+      "/scarlett/records/deposit/efe05c095eb406996ad5e70ede4fb174a3dd3bf45ebc49d5099832912137c3fb/",
+      "/scarlett/records/deposit/63e3c48084e1fa9ecbc3bc5d33898817930bfc6ae176747d054ed85a04a8ac65/",
+      "/scarlett/records/deposit/68d8ee4991ae2297edd212a4a14ece50a6d0b8007553fbe1763e3f999ad8d4b5/",
+      "/scarlett/records/deposit/ddfd3940acf7af216534060c5d02860dc367cfddd7fb4f816f55e1d2c5aecc06/",
+      "/scarlett/records/deposit/7d8b3e9dbc42afc60a701cd7eaa3b3d66de019331b792f29b7b0ba5be400e517/",
+      "/scarlett/records/deposit/19e5390f7f4be5055266cd789d694637a5171736715dd5ded1422f487c544887/",
+      "/scarlett/records/deposit/0943ccd4121adf605715227be1856b8545118883a42f6b400e8565fcf2eef201/",
+      "/scarlett/records/deposit/bcb66c5c65bb70ff0a9ea36d804bc3e7d761c174f7b064fd0d79881187aeaa1b/",
+      "/scarlett/records/deposit/e23bcb2acd2fa07abe56632161b4e7854cd13d0ad974f6654cfef28c6e639161/",
+      "/scarlett/records/deposit/ca7164bbcd3fc26e1c84d03521749a717ab570a45372092bf346d26ea6f9fa5f/",
+      "/scarlett/records/deposit/46f34854a5ef413ba52a42d62d9fe836f8f92f3ccde11d8e9fc3c30f5c8d546e/",
+      "/scarlett/records/deposit/f46b0a651b30baa0f095bbf0c5037bfad3ae9e975d711c7038fbffcd6c3e3fea/",
+      "/scarlett/records/deposit/8a93b4ff6d54431ec4bda6cc51a2c7b914b2d00baf3c9bc13b3a1f1e28d3fa39/",
+      "/scarlett/records/deposit/41f095618b8fbcc0724b3ef09077a9cd541ae2ada658453d37b4a5ff07c37f21/",
+      "/scarlett/records/deposit/17e18146e58643b1afda1fa5182f245559c2cfe51005bce9cb4d2ef8d388925d/",
+      "/scarlett/records/deposit/d0527a4ea483e93bb4183be67573a1c9f1dbce94205aefedfbf0ba5d5fbfba1d/",
+      "/scarlett/records/deposit/2874220c784959d3f39fc8db22e86bf05e3d0a988710f5cae4190db6c82cfc3a/",
+      "/scarlett/records/deposit/112af7103ee9ea3da548c3370d6585b17f6ed12aad7dc6ad94106f7d34305a65/",
+      "/scarlett/records/deposit/5291ef16ff49c59964c8d1ceb4c46dec7ea44ec55d5f26cf31dfb59c1dbf3bba/",
+      "/scarlett/records/deposit/f0000163cc148ddc6b65bebe4cee1c8c4f0bfdc2a65108c2d238cab8a9222a27/",
+      "/scarlett/records/deposit/081813392e61b4b068544195ee0cf14984ba61fb1deebd6b4776da157bd16e44/",
+      "/scarlett/records/deposit/7b14be66053a483717e524243819171beadfb5528a5048073777fa54672af3ab/",
+      "/scarlett/records/deposit/fc39b8722ceaf015e8ac52f55752fcd968da6cdd4fd049ca658c6b78b2b356fe/",
+      "/scarlett/records/deposit/2885c25c9c43b966cd332a65648dcb2e27228c3eb34e83ee06f009a934d48066/",
+      "/scarlett/records/deposit/4cea481296bff0134b30f68c1a2db8063003cc82cf01bad0e2c1a8a8f232813e/",
+      "/scarlett/records/deposit/44fa8459101dec75f3319cd9d0665b17abd3a4012465066832040faff541470f/",
+      "/scarlett/records/deposit/dd7df109802913a67492ba2105c06d379669cbee239540215550a08ddabbb27b/",
+      "/scarlett/records/deposit/4aca0d9183d2e13353ec454b19ad3220b2280b60d701e4b62f8c8116d37bcb24/",
+      "/scarlett/records/deposit/361225c6de34ceaebfd7dcd4ac3308aadfae13fee77bc8e7a6d3c6c58e014815/",
+      "/scarlett/records/deposit/120dcf90d50293e78bda04920a4ce7a6fe5780073c8f8ec1209968a0e98c947e/"
     ],
     "west_hall_exercise": {
       "downloads": [
@@ -1225,6 +1655,59 @@
         "white_pixels_preserved": 199939
       }
     },
-    "portrait_proof_scope": "Two square portraits were rendered in the x86-64 native graphics guest. The five roster relief plates use a spatial mask rendered in the same guest and composited on the host. Screen inspection covers detailed and small exports. Physical print reproduction remains open."
+    "portrait_proof_scope": "Two square portraits were rendered in the x86-64 native graphics guest. The five roster relief plates use a spatial mask rendered in the same guest and composited on the host. Screen inspection covers detailed and small exports. Physical print reproduction remains open.",
+    "pdf_structure": {
+      "files": 42,
+      "pages": 820,
+      "previous_files_with_reader_diagnostics": 42,
+      "current_files_with_reader_diagnostics": 0,
+      "visually_unchanged_pages": 806,
+      "table_checks": {
+        "publications/acr/red-and-white.pdf": {
+          "row_headers": 18,
+          "data_cells_with_verified_column_and_row_ids": 54
+        },
+        "publications/acr/bas-relief.pdf": {
+          "row_headers": 18,
+          "data_cells_with_verified_column_and_row_ids": 54
+        },
+        "publications/scarlett/brand/colour.pdf": {
+          "row_headers": 7,
+          "data_cells_with_verified_column_and_row_ids": 7
+        },
+        "publications/scarlett/brand/bas-relief.pdf": {
+          "row_headers": 7,
+          "data_cells_with_verified_column_and_row_ids": 7
+        }
+      },
+      "test": "Poppler structure read, tagged header associations, PDFium rendering and bookmark comparison.",
+      "archive_diagnostic_matches": 268,
+      "limits": "Tag-tree checks used Poppler and programmatic header associations. Screen-reader sessions with participants and physical printer observations remain open."
+    },
+    "office_proof_record": {
+      "recognized_overviews": 4,
+      "accepted_page_selections": 3,
+      "rejected_page_selections": 7,
+      "protected_conflicting_record": true,
+      "prior_pdf_identified_as_outside_index": true,
+      "paper_evidence_required": true,
+      "typed_observations_preserved": true,
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "keyboard_skip": true,
+      "manual_fields_without_script": true,
+      "offline_host_requests": 0,
+      "public_download_exact": false,
+      "paper_layouts": {
+        "blank-A4": 2,
+        "blank-Letter": 2,
+        "filled-Letter": 2,
+        "handwritten-Letter": 2
+      }
+    }
   }
 }

@@ -30,6 +30,8 @@ Organizations can use ACR independently. Scarlett relies on it for claim review 
 
 The protocol overview and its specification are available in red and white and in neutral bas-relief. Both treatments carry the same passages and page references. [Choose an ACR PDF](https://kirtusj.github.io/scarlett/publications/documents/#acr) · [Review commission templates](https://kirtusj.github.io/scarlett/design-system/templates/) · [ACR publication artwork](https://kirtusj.github.io/scarlett/design-system/module-covers/#acr)
 
+For a paper check, transcribe the object, intended use and recorded words from one row of the page 4 register. The [office-printer proof record](https://kirtusj.github.io/scarlett/design-system/print-proof/) keeps the page selection, printer settings and observed result together.
+
 ## Publication records and reference materials
 
 Use a printed section reference to recover its passage, or identify a complete saved PDF by its contents. Publication notices describe the affected material and the scope of a correction. [Printed reference index](https://kirtusj.github.io/scarlett/publications/documents/requirements/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Design system](https://kirtusj.github.io/scarlett/design-system/)
