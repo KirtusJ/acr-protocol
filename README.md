@@ -1,23 +1,32 @@
+<img src="editions/2026-12-03/04/artwork/acr-wordmark.png" alt="ACR protocol mark in Rodrick red and white" width="100" align="right">
+
 # Adversarial Claim Review
 
-Adversarial Claim Review (ACR) is Kirtus Justus’s method for examining a claim against a declared criterion. Its protocol overview describes the commission, the coverage of a check, the finding, the limits of the evidence and the handling of new information.
+Adversarial Claim Review (ACR), created by Kirtus Justus, is a method for examining a claim against a declared criterion. The protocol overview is for people commissioning a review, checking the evidence or receiving a finding.
 
-## Current edition
+**Edition 04** · ACR-OV-04 · Reference edition · 3 December 2026. [Open the family catalogue](https://kirtusj.github.io/scarlett/acr/).
 
-Edition 03 was issued on 3 December 2026. The two visual treatments share the same substantive text and section order. Open the PDF to read the paginated edition. The downloadable HTML print master includes the document artwork.
+## Reading copies
 
-**Standard edition**  
-[PDF overview](editions/2026-12-03/03/acr.pdf) · [Downloadable HTML print master](editions/2026-12-03/03/acr.html)
+| Treatment | Paginated document | Source |
+| --- | --- | --- |
+| Standard | [Open standard PDF](https://kirtusj.github.io/scarlett/editions/04/acr.pdf) | [Standard HTML print master](editions/2026-12-03/04/acr.html) |
+| Bas-relief | [Open bas-relief PDF](https://kirtusj.github.io/scarlett/editions/04/acr-relief.pdf) | [Bas-relief HTML print master](editions/2026-12-03/04/acr-relief.html) |
 
-**Bas-relief edition**  
-[PDF overview](editions/2026-12-03/03/acr-relief.pdf) · [Downloadable HTML print master](editions/2026-12-03/03/acr-relief.html)
+Each PDF has a dedicated cover, linked contents on page two and a final appendix. Both treatments follow the same substantive text and section order. The HTML files are downloadable print masters. For a saved or printed page, match its identifier against the [ACR-OV-04 issue and correction record](https://kirtusj.github.io/scarlett/records/acr-ov-04/).
 
-The [public library](https://kirtusj.github.io/scarlett/) provides direct downloads. For a saved or printed copy, match the printed issue identifier against the [corrections index](https://kirtusj.github.io/scarlett/corrections/).
+## Worked example
 
-## Production convention
+The worked review follows Figure 6 across two proofs. Proof A identifies PH-18 revision 03. Proof B assigns the same figure number to PH-41 revision 01. The complete register IR-7, frozen at 09:00 UTC on 3 December, records a caption check for PH-41 revision 01. It contains no crop check for that image revision. The disposition applies to the register claim.
 
-Each publication cycle includes both visual treatments. Each PDF has a dedicated cover, a linked table of contents on page two and a closing appendix. The standard protocol cover uses Rodrick red (#A41E11) and white. Reading pages use dark neutral text on white. The bas-relief treatment uses a white-on-white mark with neutral shadows and remains achromatic throughout.
+Open [Identify the object](https://kirtusj.github.io/scarlett/editions/04/acr.pdf#page=4) and [Evaluate the evidence](https://kirtusj.github.io/scarlett/editions/04/acr.pdf#page=5) in the standard PDF. The [edition verification record](editions/2026-12-03/04/verification.json) gives the tested conditions and the remaining limits.
 
-Publication teams can find the shared rules, working examples and identity assets in the [versioned design system](https://kirtusj.github.io/scarlett/design-system/03/).
+## Authority and production
 
-The [verification record](editions/2026-12-03/03/verification.json) documents the internal production self-checks and their limits. The [edition archive](https://kirtusj.github.io/scarlett/archive/) preserves earlier reading copies.
+The ACR Core Specification governs the method. The organization commissioning a review identifies the reviewer’s mandate, the decision owner and the authority for any action. The enterprise overview and its worked checks are instructional. The family verification record describes the production self-checks.
+
+The [shared design system](https://kirtusj.github.io/scarlett/design-system/04/) includes the protocol title, mark, neutral reading pages and print treatments. The standard cover uses Rodrick red (#A41E11) and white. The bas-relief edition is achromatic throughout. The [edition artwork](editions/2026-12-03/04/artwork/) provides the two reproduction treatments.
+
+## Archive
+
+Find the PDFs and records for earlier issues in the [edition archive](https://kirtusj.github.io/scarlett/archive/). The [corrections index](https://kirtusj.github.io/scarlett/corrections/) lets a reader locate the applicable issue by its printed identifier.

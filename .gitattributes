@@ -1,6 +1,9 @@
 *.pdf binary
 *.png binary
 *.webp binary
-*.html -text
-*.css -text
-*.json -text
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+editions/** -text
+design-system/** -text
