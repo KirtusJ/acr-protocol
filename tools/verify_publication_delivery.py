@@ -3,6 +3,8 @@ from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 import json
 from pathlib import Path
+from tempfile import TemporaryFile
+from zipfile import ZipFile
 import re
 import subprocess
 from urllib.request import Request, urlopen
@@ -47,6 +49,40 @@ def verify_case_material(records, expected_paths):
         print(f"Verified case material {relative}", flush=True)
 
 
+def verify_collections(report):
+    for treatment, entry in report["document_library"]["complete_collections"].items():
+        url = entry["url"]
+        name = treatment + "-collection.zip"
+        if url != PORTAL + "/scarlett/publications/documents/collections/" + name:
+            raise ValueError(f"Unexpected collection URL {url}")
+        expected = {row["name"]: row["sha256"] for row in report["reading_copies"]
+                    if (row["treatment"] == "Bas-relief") == (treatment == "bas-relief")}
+        with TemporaryFile() as local, request(url) as response:
+            fingerprint = sha256()
+            for block in iter(lambda: response.read(1024 * 1024), b""):
+                local.write(block)
+                fingerprint.update(block)
+            if local.tell() != entry["bytes"] or fingerprint.hexdigest() != entry["sha256"]:
+                raise ValueError(f"ZIP contents differ for {name}")
+            with request(url + ".sha256") as checksum:
+                if checksum.read() != f"{fingerprint.hexdigest()}  {name}\n".encode():
+                    raise ValueError(f"ZIP checksum differs for {name}")
+            with ZipFile(local) as archive:
+                members = archive.namelist()
+                if set(members) != set(expected) | {"SHA256SUMS", entry["offline_index"]} or len(members) != len(expected) + 2:
+                    raise ValueError(f"Unexpected collection members in {name}")
+                listed = archive.read("SHA256SUMS").decode("utf-8").splitlines()
+                if sorted(listed) != sorted(f"{h}  {n}" for n, h in expected.items()):
+                    raise ValueError(f"PDF checksum inventory differs for {name}")
+                for filename, digest in expected.items():
+                    if sha256(archive.read(filename)).hexdigest() != digest:
+                        raise ValueError(f"PDF contents differ in {name} for {filename}")
+                if archive.testzip() is not None:
+                    raise ValueError(f"Damaged archive member in {name}")
+        print(f"Verified {name} and {len(expected)} extracted PDF digests.", flush=True)
+
+
+
 def main():
     report = json.loads((ROOT / "publications/verification.json").read_text(encoding="utf-8"))
     records = report["reading_copies"]
@@ -79,6 +115,7 @@ def main():
             print(f"Verified {path}", flush=True)
     print(f"Verified {len(records)} PDFs against the public register and both repository snapshots. Poppler read each published tag tree.")
 
+    verify_collections(report)
     checks = report["current_release_checks"]
     case_dir = "/scarlett/publications/acr/evidence/"
     exercise_dir = "/scarlett/publications/acr/evaluation/west-hall/"
