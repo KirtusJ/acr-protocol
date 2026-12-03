@@ -1,77 +1,166 @@
 {
   "publication_date": "2026-12-03",
   "protocol": "ACR Protocol v1.0.0",
-  "scope": "Production review of the four guides, their browser reading copies, the shared design system and the saved-copy and print-inspection workflows.",
-  "reviewer": "Codex",
-  "checked_utc": "2026-12-03T16:45:15.704088+00:00",
+  "scope": "Digital production review of four guides, their cited sources, the shoulder visible in Scarlett’s panoramic banners, and publication records.",
   "reading_copies": {
     "publications/scarlett/colour.pdf": {
-      "sha256": "2fe11afdf73dc921a7a6fd4d6ad0383f0f8a71e37686598afd26a89daff55fbc",
-      "treatment": "Colour",
+      "sha256": "49d43b0e49def0200da8494c4ee724538202f0efefbdca167504a872bd0050e0",
       "pages": 11,
+      "treatment": "Colour",
       "structure": {
         "bookmarks": 31,
         "toc_rows": 10,
-        "named_links": 45,
-        "all_links": 45,
+        "named_links": 48,
+        "all_links": 48,
         "leaf_images_with_alt": 9,
         "scoped_headers": 22
       },
-      "print_example_page": 8
+      "reference_note_page": 8
     },
     "publications/scarlett/bas-relief.pdf": {
-      "sha256": "ad2c81f820a9bff696a7f454da7a4f1c6d1ef9493982e3004d05e5dc50dcb780",
-      "treatment": "Bas-relief",
+      "sha256": "af36388e212728886f3a56b39bc61dff6cdf84623387eb8a2ac257fd3c22e3cd",
       "pages": 11,
+      "treatment": "Bas-relief",
       "structure": {
         "bookmarks": 31,
         "toc_rows": 10,
-        "named_links": 45,
-        "all_links": 45,
+        "named_links": 48,
+        "all_links": 48,
         "leaf_images_with_alt": 9,
         "scoped_headers": 22
       },
-      "print_example_page": 8
+      "reference_note_page": 8
     },
     "publications/acr/red-and-white.pdf": {
-      "sha256": "47e76c956fd41fca3b079a0fccb6d2f7575d95bd894141678e3a92bdfd782d0e",
-      "treatment": "Red and white",
+      "sha256": "2598e5791f61ba3db0ae060f25b9d21c2e75f89a5acddddc4be9157f029a38b2",
       "pages": 9,
+      "treatment": "Red and white",
       "structure": {
         "bookmarks": 30,
         "toc_rows": 8,
-        "named_links": 39,
-        "all_links": 39,
+        "named_links": 43,
+        "all_links": 43,
         "leaf_images_with_alt": 1,
         "scoped_headers": 19
       },
-      "print_example_page": 7
+      "reference_note_page": 7
     },
     "publications/acr/bas-relief.pdf": {
-      "sha256": "9535eb18ea46b0123fe696a2cfe4d6545fe45da08bf6d2907c74196e7788480a",
-      "treatment": "Bas-relief",
+      "sha256": "2718188be823740fccb577bcb886bc8d90cbdf7e382aa1dde756ac60b378663a",
       "pages": 9,
+      "treatment": "Bas-relief",
       "structure": {
         "bookmarks": 30,
         "toc_rows": 8,
-        "named_links": 39,
-        "all_links": 39,
+        "named_links": 43,
+        "all_links": 43,
         "leaf_images_with_alt": 1,
         "scoped_headers": 19
       },
-      "print_example_page": 7
+      "reference_note_page": 7
     }
   },
   "editorial_review": {
-    "finding": "The two treatments in each family carry the same substantive text. Scarlett’s example on page 8 distinguishes a legible caption from the feather boundary being examined. Page 7 of ACR distinguishes an observation about printed paths from the authority to publish.",
-    "source": "Tagged PDFs, source HTML, browser reading copies and rendered page comparisons.",
+    "source_register": "https://kirtusj.github.io/scarlett/design-system/sources/",
+    "primary_entries": 23,
+    "finding": "The Scarlett quotation example identifies the passage and its source. The ACR example identifies its governing clause, assessment terminology and case evidence. Each pair has matching substantive text.",
     "rendered_pages": 40,
-    "comparison_resolution_dpi": 72,
-    "changed_pages_inspected_at_dpi": 130
+    "comparison_dpi": 72,
+    "inspected_example_dpi": 130
+  },
+  "artwork": {
+    "finding": "The nape transitions into the mantle along the curve of the full-body portrait. A comparison against the prior native render localizes the change to the shoulder in both panoramic crops. The close facial covers reproduce the same visible image.",
+    "native_rendering": "PCP Native Studio SVGProof",
+    "assets": {
+      "scarlett-splash": {
+        "source_sha256": "bed4f53ad231001b286d2fcf8143ffa9345edd877de0562fd41043508bfb7dc2",
+        "native_RGB_digest": "2c6b54630a2deac201f4d9b059ea2add11bfb77e568b90fae6ced0b08b289cc4",
+        "png_sha256": "189b34f2b3b6e2359a585e76bd76f18a4122facc122238f0ca2e4376b0fbb8db",
+        "changed_pixel_bounds": null,
+        "image_size": [
+          2552,
+          3579
+        ],
+        "verified_guest_frame_pixels": 2073600
+      },
+      "scarlett-cover-relief": {
+        "source_sha256": "a7946fca95ace220b095bdc7f3203ebd1ed2612f8d2e49468fd0d206d6d95346",
+        "native_RGB_digest": "33a4b39fb301cd054f18127b805472e72d30c4a5b7d985f1dcb4c9c36e8d5284",
+        "png_sha256": "80d61501f3fb82f9af1909ffe2f8cb363663a2ff388e95aa161cc908872eb172",
+        "changed_pixel_bounds": null,
+        "image_size": [
+          2552,
+          3579
+        ],
+        "verified_guest_frame_pixels": 2073600
+      },
+      "scarlett-colour": {
+        "source_sha256": "efb134de1d329a6caa06087734c05640d6106dbbb9ba564eebfc5c6d3a7ce38a",
+        "native_RGB_digest": "c3dab75d6fef1aa00bb2d9d33d711774b3da95982ede498c8e6324dec6a1bd34",
+        "png_sha256": "5967aa05e8bcc593ca4f59058f5ecea5e1bca550ea449c876008285141aeda3c",
+        "changed_pixel_bounds": [
+          270,
+          89,
+          425,
+          256
+        ],
+        "image_size": [
+          1512,
+          256
+        ],
+        "verified_guest_frame_pixels": 2073600,
+        "left_mantle_edge": {
+          "sample_rows": [
+            120,
+            145,
+            165,
+            190,
+            215,
+            240,
+            255
+          ],
+          "previous_x": [
+            405,
+            403,
+            400,
+            398,
+            395,
+            394,
+            393
+          ],
+          "corrected_x": [
+            400,
+            385,
+            365,
+            330,
+            302,
+            283,
+            271
+          ]
+        }
+      },
+      "scarlett-relief": {
+        "source_sha256": "1d5a0e91427e7928809e2c9ebc9ee21e4e539fe4d5b776856cea485f547da4bd",
+        "native_RGB_digest": "5d4a9c522b6a0ddf4aa8489ff304a38674e2b894802c9f25e560a0ecdcd41e14",
+        "png_sha256": "d55e9f4414f1ce571752a704983eb250d9280c2c604729b154d20e3a9536942b",
+        "changed_pixel_bounds": [
+          270,
+          91,
+          425,
+          256
+        ],
+        "image_size": [
+          1512,
+          256
+        ],
+        "verified_guest_frame_pixels": 2073600
+      }
+    }
   },
   "public_names": {
-    "current_html_documents_checked": 21,
-    "finding": "Scarlett retains its publication name. ACR Protocol v1.0.0 is the protocol designation."
+    "current_html_documents_checked": 26,
+    "protocol": "ACR Protocol v1.0.0",
+    "editorial_brand": "Scarlett"
   },
   "print_record": {
     "sha256": "85bd94c2851277f520a7bc787adad43cac77990015563ddc55a58789f384db3f",
@@ -102,35 +191,26 @@
     "minimum_readable_print_type_pt": 12.0
   },
   "saved_copy_check": {
-    "register_sha256": "46707544b88229c065acea308e74c1acb6e8e114dc9707237b37c919bab2b120",
-    "historical_pdfs": 50,
+    "register_sha256": "0fe3891f94bbc06c437b554f12487e1144b4e3535f02a59e9a98d0e1aa736867",
+    "historical_pdfs": 54,
     "current_pdfs": 4,
-    "files_exercised": 54,
-    "adverse_cases": 24,
-    "source": "Full file digests, the original commits and public family records. The four previously current files now resolve to individual deposit records."
+    "files_exercised": 58,
+    "adverse_cases": 27
   },
   "web_reading": {
-    "keyboard_and_layout_checks": 63,
-    "saved_and_current_copy_journeys": 8,
+    "keyboard_and_layout_checks": 78,
+    "source_journeys": [
+      {
+        "family": "scarlett",
+        "url": "https://kirtusj.github.io/scarlett/design-system/sources/"
+      },
+      {
+        "family": "acr",
+        "url": "https://kirtusj.github.io/scarlett/design-system/sources/"
+      }
+    ],
+    "saved_and_current_copy_journeys": 12,
     "requests_after_file_selection": 0
   },
-  "references": [
-    {
-      "url": "https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html",
-      "application": "Acrobat’s scaling settings can affect the printed area. The proof record captures this setting for the sheet examined."
-    },
-    {
-      "url": "https://www.w3.org/WAI/tutorials/forms/labels/",
-      "application": "Visible, associated labels identify controls. The browser checks establish the behavior exercised in this record."
-    },
-    {
-      "url": "https://carbondesignsystem.com/components/form/usage/",
-      "application": "Related inputs are grouped by task. The desk completing the record determines whether the print serves its intended use."
-    },
-    {
-      "url": "https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files",
-      "application": "Each permanent deposit points to a particular commit. The complete file digest binds the PDF content."
-    }
-  ],
-  "limits": "The checks cover digital files and browser output. A physical sheet, device, stock and operator observations are required for a paper finding. Independent protocol conformity and use across screen readers were outside this production review."
+  "limits": "Screen and virtual-print checks establish digital behavior. Relief reproduction on office paper requires examination of an identified sheet, printer and stock. Independent protocol conformity was outside this production review."
 }
