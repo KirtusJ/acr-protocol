@@ -1,0 +1,112 @@
+{
+  "publication_date": "2026-12-03",
+  "protocol": "ACR Protocol v1.0.0",
+  "assessment": "Production checks of the published guides and library by Codex.",
+  "reading_copies": {
+    "publications/scarlett/colour.pdf": {
+      "treatment": "Colour",
+      "sha256": "6843c543dd0fefc592b254a9a005143a85fc25fe63051e367b9a9af6979dcb09",
+      "pages": 11,
+      "structure": {
+        "bookmarks": 31,
+        "toc_rows": 10,
+        "named_links": 44,
+        "all_links": 44,
+        "leaf_images_with_alt": 9,
+        "scoped_headers": 22
+      }
+    },
+    "publications/scarlett/bas-relief.pdf": {
+      "treatment": "Bas-relief",
+      "sha256": "1da832b73c5df77f16f18de34acdba4013b7fa288ffbc9102e5c67fa0875c0ab",
+      "pages": 11,
+      "structure": {
+        "bookmarks": 31,
+        "toc_rows": 10,
+        "named_links": 44,
+        "all_links": 44,
+        "leaf_images_with_alt": 9,
+        "scoped_headers": 22
+      }
+    },
+    "publications/acr/red-and-white.pdf": {
+      "treatment": "Red and white",
+      "sha256": "0d1c8afc18f7b9a401dd547958291613c4177f56f93f5def4990b42f02e93266",
+      "pages": 9,
+      "structure": {
+        "bookmarks": 30,
+        "toc_rows": 8,
+        "named_links": 39,
+        "all_links": 39,
+        "leaf_images_with_alt": 1,
+        "scoped_headers": 19
+      }
+    },
+    "publications/acr/bas-relief.pdf": {
+      "treatment": "Bas-relief",
+      "sha256": "417679c7c15b93df3b9100f843fe19a9fb58b42a3f798799a40340bf4687c434",
+      "pages": 9,
+      "structure": {
+        "bookmarks": 30,
+        "toc_rows": 8,
+        "named_links": 39,
+        "all_links": 39,
+        "leaf_images_with_alt": 1,
+        "scoped_headers": 19
+      }
+    }
+  },
+  "reader_checks": {
+    "scarlett": {
+      "sha256": "ebb99e33b0d39b838f2f2db639ddb1032694c0ef2aca47bfda343bf5674b878f",
+      "complete_sections": 10,
+      "headings": 30,
+      "paragraphs": 38,
+      "ordered_table_cells": 60,
+      "tables": 5,
+      "figures": 8,
+      "matched_pdf_page_references": 11
+    },
+    "acr": {
+      "sha256": "eb566a5c4c8dff7ea9d1a045e8aacde18cb93ae7cfd83ee3e09a941b9f758a75",
+      "complete_sections": 8,
+      "headings": 29,
+      "paragraphs": 32,
+      "ordered_table_cells": 76,
+      "tables": 5,
+      "figures": 0,
+      "matched_pdf_page_references": 9
+    }
+  },
+  "publication_identity": "Current print text, PDF properties, bookmarks, links, image alternatives and browser text were examined for publication names and numbering.",
+  "library_checks": {
+    "current_html_pages": 16,
+    "current_resources": 69,
+    "keyboard_and_layout_checks": 48,
+    "tested_widths_in_pixels": [
+      320,
+      390,
+      1280
+    ],
+    "working_example_checks": 15,
+    "first_screen": "Both guide links were visible and operable at each tested viewport, including 320 × 568 pixels."
+  },
+  "copy_identification": {
+    "current_files": 4,
+    "historical_files": 46,
+    "register_sha256": "26691cd29fae75c53a59bf6cab512492c805b9107c4b6eea9980f8090017557e",
+    "scope": "The browser compared the bytes of each PDF against the public register. Renaming a file preserved its match. Changing its bytes prevented an exact match. File selection and comparison kept the file on the device."
+  },
+  "reader_tasks": "The catalogue example distinguishes an image reference from the intended use. Counting the six workshop entries by distinct account and recorded check-in gives four accounts. The decision record identifies the office that may act.",
+  "limits": "The review covers digital files and browser output. Physical reproduction of fine relief and use with assistive technology require direct trials. No independent conformity assessment was conducted.",
+  "design_references": [
+    {
+      "source": "https://helpx.adobe.com/ca/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html",
+      "application": "Position and page range for decorative artwork; evidence tables remain on white."
+    },
+    {
+      "source": "https://www.w3.org/TR/WebCryptoAPI/",
+      "application": "Local SHA-256 digest of the selected bytes; approval and publication authority are recorded separately."
+    }
+  ]
+}

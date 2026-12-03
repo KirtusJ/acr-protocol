@@ -7,3 +7,5 @@
 *.otf binary
 editions/** -text
 design-system/** -text
+publications/** -text
+branding/** -text
