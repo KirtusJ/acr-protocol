@@ -1,7 +1,7 @@
 {
-  "scope": "Method deposit inventories, publication identity, cover typography, PDF navigation, reading-copy correspondence and delivery.",
+  "scope": "Scarlett organizational website and editorial introductions, current publication files and notices for saved PDFs.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-03T21:30:26.844983+00:00",
+  "checked_utc": "2026-12-03T22:00:30.360135+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,16 +11,16 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 55239543,
-        "sha256": "c7dffc863a9673faa50e2c142da0a94daf3756ca02cea43f35bdfdde4164234c",
+        "bytes": 55240779,
+        "sha256": "a1c119e9050f1bfd5deec5e2fbfdd2d0e8ffd928aee81471fce985024f011158",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 30634548,
-        "sha256": "65411be75b33428652d6485038d72df42b8f5de6920a29d099a55ea682a8a13d",
+        "bytes": 30635992,
+        "sha256": "e661e788bab44750ef99d54a314395e5dc294cc724be58c5ed179cd0f8c8f4c5",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527
@@ -200,14 +200,14 @@
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "47e6644047d5005099575498659cb9d622f65ae86e56722d2b5737f1b003bb71",
+      "sha256": "5b89fab452bd3dd539f0f61a1c1684ce49dfb285e09aeb5831a9ee7ffd6754a7",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "fb04942178f87dd2ef6ff97c7b422756e82b71cf0d783323204d397f69a8f945",
+      "sha256": "01835bf26871640cc2bf5a2ead6aec474c0d8e865c55d5c46ec20aa7326d98bf",
       "pages": 10
     },
     {
@@ -312,14 +312,14 @@
       "path": "/scarlett/publications/scarlett/brand/colour.pdf",
       "name": "scarlett-brand-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "0e7269ac35168f51fae6b3e09b17c88cf8ce954a6d44a85c50a8f4b322109f42",
+      "sha256": "6d2aa1b43d7a3bacd9256ad8e905bb5985f40e5cc444d8042bf9477307988e9f",
       "pages": 7
     },
     {
       "path": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "name": "scarlett-brand-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "e6096398ff4331ef31707dea5b36560755e2817f24dca87a10cffbfb7f6d3c2a",
+      "sha256": "f20939fa7f3814bc7cc25fc69f06ed0a22a0086261776faa7baee55696a53d7a",
       "pages": 7
     }
   ],
@@ -336,11 +336,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 294,
+    "registered_saved_copies": 298,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 338,
+    "html_pages_checked": 347,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -476,7 +476,7 @@
           },
           {
             "title": "Adversarial Claim Review",
-            "top": 441
+            "top": 461
           }
         ]
       },
@@ -535,66 +535,114 @@
       "Quality Assurance",
       "Statistics"
     ],
-    "method_deposit": {
-      "deposit_files": 45,
-      "historical_files": 58,
-      "historical_files_present": 24,
-      "historical_files_outside_deposit": 34
-    },
-    "method_manifest": "https://kirtusj.github.io/scarlett/publications/scarlett/method/deposit-manifest.json",
-    "coverage": "Counts cover the enumerated file, bookmark and page populations. They do not estimate a user success rate.",
-    "bookmark_and_page_checks": {
-      "pages": 820,
-      "bookmarks": 1664,
-      "pdfs": 42,
-      "neutral_pages": 410
-    },
-    "repeated_bookmark_labels_corrected": 250,
-    "prior_pdfs_deposited": 42,
-    "additional_download_aliases": [
-      "publications/scarlett/bas-relief.pdf",
-      "publications/scarlett/colour.pdf",
-      "publications/acr/specification/document.pdf",
-      "publications/scarlett/modules/core/specification/bas-relief.pdf",
-      "publications/scarlett/modules/core/specification/colour.pdf",
-      "publications/scarlett/modules/core/specification/document.pdf",
-      "publications/scarlett/modules/cryptography/overview/document.pdf",
-      "publications/scarlett/modules/cryptography/specification/document.pdf",
-      "publications/scarlett/modules/engineering/overview/document.pdf",
-      "publications/scarlett/modules/engineering/specification/document.pdf",
-      "publications/scarlett/modules/mathematics/overview/document.pdf",
-      "publications/scarlett/modules/mathematics/specification/document.pdf",
-      "publications/scarlett/modules/quality-assurance/overview/document.pdf",
-      "publications/scarlett/modules/quality-assurance/specification/document.pdf",
-      "publications/scarlett/modules/science/overview/document.pdf",
-      "publications/scarlett/modules/science/specification/document.pdf",
-      "publications/scarlett/modules/statistics/overview/document.pdf",
-      "publications/scarlett/modules/statistics/specification/document.pdf"
-    ],
-    "cover_ink": {
-      "publications/acr/red-and-white.pdf": {
-        "(0, 0, 0)": "ACRProtocolv1.0.0ACRProtocolv1.0.0·Redandwhite·3December2026Publicationrecordkirtusj.github.io/scarlett/records/acr/",
-        "(164, 30, 17)": "AdversarialClaimReview"
+    "notice_census": {
+      "registered_file_identities": 298,
+      "current": 42,
+      "files_with_one_or_more_indexed_notices": 50,
+      "assignments_by_notice": {
+        "sc-cat-06-01": 4,
+        "cover-08-paper": 4,
+        "paper-record-address": 4,
+        "pdf-bookmarks": 40
       },
-      "publications/acr/bas-relief.pdf": {
-        "(0, 0, 0)": "ACRProtocolv1.0.0ACRProtocolv1.0.0·Bas-relief·3December2026Publicationrecordkirtusj.github.io/scarlett/records/acr/",
-        "(34, 34, 34)": "AdversarialClaimReview"
+      "repeated_bookmark_labels": 262,
+      "scope": "Counts cover registered PDFs and the four indexed notice types. A file can be associated with more than one notice."
+    },
+    "updated_pdfs": [
+      {
+        "path": "publications/acr/red-and-white.pdf",
+        "pages": 10,
+        "bookmarks": 33,
+        "changed_pages": [
+          2
+        ]
+      },
+      {
+        "path": "publications/acr/bas-relief.pdf",
+        "pages": 10,
+        "bookmarks": 33,
+        "changed_pages": [
+          2
+        ]
+      },
+      {
+        "path": "publications/scarlett/brand/colour.pdf",
+        "pages": 7,
+        "bookmarks": 8,
+        "changed_pages": [
+          3,
+          7
+        ]
+      },
+      {
+        "path": "publications/scarlett/brand/bas-relief.pdf",
+        "pages": 7,
+        "bookmarks": 8,
+        "changed_pages": [
+          3,
+          7
+        ]
       }
+    ],
+    "other_current_pdfs_preserved_by_digest": 38,
+    "prior_overview_records": [
+      "records/deposit/47e6644047d5005099575498659cb9d622f65ae86e56722d2b5737f1b003bb71/",
+      "records/deposit/fb04942178f87dd2ef6ff97c7b422756e82b71cf0d783323204d397f69a8f945/",
+      "records/deposit/0e7269ac35168f51fae6b3e09b17c88cf8ce954a6d44a85c50a8f4b322109f42/",
+      "records/deposit/e6096398ff4331ef31707dea5b36560755e2817f24dca87a10cffbfb7f6d3c2a/"
+    ],
+    "website": {
+      "address": "https://kirtusj.github.io/scarlett/scarlett/",
+      "website_pages": 6,
+      "public_source_files": 18,
+      "unique_site_destinations_checked": 46,
+      "site_fragment_occurrences_checked": 15,
+      "heading_hierarchy_checked": true
     },
-    "page_content": "All 820 pages retained the extracted text of the preceding issue. Both ACR overview covers were compared by text colour and by raster outside the metadata areas. The other 818 rendered pages matched the preceding files at the tested scale.",
-    "editorial_checks": {
-      "html_pages": 71,
-      "headings_lists_paragraphs_and_captions": 5534,
-      "scope": "Reader pages outside numbered design and edition trees, the archive and deposit records. Checks covered repeated adjacent function words, common misspellings, empty link names and duplicate HTML IDs. Editorial review covered catalogue introductions, sources, descriptions and cover labels.",
-      "repaired_duplicate_id": "Core specification audience selector",
-      "remaining_duplicate_ids": 0
+    "editorial_review": {
+      "scope": "Six website sections, portal and protocol introductions, both repository introductions, brand print sources and both issued brand PDFs.",
+      "criteria": [
+        "Page purpose and intended reader",
+        "Specific claims and traceable worked examples",
+        "Independently drafted editorial language",
+        "Exact technical names, source material and quoted wording preserved"
+      ],
+      "checked_surfaces": 16,
+      "design_guidance": "https://kirtusj.github.io/scarlett/design-system/#editorial-review"
     },
-    "deposit_negative_controls": [
-      "modified content",
-      "missing file",
-      "unexpected file",
-      "repeated manifest path",
-      "incorrect historical classification"
-    ]
+    "website_and_file_checker_tests": {
+      "website_pages": 6,
+      "static_layout_tests": 24,
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "javascript_disabled_navigation": true,
+      "keyboard_menu_and_skip": true,
+      "notice_match_cases": [
+        [],
+        [
+          "sc-cat-06-01"
+        ],
+        [
+          "cover-08-paper"
+        ],
+        [
+          "paper-record-address"
+        ],
+        [
+          "cover-08-paper",
+          "paper-record-address"
+        ],
+        [],
+        [
+          "pdf-bookmarks"
+        ]
+      ],
+      "same_size_modified_file_rejected": true,
+      "malformed_notice_index_fallback": true
+    }
   }
 }

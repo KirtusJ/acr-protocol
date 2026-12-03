@@ -4,7 +4,9 @@
 
 Adversarial Claim Review (ACR) v1.0.0 defines how an organization commissions a review, tests a claim against evidence and records a finding for the person authorized to act. The commission identifies the question and its scope. The review record shows which evidence supports the finding, which alternatives were examined and what remains unresolved.
 
-Scarlett is a research, development and publishing organization that uses ACR in its own work and in collaborations. Its modules provide discipline-specific evidence criteria when selected for a review. Scarlett OS / ACR OS names the operating-system work within Scarlett’s product portfolio. The protocol can be used independently of that software. [Scarlett organization and products](https://kirtusj.github.io/scarlett/scarlett/)
+The [Figure 6 case on the Scarlett website](https://kirtusj.github.io/scarlett/scarlett/claim-review/) follows a catalogue claim from the register entry to the editor responsible for release. The [Scarlett module catalogue](https://kirtusj.github.io/scarlett/scarlett/technology/) identifies the discipline-specific methods available to a commission.
+
+Use the [saved PDF checker](https://kirtusj.github.io/scarlett/verify/) to identify a file and the notices indexed for it. Each notice names the affected document, printed cover or catalogue entry. [Publication notices](https://kirtusj.github.io/scarlett/corrections/)
 
 ## Protocol publications and governing text
 
