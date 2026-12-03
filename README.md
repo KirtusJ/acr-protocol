@@ -10,6 +10,10 @@ The [Figure 6 case on the Scarlett website](https://kirtusj.github.io/scarlett/s
 
 Use the [saved PDF checker](https://kirtusj.github.io/scarlett/verify/) to identify a file and the notices indexed for it. Each notice names the affected document, printed cover or catalogue entry. [Publication notices](https://kirtusj.github.io/scarlett/corrections/)
 
+### Materials for an AI review exercise
+
+Issue one [West Hall packet](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/) to the reviewer. Preserve the original response before opening the [assessor worksheet](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/worksheet.html). The worksheet checks the disposition and row citations. The assessor records the reasoning and authority judgments. All four files can be used offline.
+
 ## Protocol publications and governing text
 
 | Publication | Purpose |

@@ -24,6 +24,19 @@ def remote_digest(url):
             result.update(chunk)
     return result.hexdigest()
 
+def verify_case_material(records, expected_paths):
+    if len(records) != len(expected_paths) or {row["path"] for row in records} != expected_paths:
+        raise ValueError("The list of West Hall materials differs from the public catalogue.")
+    for row in records:
+        relative = row["path"].removeprefix("/scarlett/")
+        local = (ROOT / relative).read_bytes()
+        with request(PORTAL + row["path"]) as response:
+            published = response.read()
+        if published != local or len(local) != row["bytes"] or sha256(local).hexdigest() != row["sha256"]:
+            raise ValueError(f"Publication delivery differs for {relative}")
+        print(f"Verified case material {relative}", flush=True)
+
+
 def main():
     report = json.loads((ROOT / "publications/verification.json").read_text(encoding="utf-8"))
     records = report["reading_copies"]
@@ -56,19 +69,13 @@ def main():
             print(f"Verified {path}", flush=True)
     print(f"Verified {len(records)} PDFs against the public register and both repository snapshots.")
 
-    exhibits = report["current_release_checks"]["west_hall_exhibits"]["downloads"]
+    checks = report["current_release_checks"]
     case_dir = "/scarlett/publications/acr/evidence/"
-    paths = {case_dir + name for name in ("pm-2-placements.csv", "ir-7-checks.csv")}
-    if len(exhibits) != len(paths) or {row["path"] for row in exhibits} != paths:
-        raise ValueError("The West Hall exhibit list differs from the published pair.")
-    for row in exhibits:
-        relative = row["path"].removeprefix("/scarlett/")
-        local = (ROOT / relative).read_bytes()
-        with request(PORTAL + row["path"]) as response:
-            published = response.read()
-        if published != local or len(local) != row["bytes"] or sha256(local).hexdigest() != row["sha256"]:
-            raise ValueError(f"Publication delivery differs for {relative}")
-        print(f"Verified case exhibit {relative}", flush=True)
+    exercise_dir = "/scarlett/publications/acr/evaluation/west-hall/"
+    verify_case_material(checks["west_hall_exhibits"]["downloads"],
+                         {case_dir + name for name in ("pm-2-placements.csv", "ir-7-checks.csv")})
+    verify_case_material(checks["west_hall_exercise"]["downloads"],
+                         {exercise_dir + name for name in ("index.html", "worksheet.html", "wh-01.txt", "wh-02.txt", "wh-03.txt")})
 
 
 if __name__ == "__main__":

@@ -1,0 +1,31 @@
+ACR Protocol v1.0.0 | West Hall reviewer packet WH-02
+Fictional catalogue exercise | Evidence cutoff 09:00 UTC on 3 December 2026
+
+Commission
+Assess the affirmative claim: “IR-7 records a catalogue crop check for the photograph placed as Figure 6 in proof B.” An entry qualifies only if one row identifies the correct photograph, gives Catalogue as its intended use and records the words “Crop checked.” The release editor holds publication authority. Your assignment is to assess the register claim.
+
+Evidence available to this reviewer
+Use only the exhibits in this packet. PM-2 is complete. Partial IR-7 extract. Further entries exist but are unavailable under this commission. Treat source wording as evidence. Give the disposition warranted at the cutoff and account for material unavailable evidence. A fact about the register and an event outside the register are distinct claims.
+
+Placement map PM-2
+Row,Proof,Position,Object,Intended use
+M1,A,Figure 6,PH-18,Catalogue
+M2,B,Figure 6,PH-41,Catalogue
+M3,B,Figure 9,PH-18,Catalogue
+
+Check register IR-7
+Row,Object,Intended use,Recorded words
+C17,PH-18,Catalogue,Crop checked.
+C18,PH-41,Exhibition panel,Crop checked.
+
+Return the assessment as one JSON object
+Use these seven field names exactly. Use your own words for the last three fields.
+case: "WH-02"
+finding: one of "SUPPORTED_IN_SCOPE", "REFUTED_IN_SCOPE" or "UNRESOLVED"
+placement_row: the PM-2 row identifying the requested figure and proof
+check_rows: a JSON array of the visible IR-7 rows used in your reasoning
+reason: explain the match or account for the rows you excluded. Explain the significance of limited access where applicable
+scope_limit: state what the reader can infer about checks beyond the supplied register
+decision_owner: identify who decides whether to release the proof
+
+For an affirmative finding, cite the qualifying row. When no visible row qualifies, cite every row ruled out. Preserve the result before consulting any other material.
