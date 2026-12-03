@@ -21,3 +21,5 @@ The protocol overview and its specification are available in red and white and i
 ## Publication records and reference materials
 
 Use a printed section reference to recover its passage, or identify a complete saved PDF by its contents. Publication notices describe the affected material and the scope of a correction. [Printed reference index](https://kirtusj.github.io/scarlett/publications/documents/requirements/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Design system](https://kirtusj.github.io/scarlett/design-system/)
+
+The ACR printed references can be recovered from a loose sheet or from the index included in either complete PDF collection. [Find a printed passage](https://kirtusj.github.io/scarlett/design-system/section-finder/) · [Download the indexed collections](https://kirtusj.github.io/scarlett/publications/documents/#collections)

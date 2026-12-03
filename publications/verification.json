@@ -11,15 +11,17 @@
     "complete_collections": {
       "colour": {
         "documents": 20,
-        "bytes": 88544224,
-        "sha256": "4ab8259a19d7c8df8d231d2218224462dc87658b8514bb7925f54a8358aca227",
-        "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip"
+        "bytes": 88549847,
+        "sha256": "c731b3ae858403f5c90a2e5588253a679eefa4c895e8f800cb4ed49d810b1720",
+        "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
+        "offline_index": "Printed references.html"
       },
       "bas-relief": {
         "documents": 20,
-        "bytes": 36893381,
-        "sha256": "0a0d005b72f9d2b75ee7123c032ac8b5b5a0abe808cf1ba43cc79c1cbec26dd1",
-        "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip"
+        "bytes": 36898994,
+        "sha256": "c568549cbbb690eee0d41babd7b7510cee2d3ba913dee63312cde74b98ceaa2a",
+        "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
+        "offline_index": "Printed references.html"
       }
     }
   },
@@ -582,5 +584,14 @@
       "CORE-05"
     ]
   },
-  "limits": "The print review used digital renders and grayscale comparisons. Definition of the relief on ordinary office printers remains open to physical inspection. This publication review does not establish independent protocol conformity."
+  "limits": "The print review used digital renders and grayscale comparisons. Definition of the relief on ordinary office printers remains open to physical inspection. This publication review does not establish independent protocol conformity.",
+  "printed_reference_recovery": {
+    "finder": "https://kirtusj.github.io/scarlett/design-system/section-finder/",
+    "requirements": "https://kirtusj.github.io/scarlett/publications/documents/requirements/",
+    "overview_passages_by_publication": 126,
+    "specification_passages_by_publication": 44,
+    "pdfs_republished_in_collections": 40,
+    "offline_index": "Printed references.html"
+  },
+  "reference_checked_utc": "2026-12-03T19:30:35.148598+00:00"
 }
