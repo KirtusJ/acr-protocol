@@ -1,0 +1,133 @@
+{
+  "document": "ACR-OV-08",
+  "issued": "2026-12-03",
+  "status": "Reference edition",
+  "parent_review": "Publication identity, reader access, evidence, disposition, correction history and distribution",
+  "cover_review": "https://kirtusj.github.io/scarlett/design-system/08/graphic-review/#acr",
+  "source_and_artwork": "https://github.com/KirtusJ/acr-protocol/tree/main/editions/2026-12-03/08",
+  "checks": {
+    "files": {
+      "acr": {
+        "sha256": "067f14866f9428852ce6a98cb21f482969f29a7872732f0cb7188b79128e8084",
+        "pages": 8,
+        "bookmarks_checked": 25,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "acr-splash.pdf",
+        "native_plate_sha256": "93e5a30228a763c5d6309e610d249d69af70bbe1ea1a966f17ad8a7ead0b857a",
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      },
+      "acr-relief": {
+        "sha256": "407a3d92252ca5c3a13368cd62922ed4e41d2df6e3a41c5ab8c21ff3b448338d",
+        "pages": 8,
+        "bookmarks_checked": 25,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "acr-cover-relief.png",
+        "native_plate_sha256": "72e6075dbfb88b33d5f08d38f449c5bfe9124b71b255c33aa34182e34e3e756b",
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      }
+    },
+    "nested_review": "https://kirtusj.github.io/scarlett/design-system/08/graphic-review/#acr",
+    "reading_case": "A complete, partial and unreadable view of the same frozen register. Only the complete view supports the scoped refutation."
+  },
+  "files": [
+    {
+      "path": "acr-relief.html",
+      "bytes": 208848,
+      "sha256": "00be4bd5f70248d51619ebfb885194f35739fd5f43804bd3e2ae35fdf35682a6"
+    },
+    {
+      "path": "acr-relief.pdf",
+      "bytes": 315798,
+      "sha256": "407a3d92252ca5c3a13368cd62922ed4e41d2df6e3a41c5ab8c21ff3b448338d"
+    },
+    {
+      "path": "acr.html",
+      "bytes": 79520,
+      "sha256": "f7f7bb1ee19b85e656273420e2838577b36dbb743fd6016df3b8df3304f33fea"
+    },
+    {
+      "path": "acr.pdf",
+      "bytes": 187961,
+      "sha256": "067f14866f9428852ce6a98cb21f482969f29a7872732f0cb7188b79128e8084"
+    },
+    {
+      "path": "artwork/acr-art-verification.json",
+      "bytes": 14445,
+      "sha256": "cab42dec0a4c81981324d2677cfeaeb1500524775248d6becb36bb2519cf5708"
+    },
+    {
+      "path": "artwork/acr-cover-relief.png",
+      "bytes": 129289,
+      "sha256": "72e6075dbfb88b33d5f08d38f449c5bfe9124b71b255c33aa34182e34e3e756b"
+    },
+    {
+      "path": "artwork/acr-cover-relief.svg",
+      "bytes": 2451,
+      "sha256": "541fb1e18895b2785dc974541e8f5a9f6632d8339f0e5ee8b6e290f38d0dc2c4"
+    },
+    {
+      "path": "artwork/acr-relief.png",
+      "bytes": 32822,
+      "sha256": "30d066c9fc0c8d7e3f498b5ee57c948258d1e7b81c6ca3a235595f579dd6e5af"
+    },
+    {
+      "path": "artwork/acr-splash-guest.png",
+      "bytes": 437031,
+      "sha256": "266d6707dbcc3f00e941e6fbc2f4ea8198815ace54cb32da01434237682c1f8b"
+    },
+    {
+      "path": "artwork/acr-splash.pdf",
+      "bytes": 2915,
+      "sha256": "93e5a30228a763c5d6309e610d249d69af70bbe1ea1a966f17ad8a7ead0b857a"
+    },
+    {
+      "path": "artwork/acr-splash.png",
+      "bytes": 32259,
+      "sha256": "63c2348bfea2f4230103213aab48a55d58d407d319da3cbe3ee8a1cfe17235a1"
+    },
+    {
+      "path": "artwork/acr-splash.svg",
+      "bytes": 803,
+      "sha256": "88a97d5f8c585dae0d6f51712813360ef7111c6303587b883a256a195c5d6f5d"
+    },
+    {
+      "path": "artwork/acr-wordmark.png",
+      "bytes": 25394,
+      "sha256": "4662fb2529d4fdaa2ffc26b45f4d75dc1174482b3d9921aa32fb76bb451282cc"
+    }
+  ]
+}
