@@ -1,72 +1,70 @@
 {
   "publication_date": "2026-12-03",
   "protocol": "ACR Protocol v1.0.0",
-  "scope": "Digital production review of four guides, their cited sources, the shoulder visible in Scarlett’s panoramic banners, and publication records.",
+  "scope": "Digital production checks of the four published guides, printed section references, browser destinations, saved-file checks and original publication records.",
   "reading_copies": {
     "publications/scarlett/colour.pdf": {
-      "sha256": "49d43b0e49def0200da8494c4ee724538202f0efefbdca167504a872bd0050e0",
+      "sha256": "39363baa0ed821850c65fd3e1443fc670f255dd597f02cb5fadca17f29aecdc4",
       "pages": 11,
       "treatment": "Colour",
       "structure": {
         "bookmarks": 31,
         "toc_rows": 10,
-        "named_links": 48,
-        "all_links": 48,
+        "named_links": 50,
+        "all_links": 50,
         "leaf_images_with_alt": 9,
         "scoped_headers": 22
       },
-      "reference_note_page": 8
+      "printed_reference_example_page": 8
     },
     "publications/scarlett/bas-relief.pdf": {
-      "sha256": "af36388e212728886f3a56b39bc61dff6cdf84623387eb8a2ac257fd3c22e3cd",
+      "sha256": "80fdbbe6fd6ee0a35b9084465a179b392fcc3cf94364021516ea4d0d644d5319",
       "pages": 11,
       "treatment": "Bas-relief",
       "structure": {
         "bookmarks": 31,
         "toc_rows": 10,
-        "named_links": 48,
-        "all_links": 48,
+        "named_links": 50,
+        "all_links": 50,
         "leaf_images_with_alt": 9,
         "scoped_headers": 22
       },
-      "reference_note_page": 8
+      "printed_reference_example_page": 8
     },
     "publications/acr/red-and-white.pdf": {
-      "sha256": "2598e5791f61ba3db0ae060f25b9d21c2e75f89a5acddddc4be9157f029a38b2",
+      "sha256": "446f75539ace2736024c404a1e189a71b1532e81bbdeadf7d6b6513ab781b637",
       "pages": 9,
       "treatment": "Red and white",
       "structure": {
         "bookmarks": 30,
         "toc_rows": 8,
-        "named_links": 43,
-        "all_links": 43,
+        "named_links": 45,
+        "all_links": 45,
         "leaf_images_with_alt": 1,
         "scoped_headers": 19
       },
-      "reference_note_page": 7
+      "printed_reference_example_page": 7
     },
     "publications/acr/bas-relief.pdf": {
-      "sha256": "2718188be823740fccb577bcb886bc8d90cbdf7e382aa1dde756ac60b378663a",
+      "sha256": "3b0fd925ab273da033bf6e9a8a3e05c1b3e84561e9fca551d43c2e1a5fcf5f9d",
       "pages": 9,
       "treatment": "Bas-relief",
       "structure": {
         "bookmarks": 30,
         "toc_rows": 8,
-        "named_links": 43,
-        "all_links": 43,
+        "named_links": 45,
+        "all_links": 45,
         "leaf_images_with_alt": 1,
         "scoped_headers": 19
       },
-      "reference_note_page": 7
+      "printed_reference_example_page": 7
     }
   },
   "editorial_review": {
+    "finding": "The worked examples identify a printed heading, carry the reader to the corresponding guide passage and explain how to check the correction record. The colour and relief treatments have matching substantive text.",
     "source_register": "https://kirtusj.github.io/scarlett/design-system/sources/",
-    "primary_entries": 23,
-    "finding": "The Scarlett quotation example identifies the passage and its source. The ACR example identifies its governing clause, assessment terminology and case evidence. Each pair has matching substantive text.",
     "rendered_pages": 40,
-    "comparison_dpi": 72,
-    "inspected_example_dpi": 130
+    "comparison_dpi": 72
   },
   "artwork": {
     "finding": "The nape transitions into the mantle along the curve of the full-body portrait. A comparison against the prior native render localizes the change to the shoulder in both panoramic crops. The close facial covers reproduce the same visible image.",
@@ -158,7 +156,7 @@
     }
   },
   "public_names": {
-    "current_html_documents_checked": 26,
+    "current_html_documents_checked": 31,
     "protocol": "ACR Protocol v1.0.0",
     "editorial_brand": "Scarlett"
   },
@@ -191,14 +189,14 @@
     "minimum_readable_print_type_pt": 12.0
   },
   "saved_copy_check": {
-    "register_sha256": "0fe3891f94bbc06c437b554f12487e1144b4e3535f02a59e9a98d0e1aa736867",
-    "historical_pdfs": 54,
+    "register_sha256": "0362f54e900eeb26555dd7c598ed95bf3d847b7a0b61f7f88d567b743a577e7c",
+    "historical_pdfs": 58,
     "current_pdfs": 4,
-    "files_exercised": 58,
-    "adverse_cases": 27
+    "files_exercised": 62,
+    "adverse_cases": 28
   },
   "web_reading": {
-    "keyboard_and_layout_checks": 78,
+    "keyboard_and_layout_checks": 93,
     "source_journeys": [
       {
         "family": "scarlett",
@@ -209,8 +207,41 @@
         "url": "https://kirtusj.github.io/scarlett/design-system/sources/"
       }
     ],
-    "saved_and_current_copy_journeys": 12,
+    "saved_and_current_copy_journeys": 16,
     "requests_after_file_selection": 0
   },
-  "limits": "Screen and virtual-print checks establish digital behavior. Relief reproduction on office paper requires examination of an identified sheet, printer and stock. Independent protocol conformity was outside this production review."
+  "limits": "Screen and virtual-print checks establish digital behavior. Relief reproduction on office paper requires examination of an identified sheet, printer and stock. Independent protocol conformity was outside this production review.",
+  "detached_pages": {
+    "directory": "https://kirtusj.github.io/scarlett/design-system/section-finder/",
+    "section_source": "Actual PDF text and web anchors",
+    "examples": [
+      {
+        "family": "scarlett",
+        "page": 5,
+        "code": "SC-05.3",
+        "heading": "Source and placement of extract EX-12",
+        "returnedTo": "https://kirtusj.github.io/scarlett/design-system/section-finder/#scarlett",
+        "notice": "https://kirtusj.github.io/scarlett/corrections/#sc-cat-06-01"
+      },
+      {
+        "family": "acr",
+        "page": 4,
+        "code": "AC-04.1",
+        "heading": "Matching the photograph and its intended use",
+        "returnedTo": "https://kirtusj.github.io/scarlett/design-system/section-finder/#acr",
+        "notice": "https://kirtusj.github.io/scarlett/corrections/#cover-08-paper"
+      }
+    ],
+    "grayscale_dpi": 108,
+    "counterexample": "Within each treatment, four different complete file digests yield identical text and identical grayscale pixels for the examined sheet. A section reference identifies the passage. A file comparison establishes which deposit matches a complete PDF.",
+    "paper_examined": false,
+    "printed_codes": 53,
+    "cover_web_anchors": 2,
+    "archived_publication_identifiers": 24,
+    "adverse_inputs": 18,
+    "provenance": "Printed titles, page numbers and section references were compared with the actual PDFs in both treatments. The two covers have browser anchors. Their printed pages identify the publication by name.",
+    "source_digest": "a7111989563e9af46906296856a16644237dd5423f8e555e80cf2c7979efc5fe",
+    "static_destinations_checked": 90,
+    "local_search_requests": 0
+  }
 }

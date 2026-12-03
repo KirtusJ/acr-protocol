@@ -22,6 +22,8 @@ The protocol overview uses a single printed sheet to illustrate the scope of a f
 
 The source register directs readers to the governing ACR clauses and the NIST assessment guidance used for comparison. The case record supplies the evidence for the finding and identifies the office responsible for acting on it. [Publication sources](https://kirtusj.github.io/scarlett/design-system/sources/) · [Cited passage](https://kirtusj.github.io/scarlett/design-system/sources/#acr-core) · [Related publication deposits](https://kirtusj.github.io/scarlett/archive/#sources-deposits)
 
-## Identifying a saved copy and locating notices
+## Identifying a printed passage or a complete file
+
+A sheet marked AC-04.1 leads to the placement and check registers for the catalogue. Compare its heading and page number before applying a publication notice. [Find a printed section](https://kirtusj.github.io/scarlett/design-system/section-finder/)
 
 The publication record lists both reading copies and their file digests. A reader can compare a downloaded PDF on their device and consult the record for applicable notices. [Publication record](https://kirtusj.github.io/scarlett/records/acr/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Production checks](https://kirtusj.github.io/scarlett/publications/verification.json)
