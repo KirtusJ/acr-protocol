@@ -2,7 +2,7 @@
 
 [![White directional lines cross the Rodrick-red ACR field](branding/acr-colour.png)](https://kirtusj.github.io/scarlett/acr/)
 
-ACR Protocol v1.0.0 is Kirtus Justus’s method for examining a claim under a defined commission. A reviewer identifies the object and evidence, tests the proposed finding and records its limits. The designated decision owner determines what follows.
+Adversarial Claim Review (ACR) v1.0.0 defines how an organization commissions a review, tests a claim against evidence and records a finding for the person authorized to act. The commission identifies the question and its scope. The review record shows which evidence supports the finding, which alternatives were examined and what remains unresolved.
 
 ## Protocol publications and governing text
 
@@ -12,7 +12,9 @@ ACR Protocol v1.0.0 is Kirtus Justus’s method for examining a claim under a de
 | [Implementation specification](https://kirtusj.github.io/scarlett/publications/acr/specification/) | Inspect the acceptance criteria, worked tests and their relationship to the governing Core clauses. |
 | [Governing ACR Core specification](https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md) | Consult the controlling method for an applicable obligation or exception. |
 
-Scarlett publishes Personal, Commercial and Enterprise Core guides. All three audiences use this same ACR protocol and implementation specification. [Scarlett Core publication directory](https://kirtusj.github.io/scarlett/publications/scarlett/tiers/)
+## Using ACR within Scarlett
+
+Organizations can use ACR independently. Scarlett relies on it for claim review across all three audiences. Within Scarlett, reviewers can draw on specialist modules when the claim calls for them. For example, Statistics supplies the criteria for evaluating the denominator behind a reported rate. The commission still defines the scope, and the designated decision owner retains authority to act. [Scarlett publications and specialist modules](https://github.com/KirtusJ/scarlett)
 
 ## Printed protocol and publication identity
 
