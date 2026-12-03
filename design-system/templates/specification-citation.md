@@ -22,7 +22,7 @@ The source is Scarlett Engineering specification, ENG-04, Transfer and dispositi
 
 [Engineering requirement](https://kirtusj.github.io/scarlett/publications/scarlett/modules/engineering/specification/#ENG-04) · [Printed requirement](https://kirtusj.github.io/scarlett/publications/scarlett/modules/engineering/specification/bas-relief.pdf#page=3) · [Worked trial](https://kirtusj.github.io/scarlett/publications/scarlett/modules/engineering/specification/bas-relief.pdf#page=4) · [Deposited source](https://github.com/KirtusJ/scarlett/blob/fbe1fb6912b77efdad1de9621c15df22d4950819/publications/scarlett/modules/engineering/specification/source.md)
 
-Bas-relief PDF SHA-256: `7a2f97e2399c8f36119276f355d5a7925c1552eca46a3fca385ea713e8926162`
+Bas-relief PDF SHA-256: `a0e522b86d5d5a9463e67f327825fc378223320f9c6206264125ccaf70f3d1be`
 
 ## Citing an ACR acceptance example
 
