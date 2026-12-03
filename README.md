@@ -4,6 +4,10 @@
 
 ACR Protocol v1.0.0 is Kirtus Justus’s method for reviewing a stated claim against identified evidence. The overview follows a commission from its initial question through a documented finding and the decision of the office responsible for acting on it.
 
+## Published print collections and cover artwork
+
+The protocol overview and its implementation specification are available in Rodrick red and white and in neutral bas-relief. Each treatment retains the same acceptance examples and governing source links. [Choose a document or download the complete sets](https://kirtusj.github.io/scarlett/publications/documents/#collections) · [Cover artwork and its use](https://kirtusj.github.io/scarlett/design-system/module-covers/)
+
 ## Protocol overview and implementation specification
 
 The overview follows a commissioned review. The implementation specification maps the records and acceptance tests to Kirtus Justus’s governing Core, including both normative appendices. [Read the overview](https://kirtusj.github.io/scarlett/publications/acr/) · [Read the implementation specification](https://kirtusj.github.io/scarlett/publications/acr/specification/) · [Download the specification source](publications/acr/specification/source.md) · [Complete document library](https://kirtusj.github.io/scarlett/publications/documents/)
