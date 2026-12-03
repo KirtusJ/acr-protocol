@@ -1,0 +1,63 @@
+@font-face{font-family:'Libre Bodoni';src:url('/scarlett/assets/identity/type/LibreBodoni-Regular.ttf') format('truetype');font-display:swap;font-weight:400}
+:root{font-family:'Segoe UI',Arial,sans-serif;background:#fff;color:#191919;font-size:100%;line-height:1.55;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0}
+main,header,.skip{width:min(calc(100% - 2rem),58rem);margin-inline:auto}
+.skip{display:block;font-size:.89rem;padding:.5rem 0}
+header{border-bottom:1px solid #a7a7a7;padding:.65rem 0}
+header nav,.metadata,.downloads{display:flex;gap:.3rem 1.25rem;flex-wrap:wrap}
+a{color:#222;text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:.08em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:.145em}
+:focus-visible{outline:3px solid #454545;outline-offset:3px}
+main{padding:clamp(1.8rem,5vw,3.8rem) 0 2.5rem}
+h1,h2,h3,h4{line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.45rem,6vw,4.4rem);letter-spacing:-.04em;margin:0 0 .8rem;max-width:22ch}
+.scarlett h1,.scarlett .wordmark,.directory h1{font-family:'Libre Bodoni',Georgia,serif;font-weight:400}
+.acr h1,.acr .wordmark{font-family:'Segoe UI',Arial,sans-serif;font-weight:700}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:650;letter-spacing:-.027em;margin:1.65rem 0 .45rem}
+h3{font-size:1.23rem;margin:1.3rem 0 .4rem}
+h4{font-size:1.07rem}
+p,ol,ul,blockquote{max-width:75ch}
+p{margin:.6rem 0}
+li{margin:.32rem 0}
+.lead{font-size:clamp(1.08rem,1.65vw,1.25rem);max-width:65ch}
+.downloads{margin:1.15rem 0}
+.contents{border-block:1px solid #a1a1a1;padding:.75rem 0}
+.contents h2{margin:.1rem 0 .45rem;font-size:1.25rem}
+.contents ol{margin:.45rem 0;padding-left:1.35rem}
+article>section{margin-top:1.8rem}
+article>section>h2{margin-top:0}
+.table-scroll{max-width:100%;overflow-x:auto;margin:1rem 0}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{vertical-align:top;border-bottom:1px solid #bbb;padding:.48rem .55rem;overflow-wrap:anywhere}
+th{font-weight:650;background:#efefef}
+.directory .entry{border-top:1px solid #bbb;padding:.85rem 0}
+.directory .entry h3{margin:0 0 .25rem}
+.directory .entry p{margin:.35rem 0}
+.directory .entry .downloads{margin:.26rem 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+code{font-size:.91em}
+footer{margin-top:2rem;padding-top:1rem;border-top:1px solid #aaa}
+[id]{scroll-margin-top:1rem}
+@media(max-width:38rem){
+ .table-scroll{scrollbar-width:thin}
+ table{font-size:.94rem}
+ th,td{padding:.4rem .35rem}
+}
+@media print{
+ @page{size:A4;margin:21mm 19mm 20mm}
+ :root{font-family:'Segoe UI',Arial,sans-serif;font-size:10.9pt;line-height:1.4;color:#000}
+ .skip,header,.screen-only,footer{display:none}
+ main{width:100%;max-width:none;padding:0}
+ h1{font-size:32pt}h2{font-size:19pt;margin:1.1em 0 .35em}h3{font-size:13pt}
+ h1,h2,h3,h4,caption{break-after:avoid}
+ p,ol,ul,blockquote{max-width:none;orphans:3;widows:3}
+ a{color:#000}
+ p{margin:.46em 0}
+ .table-scroll{overflow:visible}
+ table{font-size:9.4pt;line-height:1.32}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+ th,td{border-bottom:1px solid #aaa;padding:.39em .45em}
+ li{margin:.23em 0}
+}

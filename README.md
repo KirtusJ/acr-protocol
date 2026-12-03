@@ -4,9 +4,11 @@
 
 ACR Protocol v1.0.0 is Kirtus Justus’s method for reviewing a stated claim against identified evidence. The overview follows a commission from its initial question through a documented finding and the decision of the office responsible for acting on it.
 
-## Reading the published overview
+## Protocol overview and implementation specification
 
-[Read the overview online](https://kirtusj.github.io/scarlett/publications/acr/) · [Red and white PDF](https://kirtusj.github.io/scarlett/publications/acr/red-and-white.pdf) · [Bas-relief PDF](https://kirtusj.github.io/scarlett/publications/acr/bas-relief.pdf)
+The overview follows a commissioned review. The implementation specification maps the records and acceptance tests to Kirtus Justus’s governing Core, including both normative appendices. [Read the overview](https://kirtusj.github.io/scarlett/publications/acr/) · [Read the implementation specification](https://kirtusj.github.io/scarlett/publications/acr/specification/) · [Download the specification source](publications/acr/specification/source.md) · [Complete document library](https://kirtusj.github.io/scarlett/publications/documents/)
+
+[Red and white overview PDF](https://kirtusj.github.io/scarlett/publications/acr/red-and-white.pdf) · [Bas-relief overview PDF](https://kirtusj.github.io/scarlett/publications/acr/bas-relief.pdf)
 
 ## Commission, evidence and decision authority
 
