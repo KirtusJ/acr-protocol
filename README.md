@@ -2,7 +2,7 @@
 
 [![White directional lines cross the Rodrick-red ACR field](branding/library/acr-page-colour/high.png)](https://kirtusj.github.io/scarlett/acr/)
 
-Adversarial Claim Review (ACR) v1.0.0 defines how an organization commissions a review, tests a claim against evidence and records a finding for the person authorized to act. The commission identifies the question and its scope. The review record shows which evidence supports the finding, which alternatives were examined and what remains unresolved.
+Adversarial Claim Review (ACR) v1.0.0 defines how people and AI systems examine a claim under a commission. An assistant can develop an argument or test an objection. The assessor identifies the evidence actually checked, records the finding and its limits, and passes it to the designated decision owner. The protocol can be used independently of Scarlett. [ACR with AI reviewers](https://kirtusj.github.io/scarlett/acr/#ai)
 
 The [placement map](publications/acr/evidence/pm-2-placements.csv) and [check register](publications/acr/evidence/ir-7-checks.csv) reproduce the evidence in the fictional West Hall commission. Both CSV files preserve the row identifiers and evidence cutoff.
 
