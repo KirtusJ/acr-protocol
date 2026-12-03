@@ -5,7 +5,6 @@
 *.woff2 binary
 *.ttf binary
 *.otf binary
-editions/** -text
 design-system/** -text
 publications/** -text
 branding/** -text

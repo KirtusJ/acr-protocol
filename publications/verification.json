@@ -1,659 +1,586 @@
 {
-  "publication_date": "2026-12-03",
-  "protocol": "ACR Protocol v1.0.0",
+  "scope": "Scarlett Core audience guides, specialist and ACR publication identity, catalogue and print collections.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-03T18:57:35.685492+00:00",
-  "scope": "Editorial, module-scope and visual review of the published Scarlett and ACR catalogue, paired print collections and publication records.",
+  "checked_utc": "2026-12-03T19:16:32.803502+00:00",
+  "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
-    "logical_documents": 16,
-    "current_pdfs": 32,
-    "rendered_pages": 158,
-    "flagship_treatments": 4,
-    "specialist_overviews": 6,
-    "scarlett_specifications": 7,
-    "acr_implementation_specifications": 1,
-    "paired_companion_treatments": 28,
+    "logical_documents": 20,
+    "current_pdfs": 40,
+    "rendered_pages": 234,
     "complete_collections": {
       "colour": {
-        "documents": 16,
-        "bytes": 51901137,
-        "sha256": "518a0f4ead419f9229e5ab1bb74e9ce4ac800a4f47cb15d5af0014ec99aba921",
+        "documents": 20,
+        "bytes": 88544224,
+        "sha256": "4ab8259a19d7c8df8d231d2218224462dc87658b8514bb7925f54a8358aca227",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip"
       },
       "bas-relief": {
-        "documents": 16,
-        "bytes": 20669102,
-        "sha256": "5a43c92a97c1208eea91aa042f15de57f6d59bc4b9cf2aba0034bc46bf701b2d",
+        "documents": 20,
+        "bytes": 36893381,
+        "sha256": "0a0d005b72f9d2b75ee7123c032ac8b5b5a0abe808cf1ba43cc79c1cbec26dd1",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip"
       }
     }
   },
-  "reading_copies": {
-    "publications/scarlett/colour.pdf": {
-      "sha256": "c42693ae3fd384ade1153ca3b69c3ec2b1884ec238595a8c48806286ac05fea7",
-      "pages": 12,
-      "treatment": "Colour",
-      "structure": {
-        "bookmarks": 34,
-        "toc_rows": 11,
-        "named_links": 69,
-        "all_links": 69,
-        "leaf_images_with_alt": 9,
-        "scoped_headers": 31
-      }
-    },
-    "publications/scarlett/bas-relief.pdf": {
-      "sha256": "e04a961082ea0907a506785913894b5af49425058e9f53c4f1846f2266749b05",
-      "pages": 12,
-      "treatment": "Bas-relief",
-      "structure": {
-        "bookmarks": 34,
-        "toc_rows": 11,
-        "named_links": 69,
-        "all_links": 69,
-        "leaf_images_with_alt": 9,
-        "scoped_headers": 31
-      }
-    },
-    "publications/acr/red-and-white.pdf": {
-      "sha256": "07575d45c92ee0b749aea72f8d124f3832feb951d65ad30f29d31c99fbbd9efc",
-      "pages": 10,
-      "treatment": "Red and white",
-      "structure": {
-        "bookmarks": 33,
-        "toc_rows": 9,
-        "named_links": 53,
-        "all_links": 53,
-        "leaf_images_with_alt": 1,
-        "scoped_headers": 27
-      }
-    },
-    "publications/acr/bas-relief.pdf": {
-      "sha256": "116df9cdb06c587ddd82a0a71cbee2302d4f5ba10aca2dccee9e9513744c41da",
-      "pages": 10,
-      "treatment": "Bas-relief",
-      "structure": {
-        "bookmarks": 33,
-        "toc_rows": 9,
-        "named_links": 53,
-        "all_links": 53,
-        "leaf_images_with_alt": 1,
-        "scoped_headers": 27
-      }
-    }
-  },
-  "companions": {
-    "/scarlett/publications/scarlett/modules/core/specification/": {
-      "title": "Scarlett Core specification",
-      "role": "specification",
-      "pages": 4,
-      "sha256": "218e4b63c9f1a4d01d2358e77b07149d7e775cf0033368524092ca67517b2ae8",
-      "sourceSha256": "dea6fdc143569364708b928265e26f12658a9105a950df31064dea7c3520bb98",
-      "readerSha256": "5a1b1d7aeaec0f3a22ec8902d68f6bc112a274d3ea51ee2e1fdfc5de6df3c4b7",
-      "contentsTargets": {
-        "publication-identity-and-ownership": 3,
-        "evidence-scope-and-correction": 3,
-        "interfaces-with-specialist-publications": 3,
-        "appendix-a-acceptance-record-for-a-publication-handover": 4
-      },
-      "finalAppendix": "Appendix A. Acceptance record for a publication handover",
-      "sourceBlocksVerified": 9,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/core/specification/colour.pdf",
-          "sha256": "a720546e0aec9d1216587215eb4486b7021d46cc0328793a7008727ff9d967e6",
-          "bytes": 2392118,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/core/specification/bas-relief.pdf",
-          "sha256": "218e4b63c9f1a4d01d2358e77b07149d7e775cf0033368524092ca67517b2ae8",
-          "bytes": 770618,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/science/overview/": {
-      "title": "Scarlett Science overview",
-      "role": "overview",
-      "pages": 4,
-      "sha256": "793ddfbe2363347663b672cc5a8b24915b11a7731175d5185e68ba9c17d4607e",
-      "sourceSha256": "21090564c799e07d3afe970309d7cb257270e0ea5b2cdba9b723bb997926f29f",
-      "readerSha256": "be44b5039781a15748c1713eb5c4078114071c981d85e49f379fd59aae6fbab0",
-      "contentsTargets": {
-        "from-a-research-question-to-a-reportable-observation": 3,
-        "what-the-specialist-contributes-to-the-publication": 3,
-        "appendix-a-an-editorial-note-for-the-two-sheets": 4
-      },
-      "finalAppendix": "Appendix A. An editorial note for the two sheets",
-      "sourceBlocksVerified": 17,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/science/overview/colour.pdf",
-          "sha256": "1b651d3dc6cf65bc6985381941647361b2ff33d8849ff82e6b8bc1e743c5899b",
-          "bytes": 3091126,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/science/overview/bas-relief.pdf",
-          "sha256": "793ddfbe2363347663b672cc5a8b24915b11a7731175d5185e68ba9c17d4607e",
-          "bytes": 1100519,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/science/specification/": {
-      "title": "Scarlett Science specification",
-      "role": "specification",
-      "pages": 4,
-      "sha256": "ad181289cb6ee5609046876b2c9eec3525b4367c3b9ae52146ff63f909f221c7",
-      "sourceSha256": "e4f1886b02bb30a89a87989083cb8bb4623fccd1bf8155265ab3f9b8794499fe",
-      "readerSha256": "1c152c851ed4c7cf46795e11a037e9ff4d0aa6bf4caed94d9cef909ba861c339",
-      "contentsTargets": {
-        "the-observation-record-and-its-provenance": 3,
-        "interpretation-and-independent-checks": 3,
-        "appendix-a-acceptance-test-for-a-two-sheet-observation": 4
-      },
-      "finalAppendix": "Appendix A. Acceptance test for a two-sheet observation",
-      "sourceBlocksVerified": 7,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/science/specification/colour.pdf",
-          "sha256": "c611c1c568ad0c5559f38160c795301aca031b01c7b930181cd3b5efdb058222",
-          "bytes": 3112377,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/science/specification/bas-relief.pdf",
-          "sha256": "ad181289cb6ee5609046876b2c9eec3525b4367c3b9ae52146ff63f909f221c7",
-          "bytes": 1121772,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/mathematics/overview/": {
-      "title": "Scarlett Mathematics overview",
-      "role": "overview",
-      "pages": 4,
-      "sha256": "0ed587d0116bee10a58f3bef73da3ad4e9857ef15951f95e78da1c4a4bd4810a",
-      "sourceSha256": "b121bae5d1418dd4c936398c362dc211ebcffb720979b6e3611ade59702bc8a3",
-      "readerSha256": "84466702516ac3b8f2d370d58d91698e3ec3ef11915d6c2298d0f2cd14a00c09",
-      "contentsTargets": {
-        "a-counting-claim-from-two-catalogues": 3,
-        "how-to-read-the-assumptions": 3,
-        "appendix-a-checking-the-proposed-index-entry": 4
-      },
-      "finalAppendix": "Appendix A. Checking the proposed index entry",
-      "sourceBlocksVerified": 5,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/mathematics/overview/colour.pdf",
-          "sha256": "f697d841f20be73254af31bc11a2bc5457239e25f2b6647556523787b75b1c89",
-          "bytes": 3650239,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/mathematics/overview/bas-relief.pdf",
-          "sha256": "0ed587d0116bee10a58f3bef73da3ad4e9857ef15951f95e78da1c4a4bd4810a",
-          "bytes": 1252353,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/mathematics/specification/": {
-      "title": "Scarlett Mathematics specification",
-      "role": "specification",
-      "pages": 4,
-      "sha256": "26893bb65055b2ec712823ef4b8f02f944223dc45097cb3e76fb8a1330782cb6",
-      "sourceSha256": "642d53b06cf3ca00912cbe10c7b865626f35d6bac3e2b4429a4f3e0327e30005",
-      "readerSha256": "c058f05f4d722bd5339df59ae1b5da01f0e0a5f5a6e918b99aed970812c4a54b",
-      "contentsTargets": {
-        "statement-domain-and-inference": 3,
-        "boundary-cases-and-application": 3,
-        "appendix-a-independent-reconstruction-of-a-finite-set-result": 4
-      },
-      "finalAppendix": "Appendix A. Independent reconstruction of a finite-set result",
-      "sourceBlocksVerified": 7,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/mathematics/specification/colour.pdf",
-          "sha256": "c99901b0528c8bc37e04cb3fcf0f632c00e7e123b7a3ce307806a248a90002d6",
-          "bytes": 3678544,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/mathematics/specification/bas-relief.pdf",
-          "sha256": "26893bb65055b2ec712823ef4b8f02f944223dc45097cb3e76fb8a1330782cb6",
-          "bytes": 1280661,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/engineering/overview/": {
-      "title": "Scarlett Engineering overview",
-      "role": "overview",
-      "pages": 4,
-      "sha256": "1ecf77855cf8988168c7cdae26a67a2da90611f9af5f2d300e6c60b89c0c6dd5",
-      "sourceSha256": "4ac22bfe3baa832fe5ed24cafe6392eaa79b26f6d8aa57e260cf730e68949f01",
-      "readerSha256": "b6a083ac27da9e086c393012de417e8af4e312c96282bcd29a49f91ae389ab35",
-      "contentsTargets": {
-        "a-proof-readers-question-about-a-printed-scale": 3,
-        "preparing-the-handover": 3,
-        "appendix-a-a-caption-that-identifies-the-tested-configurations": 4
-      },
-      "finalAppendix": "Appendix A. A caption that identifies the tested configurations",
-      "sourceBlocksVerified": 5,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/engineering/overview/colour.pdf",
-          "sha256": "c39ff8378b657624fe08cfb1f85de0636dfcd96b57aec08e3832f9ec75c648a5",
-          "bytes": 2923569,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/engineering/overview/bas-relief.pdf",
-          "sha256": "1ecf77855cf8988168c7cdae26a67a2da90611f9af5f2d300e6c60b89c0c6dd5",
-          "bytes": 990740,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/engineering/specification/": {
-      "title": "Scarlett Engineering specification",
-      "role": "specification",
-      "pages": 4,
-      "sha256": "a0e522b86d5d5a9463e67f327825fc378223320f9c6206264125ccaf70f3d1be",
-      "sourceSha256": "e8c1db9eae88db11a2f7e2850192272dff0f7c50be227c15d8de9e07097d0601",
-      "readerSha256": "500b47a1da1fa56c6646b83979ce139151a0cd3a99f9a7fd5970ca87eb085da3",
-      "contentsTargets": {
-        "configuration-and-the-decision-rule": 3,
-        "verification-results-and-change-of-configuration": 3,
-        "appendix-a-verification-record-for-a-reference-line": 4
-      },
-      "finalAppendix": "Appendix A. Verification record for a reference line",
-      "sourceBlocksVerified": 7,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/engineering/specification/colour.pdf",
-          "sha256": "496efb1b17238a0acd52613726830629193fc6713bb56782875a0a3e5457d54a",
-          "bytes": 2951799,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/engineering/specification/bas-relief.pdf",
-          "sha256": "a0e522b86d5d5a9463e67f327825fc378223320f9c6206264125ccaf70f3d1be",
-          "bytes": 1018930,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/statistics/overview/": {
-      "title": "Scarlett Statistics overview",
-      "role": "overview",
-      "pages": 4,
-      "sha256": "a434214c07caf639f56582ebd54f9f653cf1a19a9e95069d0781c67132db9254",
-      "sourceSha256": "4f9cc85ffb4e6fd9920be1236e0caa45031d42911f999021caf336d8f774d65d",
-      "readerSha256": "bb761e9918748d2b200078282e9a37fb26da978e04eb5d9bdc9dac6fd0d8cf04",
-      "contentsTargets": {
-        "two-rates-from-the-same-inspection-records": 3,
-        "reporting-the-uncertainty-the-records-actually-contain": 3,
-        "appendix-a-a-sentence-suitable-for-the-proceedings": 4
-      },
-      "finalAppendix": "Appendix A. A sentence suitable for the proceedings",
-      "sourceBlocksVerified": 5,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/statistics/overview/colour.pdf",
-          "sha256": "b2e9c6fd7e6ab4852e6c4b0b9d294ae0d0c09c6d89e86fe4b27753ee2fa83940",
-          "bytes": 3139105,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/statistics/overview/bas-relief.pdf",
-          "sha256": "a434214c07caf639f56582ebd54f9f653cf1a19a9e95069d0781c67132db9254",
-          "bytes": 1411759,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/statistics/specification/": {
-      "title": "Scarlett Statistics specification",
-      "role": "specification",
-      "pages": 4,
-      "sha256": "6e06527e8434e1d6c19f752ef548d381cd60f86ddad66609511a1ed3c270c394",
-      "sourceSha256": "1678731d84111ddfe8dad9e515e816d07acf17f3b409ae3b074db5373bf16bd1",
-      "readerSha256": "16504246629c6bfa8fc77f2f6b124de224c0ce7c6e9b76277b3d476f0492ed2b",
-      "contentsTargets": {
-        "population-units-and-admissible-records": 3,
-        "calculation-uncertainty-and-acceptance": 3,
-        "appendix-a-denominator-and-missing-outcome-checks": 4
-      },
-      "finalAppendix": "Appendix A. Denominator and missing-outcome checks",
-      "sourceBlocksVerified": 7,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/statistics/specification/colour.pdf",
-          "sha256": "05de0bf25dae30caff93d8445db4e8235b4f7b2829f0a2c15453198349f1c729",
-          "bytes": 3170885,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/statistics/specification/bas-relief.pdf",
-          "sha256": "6e06527e8434e1d6c19f752ef548d381cd60f86ddad66609511a1ed3c270c394",
-          "bytes": 1443540,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/quality-assurance/overview/": {
-      "title": "Scarlett Quality Assurance overview",
-      "role": "overview",
-      "pages": 4,
-      "sha256": "c5e0e346195ddc3fac9ca11424caf8e93bbc4e55c3f34dacb3e499b812bf9161",
-      "sourceSha256": "80f935e29505f6fb8ec8b10381e32428f9b7319483d480d4f48db1110a7693f2",
-      "readerSha256": "49fda05783a545a23031cdc010a7acc550eafb3e46fdb8c530d99c70ca392a64",
-      "contentsTargets": {
-        "from-a-failed-inspection-to-a-checked-correction": 3,
-        "reading-a-disposition-in-context": 3,
-        "appendix-a-reading-the-four-entries-in-order": 4
-      },
-      "finalAppendix": "Appendix A. Evidence supporting closure of the exception",
-      "sourceBlocksVerified": 5,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/overview/colour.pdf",
-          "sha256": "ec18bd60617ccfed6eb50f7f5dac93b263d475e422f772cae3fc0d6b588163e4",
-          "bytes": 2028068,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/overview/bas-relief.pdf",
-          "sha256": "c5e0e346195ddc3fac9ca11424caf8e93bbc4e55c3f34dacb3e499b812bf9161",
-          "bytes": 837550,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/quality-assurance/specification/": {
-      "title": "Scarlett Quality Assurance specification",
-      "role": "specification",
-      "pages": 4,
-      "sha256": "def60ec2f4e9aa8a034329e68b8815dd35700cd0359818f618848a72ec560c04",
-      "sourceSha256": "1783ff65c2bf6cd620fc4f408f2276fb119819f06d73ea0572e2bd8570cd3a9a",
-      "readerSha256": "2a73f4c71159d660aee74c4f5a2dbdfb10ff253244652ce27f4e11e37ebabea6",
-      "contentsTargets": {
-        "inspection-basis-and-exception-record": 3,
-        "evidence-of-correction-and-authority-to-close": 3,
-        "appendix-a-acceptance-test-for-exception-e7": 4
-      },
-      "finalAppendix": "Appendix A. Acceptance test for exception E7",
-      "sourceBlocksVerified": 7,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/specification/colour.pdf",
-          "sha256": "c63d725ac8c2de01063c0fdcb204adaa37682f37279c552c85458efc04438b11",
-          "bytes": 2052771,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/quality-assurance/specification/bas-relief.pdf",
-          "sha256": "def60ec2f4e9aa8a034329e68b8815dd35700cd0359818f618848a72ec560c04",
-          "bytes": 862419,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/cryptography/overview/": {
-      "title": "Scarlett Cryptography overview",
-      "role": "overview",
-      "pages": 4,
-      "sha256": "cdb838900d86582717870d318022bef98a8626b6cbae07c85e860240be8cb519",
-      "sourceSha256": "b4373fe2220d79c63d54f6a55ed94adc4368a6b07d6b886799563811527c28bf",
-      "readerSha256": "aedea6d10414322f2a99cd7d4dab03fb7d595ef8225e1ea1d0ab60354d053380",
-      "contentsTargets": {
-        "following-a-saved-file-to-its-reference": 3,
-        "how-the-result-enters-an-editorial-record": 3,
-        "appendix-a-reading-an-enclosure-comparison": 4
-      },
-      "finalAppendix": "Appendix A. Reading an enclosure comparison",
-      "sourceBlocksVerified": 13,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/cryptography/overview/colour.pdf",
-          "sha256": "3f7da43ed1b8cef0bb9475a4aaf08f20f578c3d72fd39de090932efc7e3aea9d",
-          "bytes": 2417209,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/cryptography/overview/bas-relief.pdf",
-          "sha256": "cdb838900d86582717870d318022bef98a8626b6cbae07c85e860240be8cb519",
-          "bytes": 944686,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/scarlett/modules/cryptography/specification/": {
-      "title": "Scarlett Cryptography specification",
-      "role": "specification",
-      "pages": 4,
-      "sha256": "3bbd41bbc67b27672b89912f9723e8f144edb740164688147724dbe9bedc44cc",
-      "sourceSha256": "ba60cd262e9ff133842248e0d0fd72d09ff5e67560678e646923ec96a447f38d",
-      "readerSha256": "5b488490e6086385ec815c67354c6446fc04fb4bebf99abbf3b381b8308c3cea",
-      "contentsTargets": {
-        "identifying-the-object-and-the-expected-value": 3,
-        "reporting-the-comparison-and-its-limits": 3,
-        "appendix-a-acceptance-checks-with-an-exact-byte-fixture": 4
-      },
-      "finalAppendix": "Appendix A. Verification of a three-byte enclosure",
-      "sourceBlocksVerified": 16,
-      "treatments": [
-        {
-          "treatment": "Colour",
-          "pdf": "/scarlett/publications/scarlett/modules/cryptography/specification/colour.pdf",
-          "sha256": "4cf1444394cb4f453dba995067f5b25bbe0fc72c61315757e243d5044da240dc",
-          "bytes": 2438341,
-          "pages": 4
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/scarlett/modules/cryptography/specification/bas-relief.pdf",
-          "sha256": "3bbd41bbc67b27672b89912f9723e8f144edb740164688147724dbe9bedc44cc",
-          "bytes": 965823,
-          "pages": 4
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    },
-    "/scarlett/publications/acr/specification/": {
-      "title": "ACR Protocol v1.0.0 implementation specification",
-      "role": "specification",
-      "pages": 5,
-      "sha256": "fc69e5617b2f41686d02d71f29524ba9dc6f0af804c120b669426238cac5353f",
-      "sourceSha256": "cd2fe6869244bdb2e0a683f0a7361f6f324463055362e05876f3ce5bb1444abe",
-      "readerSha256": "9116dad2bc24de6b21e6837616f627faa38280c3fd1d64ba76f7506eb50414f0",
-      "contentsTargets": {
-        "commission-and-authority": 3,
-        "procedure-and-evidence": 3,
-        "delegated-work-resources-and-closure": 4,
-        "operational-controls-and-optional-features": 4,
-        "appendix-acceptance-tests-for-review-implementations": 5
-      },
-      "finalAppendix": "Appendix. Acceptance tests for review implementations",
-      "sourceBlocksVerified": 17,
-      "treatments": [
-        {
-          "treatment": "Red and white",
-          "pdf": "/scarlett/publications/acr/specification/red-and-white.pdf",
-          "sha256": "596045c6fa5e21da8c73253a1233b908dafc268cab61644ac2fc5c36d315e28e",
-          "bytes": 454452,
-          "pages": 5
-        },
-        {
-          "treatment": "Bas-relief",
-          "pdf": "/scarlett/publications/acr/specification/bas-relief.pdf",
-          "sha256": "fc69e5617b2f41686d02d71f29524ba9dc6f0af804c120b669426238cac5353f",
-          "bytes": 529853,
-          "pages": 5
-        }
-      ],
-      "default_pdf": "Bas-relief"
-    }
-  },
-  "editorial_review": {
-    "core": "The existing Scarlett overview introduces the Core editorial remit. The Core specification owns shared publication requirements. Six specialist pairs define subject boundaries and exercise them on different editorial evidence.",
-    "governing_acr": "The implementation companion references all fifteen sections and both normative appendices of the pinned governing Core. Its tests cover unavailable evidence, non-identification, delegated results and an authorized halt.",
-    "canonical_acr_sha256": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6",
-    "case_checks": {
-      "science_differences": [
+  "audience_publications": [
+    {
+      "publication": "Scarlett Personal Core overview",
+      "treatment": "colour",
+      "pages": 13,
+      "contents_destinations": [
+        1,
+        3,
         4,
-        1
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ],
-      "unique_mathematical_items": [
-        "P",
-        "Q",
-        "R",
-        "S"
+      "cover_image": [
+        2552,
+        3579,
+        "2c6b54630a2deac201f4d9b059ea2add11bfb77e568b90fae6ced0b08b289cc4"
       ],
-      "engineering_fail_shortfall_mm": "2.5",
-      "statistics_percentages": [
-        30,
-        25,
-        41.7
-      ],
-      "qa_missing_figure": 3,
-      "three_byte_sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
-      "four_byte_sha256": "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb"
+      "sha256": "60f9fc03f58b87a7e0016c8b9790e7ce7e465967b3bed4009c1a4fbfc56ff289"
     },
-    "substantive_source_blocks_checked": 127
-  },
-  "document_navigation": {
-    "integrated_page_width_checks": 69,
-    "keyboard_pdf_downloads": 6,
-    "collection_downloads": 2,
-    "keyboard_journeys": 9,
-    "paired_printed_passage_checks": 68,
-    "public_download_directory": "https://kirtusj.github.io/scarlett/publications/documents/#collections"
-  },
-  "saved_copy_check": {
-    "register_sha256": "041e284eff681a994e75277e2bc1f78097a141a1d807a3e16c8f7f02dd10439c",
-    "historical_flagship_pdfs": 70,
-    "current_flagship_pdfs": 4,
-    "historical_neutral_companions": 14,
-    "current_companion_pdfs": 28,
-    "files_exercised": 140,
-    "stable_canonical_pdf_aliases": 14,
-    "historical_paired_companions": 24
-  },
-  "public_names": {
-    "current_pages_checked": 60,
-    "scarlett": "Scarlett",
-    "protocol": "ACR Protocol v1.0.0"
-  },
-  "visual_review": [
-    "Every specialist illustration has an identifying structure in colour and neutral relief. All twelve native exports were compared with the pixels embedded in both documents.",
-    "The paper title area identifies the subject and document type even if the illustration vanishes. Fine lines on Mathematics and Statistics require attention when printing at reduced scale."
-  ],
-  "limits": "Digital production and browser checks cover the published files. Paper behaviour on a specific printer and stock, comprehensive assistive-technology testing and independent protocol conformity remain open.",
-  "requirement_citations": {
-    "index": "https://kirtusj.github.io/scarlett/publications/documents/requirements/",
-    "reusable_record": "https://kirtusj.github.io/scarlett/design-system/templates/specification-citation.md",
-    "scarlett_requirements": 30,
-    "acr_acceptance_examples": 4,
-    "pdf_markdown_and_browser_matches": 34,
-    "wrong_owner_comparisons": 238,
-    "checked_print_pages": {
-      "Scarlett_requirements": 3,
-      "ACR_acceptance_examples": 5
-    },
-    "scope": "A citation identifies the passage examined. Its applicability, and authority to act on a finding, require separate evidence.",
-    "source_provenance": {
-      "governing_core": "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md",
-      "verified_clause_anchors": [
-        "73-work-stopping-and-residual-effects",
-        "112-publish-consume-and-retry"
+    {
+      "publication": "Scarlett Personal Core overview",
+      "treatment": "bas-relief",
+      "pages": 13,
+      "contents_destinations": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
       ],
-      "pinned_companion_source_bytes": {
-        "https://raw.githubusercontent.com/KirtusJ/scarlett/fbe1fb6912b77efdad1de9621c15df22d4950819/publications/scarlett/modules/engineering/specification/source.md": "e8c1db9eae88db11a2f7e2850192272dff0f7c50be227c15d8de9e07097d0601",
-        "https://raw.githubusercontent.com/KirtusJ/acr-protocol/e64b40fd31d8d7153f245363da57e519de4dd463/publications/acr/specification/source.md": "cd2fe6869244bdb2e0a683f0a7361f6f324463055362e05876f3ce5bb1444abe"
-      }
+      "cover_image": [
+        2552,
+        3579,
+        "34bbd9caa2dcce2992cf6ed6474cd07d378a666470c79a3cde8778f5736ffbe8"
+      ],
+      "sha256": "79703230cc0708d87c625891a2227cbc17f9599834e544047639570d1c11f9a6"
+    },
+    {
+      "publication": "Scarlett Personal Core specification",
+      "treatment": "colour",
+      "pages": 5,
+      "contents_destinations": [
+        3,
+        3,
+        3,
+        4,
+        5
+      ],
+      "cover_image": [
+        2480,
+        1594,
+        "8fba2f296224956e44f514ee1eb0f97684317270c18df2df4b22ac730995b56a"
+      ],
+      "sha256": "eca0f35c10ae8222f8b3a141a22ed7e9da2e15c59973112bea04406732d8f725"
+    },
+    {
+      "publication": "Scarlett Personal Core specification",
+      "treatment": "bas-relief",
+      "pages": 5,
+      "contents_destinations": [
+        3,
+        3,
+        3,
+        4,
+        5
+      ],
+      "cover_image": [
+        2480,
+        1594,
+        "e69812cdb585a0d87961c11dc666d077ab1d1ba31357a2800609ff61ce5bab6d"
+      ],
+      "sha256": "bf3eaec8184db8e2487c1742f081b15c5589eafadc8079f04660e58ceb425b63"
+    },
+    {
+      "publication": "Scarlett Commercial Core overview",
+      "treatment": "colour",
+      "pages": 13,
+      "contents_destinations": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "cover_image": [
+        2552,
+        3579,
+        "2c6b54630a2deac201f4d9b059ea2add11bfb77e568b90fae6ced0b08b289cc4"
+      ],
+      "sha256": "d900ff9e2d2a26ec9a463113589eba0f462ac2d65794bf1ad6877889a4f3a9c3"
+    },
+    {
+      "publication": "Scarlett Commercial Core overview",
+      "treatment": "bas-relief",
+      "pages": 13,
+      "contents_destinations": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "cover_image": [
+        2552,
+        3579,
+        "34bbd9caa2dcce2992cf6ed6474cd07d378a666470c79a3cde8778f5736ffbe8"
+      ],
+      "sha256": "a5ca3bf6172a93f60371964c25071e7bba44dbbda772a5ea1c438bda1b924292"
+    },
+    {
+      "publication": "Scarlett Commercial Core specification",
+      "treatment": "colour",
+      "pages": 5,
+      "contents_destinations": [
+        3,
+        3,
+        3,
+        4,
+        5
+      ],
+      "cover_image": [
+        2480,
+        1594,
+        "8fba2f296224956e44f514ee1eb0f97684317270c18df2df4b22ac730995b56a"
+      ],
+      "sha256": "2ecd069dfea2c3bf90442caf0055b3e8a44bad94f389e4550ffd9322bb2d717f"
+    },
+    {
+      "publication": "Scarlett Commercial Core specification",
+      "treatment": "bas-relief",
+      "pages": 5,
+      "contents_destinations": [
+        3,
+        3,
+        3,
+        4,
+        5
+      ],
+      "cover_image": [
+        2480,
+        1594,
+        "e69812cdb585a0d87961c11dc666d077ab1d1ba31357a2800609ff61ce5bab6d"
+      ],
+      "sha256": "1e5a7e20a4b551fc046cb0631852c9df7fcbbd73b1738a8af6e1b65ac2a63334"
+    },
+    {
+      "publication": "Scarlett Enterprise Core overview",
+      "treatment": "colour",
+      "pages": 13,
+      "contents_destinations": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "cover_image": [
+        2552,
+        3579,
+        "2c6b54630a2deac201f4d9b059ea2add11bfb77e568b90fae6ced0b08b289cc4"
+      ],
+      "sha256": "3fe4dcdaec701168d4b9e07bf81acf443e1b3312c6015ecdcbf1b40285ab67f0"
+    },
+    {
+      "publication": "Scarlett Enterprise Core overview",
+      "treatment": "bas-relief",
+      "pages": 13,
+      "contents_destinations": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "cover_image": [
+        2552,
+        3579,
+        "34bbd9caa2dcce2992cf6ed6474cd07d378a666470c79a3cde8778f5736ffbe8"
+      ],
+      "sha256": "137d1a37ee14efd15597c9e8820e8c94f7122c827fb54ae478437427c0448dc4"
+    },
+    {
+      "publication": "Scarlett Enterprise Core specification",
+      "treatment": "colour",
+      "pages": 5,
+      "contents_destinations": [
+        3,
+        3,
+        3,
+        4,
+        5
+      ],
+      "cover_image": [
+        2480,
+        1594,
+        "8fba2f296224956e44f514ee1eb0f97684317270c18df2df4b22ac730995b56a"
+      ],
+      "sha256": "d743d2330e2334e9c3479b789536ea1fdfcd590b63b603c2af771f9751f98661"
+    },
+    {
+      "publication": "Scarlett Enterprise Core specification",
+      "treatment": "bas-relief",
+      "pages": 5,
+      "contents_destinations": [
+        3,
+        3,
+        3,
+        4,
+        5
+      ],
+      "cover_image": [
+        2480,
+        1594,
+        "e69812cdb585a0d87961c11dc666d077ab1d1ba31357a2800609ff61ce5bab6d"
+      ],
+      "sha256": "eeb0d51e32030c3f6efcf1c0affae00b1ea60828c0e4ab2ed38fdc1c34eb0cf7"
     }
-  },
-  "artwork": {
-    "source": "https://kirtusj.github.io/scarlett/design-system/module-covers/production.json",
-    "compositions": 8,
-    "native_artwork_fields": 16,
-    "guest_framebuffer": [
-      1920,
-      1080
-    ],
-    "print_raster_px": [
-      2480,
-      1594
-    ],
-    "print_placement_mm": [
-      210,
-      135
-    ],
-    "acr_colours": [
-      "#A41E11",
-      "#FFFFFF"
-    ],
-    "relief": "All eight relief fields have identical red, green and blue component values at every pixel.",
-    "discipline_palette": "https://kirtusj.github.io/scarlett/design-system/module-covers/palette.json"
-  },
-  "module_review": {
-    "scope_directory": "https://kirtusj.github.io/scarlett/design-system/modules/",
-    "modules_checked": [
-      "core",
-      "science",
-      "mathematics",
-      "engineering",
-      "cryptography",
-      "statistics",
-      "quality-assurance"
-    ],
-    "published_sources": "https://kirtusj.github.io/scarlett/design-system/module-covers/",
-    "scope_findings": [
-      "The Cryptography directory now identifies file integrity and provenance as the scope of the published specification.",
-      "Statistics identifies the eligible register, the observed subset and the evidentiary limit for two missing outcomes.",
-      "An inspection disposition and authorization to release remain separate decisions."
+  ],
+  "reading_copies": [
+    {
+      "path": "/scarlett/publications/scarlett/modules/science/overview/colour.pdf",
+      "name": "scarlett-science-overview-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "1b651d3dc6cf65bc6985381941647361b2ff33d8849ff82e6b8bc1e743c5899b",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/science/overview/bas-relief.pdf",
+      "name": "scarlett-science-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "793ddfbe2363347663b672cc5a8b24915b11a7731175d5185e68ba9c17d4607e",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/science/specification/colour.pdf",
+      "name": "scarlett-science-specification-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "c611c1c568ad0c5559f38160c795301aca031b01c7b930181cd3b5efdb058222",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/science/specification/bas-relief.pdf",
+      "name": "scarlett-science-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "ad181289cb6ee5609046876b2c9eec3525b4367c3b9ae52146ff63f909f221c7",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/mathematics/overview/colour.pdf",
+      "name": "scarlett-mathematics-overview-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "f697d841f20be73254af31bc11a2bc5457239e25f2b6647556523787b75b1c89",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/mathematics/overview/bas-relief.pdf",
+      "name": "scarlett-mathematics-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "0ed587d0116bee10a58f3bef73da3ad4e9857ef15951f95e78da1c4a4bd4810a",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/mathematics/specification/colour.pdf",
+      "name": "scarlett-mathematics-specification-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "c99901b0528c8bc37e04cb3fcf0f632c00e7e123b7a3ce307806a248a90002d6",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/mathematics/specification/bas-relief.pdf",
+      "name": "scarlett-mathematics-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "26893bb65055b2ec712823ef4b8f02f944223dc45097cb3e76fb8a1330782cb6",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/engineering/overview/colour.pdf",
+      "name": "scarlett-engineering-overview-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "c39ff8378b657624fe08cfb1f85de0636dfcd96b57aec08e3832f9ec75c648a5",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/engineering/overview/bas-relief.pdf",
+      "name": "scarlett-engineering-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "1ecf77855cf8988168c7cdae26a67a2da90611f9af5f2d300e6c60b89c0c6dd5",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/engineering/specification/colour.pdf",
+      "name": "scarlett-engineering-specification-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "496efb1b17238a0acd52613726830629193fc6713bb56782875a0a3e5457d54a",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/engineering/specification/bas-relief.pdf",
+      "name": "scarlett-engineering-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "a0e522b86d5d5a9463e67f327825fc378223320f9c6206264125ccaf70f3d1be",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/statistics/overview/colour.pdf",
+      "name": "scarlett-statistics-overview-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "b2e9c6fd7e6ab4852e6c4b0b9d294ae0d0c09c6d89e86fe4b27753ee2fa83940",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/statistics/overview/bas-relief.pdf",
+      "name": "scarlett-statistics-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "a434214c07caf639f56582ebd54f9f653cf1a19a9e95069d0781c67132db9254",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/statistics/specification/colour.pdf",
+      "name": "scarlett-statistics-specification-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "05de0bf25dae30caff93d8445db4e8235b4f7b2829f0a2c15453198349f1c729",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/statistics/specification/bas-relief.pdf",
+      "name": "scarlett-statistics-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "6e06527e8434e1d6c19f752ef548d381cd60f86ddad66609511a1ed3c270c394",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/quality-assurance/overview/colour.pdf",
+      "name": "scarlett-quality-assurance-overview-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "ec18bd60617ccfed6eb50f7f5dac93b263d475e422f772cae3fc0d6b588163e4",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/quality-assurance/overview/bas-relief.pdf",
+      "name": "scarlett-quality-assurance-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "c5e0e346195ddc3fac9ca11424caf8e93bbc4e55c3f34dacb3e499b812bf9161",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/quality-assurance/specification/colour.pdf",
+      "name": "scarlett-quality-assurance-specification-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "c63d725ac8c2de01063c0fdcb204adaa37682f37279c552c85458efc04438b11",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/quality-assurance/specification/bas-relief.pdf",
+      "name": "scarlett-quality-assurance-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "def60ec2f4e9aa8a034329e68b8815dd35700cd0359818f618848a72ec560c04",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/cryptography/overview/colour.pdf",
+      "name": "scarlett-cryptography-overview-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "3f7da43ed1b8cef0bb9475a4aaf08f20f578c3d72fd39de090932efc7e3aea9d",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/cryptography/overview/bas-relief.pdf",
+      "name": "scarlett-cryptography-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "cdb838900d86582717870d318022bef98a8626b6cbae07c85e860240be8cb519",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/cryptography/specification/colour.pdf",
+      "name": "scarlett-cryptography-specification-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "4cf1444394cb4f453dba995067f5b25bbe0fc72c61315757e243d5044da240dc",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/scarlett/modules/cryptography/specification/bas-relief.pdf",
+      "name": "scarlett-cryptography-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "3bbd41bbc67b27672b89912f9723e8f144edb740164688147724dbe9bedc44cc",
+      "pages": 4
+    },
+    {
+      "path": "/scarlett/publications/acr/red-and-white.pdf",
+      "name": "acr-overview-red-and-white.pdf",
+      "treatment": "Red and white",
+      "sha256": "07575d45c92ee0b749aea72f8d124f3832feb951d65ad30f29d31c99fbbd9efc",
+      "pages": 10
+    },
+    {
+      "path": "/scarlett/publications/acr/bas-relief.pdf",
+      "name": "acr-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "116df9cdb06c587ddd82a0a71cbee2302d4f5ba10aca2dccee9e9513744c41da",
+      "pages": 10
+    },
+    {
+      "path": "/scarlett/publications/acr/specification/red-and-white.pdf",
+      "name": "acr-specification-red-and-white.pdf",
+      "treatment": "Red and white",
+      "sha256": "596045c6fa5e21da8c73253a1233b908dafc268cab61644ac2fc5c36d315e28e",
+      "pages": 5
+    },
+    {
+      "path": "/scarlett/publications/acr/specification/bas-relief.pdf",
+      "name": "acr-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "fc69e5617b2f41686d02d71f29524ba9dc6f0af804c120b669426238cac5353f",
+      "pages": 5
+    },
+    {
+      "path": "/scarlett/publications/scarlett/personal/overview/colour.pdf",
+      "name": "scarlett-personal-core-overview-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "60f9fc03f58b87a7e0016c8b9790e7ce7e465967b3bed4009c1a4fbfc56ff289",
+      "pages": 13
+    },
+    {
+      "path": "/scarlett/publications/scarlett/personal/overview/bas-relief.pdf",
+      "name": "scarlett-personal-core-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "79703230cc0708d87c625891a2227cbc17f9599834e544047639570d1c11f9a6",
+      "pages": 13
+    },
+    {
+      "path": "/scarlett/publications/scarlett/personal/specification/colour.pdf",
+      "name": "scarlett-personal-core-specification-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "eca0f35c10ae8222f8b3a141a22ed7e9da2e15c59973112bea04406732d8f725",
+      "pages": 5
+    },
+    {
+      "path": "/scarlett/publications/scarlett/personal/specification/bas-relief.pdf",
+      "name": "scarlett-personal-core-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "bf3eaec8184db8e2487c1742f081b15c5589eafadc8079f04660e58ceb425b63",
+      "pages": 5
+    },
+    {
+      "path": "/scarlett/publications/scarlett/commercial/overview/colour.pdf",
+      "name": "scarlett-commercial-core-overview-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "d900ff9e2d2a26ec9a463113589eba0f462ac2d65794bf1ad6877889a4f3a9c3",
+      "pages": 13
+    },
+    {
+      "path": "/scarlett/publications/scarlett/commercial/overview/bas-relief.pdf",
+      "name": "scarlett-commercial-core-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "a5ca3bf6172a93f60371964c25071e7bba44dbbda772a5ea1c438bda1b924292",
+      "pages": 13
+    },
+    {
+      "path": "/scarlett/publications/scarlett/commercial/specification/colour.pdf",
+      "name": "scarlett-commercial-core-specification-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "2ecd069dfea2c3bf90442caf0055b3e8a44bad94f389e4550ffd9322bb2d717f",
+      "pages": 5
+    },
+    {
+      "path": "/scarlett/publications/scarlett/commercial/specification/bas-relief.pdf",
+      "name": "scarlett-commercial-core-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "1e5a7e20a4b551fc046cb0631852c9df7fcbbd73b1738a8af6e1b65ac2a63334",
+      "pages": 5
+    },
+    {
+      "path": "/scarlett/publications/scarlett/enterprise/overview/colour.pdf",
+      "name": "scarlett-enterprise-core-overview-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "3fe4dcdaec701168d4b9e07bf81acf443e1b3312c6015ecdcbf1b40285ab67f0",
+      "pages": 13
+    },
+    {
+      "path": "/scarlett/publications/scarlett/enterprise/overview/bas-relief.pdf",
+      "name": "scarlett-enterprise-core-overview-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "137d1a37ee14efd15597c9e8820e8c94f7122c827fb54ae478437427c0448dc4",
+      "pages": 13
+    },
+    {
+      "path": "/scarlett/publications/scarlett/enterprise/specification/colour.pdf",
+      "name": "scarlett-enterprise-core-specification-colour.pdf",
+      "treatment": "Colour",
+      "sha256": "d743d2330e2334e9c3479b789536ea1fdfcd590b63b603c2af771f9751f98661",
+      "pages": 5
+    },
+    {
+      "path": "/scarlett/publications/scarlett/enterprise/specification/bas-relief.pdf",
+      "name": "scarlett-enterprise-core-specification-bas-relief.pdf",
+      "treatment": "Bas-relief",
+      "sha256": "eeb0d51e32030c3f6efcf1c0affae00b1ea60828c0e4ab2ed38fdc1c34eb0cf7",
+      "pages": 5
+    }
+  ],
+  "review_results": {
+    "core_pages_rendered": 108,
+    "shared_pdfs_compared_by_sha256": 28,
+    "html_pages_checked": 209,
+    "internal_link_errors": 0,
+    "registered_saved_copies": 152,
+    "prior_complete_pdfs_preserved": 140,
+    "current_registered_pdfs": 40,
+    "cover_images_compared_with_approved_originals": 12,
+    "requirement_identifiers": [
+      "CORE-01",
+      "CORE-02",
+      "CORE-03",
+      "CORE-04",
+      "CORE-05"
     ]
-  }
+  },
+  "limits": "The print review used digital renders and grayscale comparisons. Definition of the relief on ordinary office printers remains open to physical inspection. This publication review does not establish independent protocol conformity."
 }

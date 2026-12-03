@@ -12,6 +12,8 @@ ACR Protocol v1.0.0 is Kirtus Justus’s method for examining a claim under a de
 | [Implementation specification](https://kirtusj.github.io/scarlett/publications/acr/specification/) | Inspect the acceptance criteria, worked tests and their relationship to the governing Core clauses. |
 | [Governing ACR Core specification](https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md) | Consult the controlling method for an applicable obligation or exception. |
 
+Scarlett publishes Personal, Commercial and Enterprise Core guides. All three audiences use this same ACR protocol and implementation specification. [Scarlett Core publication directory](https://kirtusj.github.io/scarlett/publications/scarlett/tiers/)
+
 ## Printed protocol and publication identity
 
 The protocol overview and its specification are available in red and white and in neutral bas-relief. Both treatments carry the same passages and page references. [Choose an ACR PDF](https://kirtusj.github.io/scarlett/publications/documents/#acr) · [Review commission templates](https://kirtusj.github.io/scarlett/design-system/templates/) · [ACR publication artwork](https://kirtusj.github.io/scarlett/design-system/module-covers/#acr)
