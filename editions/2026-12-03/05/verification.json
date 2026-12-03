@@ -1,0 +1,2305 @@
+{
+  "schema": "enterprise-reading-copy-verification/3",
+  "document_id": "ACR-OV-05",
+  "issue_date": "2026-12-03",
+  "reference_status": "Reference edition",
+  "permanent_release_and_correction_record": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+  "scope": "Local production read-back of the two final PDFs, their HTML print masters and reusable artwork.",
+  "reviewer": "Codex production operator, with a delegated PDF rendering check under the same unary ACR. No separate independent assessor participated.",
+  "bounded_review": {
+    "parent": "Continuous unary release review",
+    "commission": "Produce and verify four edition 05 reading copies. Preserve prior issue files and stable citation locations.",
+    "allocation": "One issue, four print masters, thirty printed pages and one delegated rendering check.",
+    "acceptance_checks": "All pages, paired substantive wording and locations, actual source-row jumps, example controls, type, ink, grayscale and artwork.",
+    "local_disposition": "Completed local document checks. Returned to the publisher for integration and public release verification."
+  },
+  "files": [
+    {
+      "path": "acr.html",
+      "role": "HTML print master",
+      "bytes": 56890,
+      "sha256": "6c4235d1ddbbef4b637f94018b99a10fa5706df6e8cd73c2a2a2ce6a9bafe465"
+    },
+    {
+      "path": "acr-relief.html",
+      "role": "HTML print master",
+      "bytes": 66773,
+      "sha256": "fd7b747a20e23094f16b35d1b302e56ba8ce502961785c1a5fb6a09702915de3"
+    },
+    {
+      "path": "acr.pdf",
+      "role": "PDF reading copy",
+      "bytes": 190144,
+      "sha256": "310a5a8d093a292118e1f6baf17400e74ca3a67e0467b87c4d651784fdf2b7cf"
+    },
+    {
+      "path": "acr-relief.pdf",
+      "role": "PDF reading copy",
+      "bytes": 233982,
+      "sha256": "1d06390a8974b9b16d33ffadab919df06f5d4c4decb93f6a797a3d447bc8da64"
+    },
+    {
+      "path": "artwork/acr-relief.png",
+      "role": "Reusable artwork",
+      "bytes": 32822,
+      "sha256": "30d066c9fc0c8d7e3f498b5ee57c948258d1e7b81c6ca3a235595f579dd6e5af"
+    },
+    {
+      "path": "artwork/acr-wordmark.png",
+      "role": "Reusable artwork",
+      "bytes": 25394,
+      "sha256": "4662fb2529d4fdaa2ffc26b45f4d75dc1174482b3d9921aa32fb76bb451282cc"
+    }
+  ],
+  "reading_copies": [
+    {
+      "document": "acr",
+      "pages": 7,
+      "paper": "A4",
+      "page_structure": "Dedicated cover, linked contents on page two, final appendix.",
+      "page_evidence": [
+        {
+          "page": 1,
+          "document_id": "ACR-OV-05",
+          "section": "AC-01",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Adversarial Claim Review",
+          "words_extracted": 66,
+          "production_rgb_proof_sha256": "4a3dea02553595520cfb30c3f0d279db5bd2d197d17b656561721e0438043b69",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 171909,
+            "max_channel_delta": 147,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                164,
+                30,
+                17
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI"
+            ],
+            "red_pixels": 56825,
+            "white_pixels": 758730,
+            "black_pixels": 2825,
+            "off_ramp_pixels": 0
+          },
+          "grayscale_readback": {
+            "page": 1,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "65ca9f9ca90c466f581507a90f661b8bb2f038fa67cee97f4f06e6fb3c351a86"
+          }
+        },
+        {
+          "page": 2,
+          "document_id": "ACR-OV-05",
+          "section": "AC-02",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Contents",
+          "words_extracted": 105,
+          "production_rgb_proof_sha256": "f1d773b62d56a37cdc50703193a3377cbe335273d3e6b37634d96ea46c953152",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 2,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "d0a8bfef0feaf9a3137cafa41df26f635c4fcbb1c6bbaeea3b3fd2becdc380c5"
+          }
+        },
+        {
+          "page": 3,
+          "document_id": "ACR-OV-05",
+          "section": "AC-03",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Define the claim and its scope",
+          "words_extracted": 396,
+          "production_rgb_proof_sha256": "e9e4adc6306ed429d2b8aace746974a74b6644d8de07a49ea11f795c9c7e903b",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 3,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "0c579daf948a55262c764d23c37075b86441831f959ef058605b0532a8b7f308"
+          }
+        },
+        {
+          "page": 4,
+          "document_id": "ACR-OV-05",
+          "section": "AC-04",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Identify the object",
+          "words_extracted": 255,
+          "production_rgb_proof_sha256": "e203f27059f71d9b66bf37a3fe66836ddd213d02000092fd26b968ae870d98d6",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold",
+              "EAAAAA+SegoeUI-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 4,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "931476836d0dc332b958631d8386d93cf36f9105a5dcf7a463f118fef8fabd80"
+          }
+        },
+        {
+          "page": 5,
+          "document_id": "ACR-OV-05",
+          "section": "AC-05",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Evaluate the evidence",
+          "words_extracted": 247,
+          "production_rgb_proof_sha256": "8a2647245c56ff9935471151ad278fb528d9e47d40befe9baefca7362fc99e0d",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold",
+              "EAAAAA+SegoeUI-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 5,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "c8e1d16866993d9b8e3a867b16db8aacf1b26f15e7685e4e59105d5b758f2554"
+          }
+        },
+        {
+          "page": 6,
+          "document_id": "ACR-OV-05",
+          "section": "AC-06",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Hand over the decision record",
+          "words_extracted": 268,
+          "production_rgb_proof_sha256": "c6a68f36ab256f5cb6ba0e02f274e831bd7f0c628131e5bd2c4547674b444e50",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 6,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "e85d9e4e1c6e1ad9f1ef488395530ad3717b717aca71590bc8186be49f41c770"
+          }
+        },
+        {
+          "page": 7,
+          "document_id": "ACR-OV-05",
+          "section": "AC-07",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Appendix. Protocol and sources",
+          "words_extracted": 282,
+          "production_rgb_proof_sha256": "f833f43b502a30f1efc7f76fea5006523c0c606115c2b3c7cb623b9e55b064e7",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 7,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "5caeb3668faec9e6f1c97b4372ca48f384e6e0fb8f6578cd4e382b0acbb0361d"
+          }
+        }
+      ],
+      "raster_proof_resolution_dpi": 100,
+      "pdf_tagged": true,
+      "outline": [
+        {
+          "code": "AC-01",
+          "level": 1,
+          "title": "Adversarial Claim Review",
+          "page": 1,
+          "parent": "",
+          "pdf_top": 483.82449,
+          "pdf_left": 51.194305,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-02",
+          "level": 2,
+          "title": "Contents",
+          "page": 2,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 746.23755,
+          "pdf_left": 52.143463,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03",
+          "level": 2,
+          "title": "Define the claim and its scope",
+          "page": 3,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.47858,
+          "pdf_left": 53.505657,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03.1",
+          "level": 3,
+          "title": "Set the evidence boundary",
+          "page": 3,
+          "parent": "Define the claim and its scope",
+          "pdf_top": 619.7796,
+          "pdf_left": 90.745865,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03.2",
+          "level": 3,
+          "title": "Commission the right amount of work",
+          "page": 3,
+          "parent": "Define the claim and its scope",
+          "pdf_top": 501.44366,
+          "pdf_left": 90.622864,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03.3",
+          "level": 3,
+          "title": "Identify responsibilities",
+          "page": 3,
+          "parent": "Define the claim and its scope",
+          "pdf_top": 382.94366,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03.4",
+          "level": 3,
+          "title": "Trace the linked extract",
+          "page": 3,
+          "parent": "Define the claim and its scope",
+          "pdf_top": 264.2796,
+          "pdf_left": 90.329025,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-04",
+          "level": 2,
+          "title": "Identify the object",
+          "page": 4,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.47858,
+          "pdf_left": 53.505657,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-04.1",
+          "level": 3,
+          "title": "Read the two registers together",
+          "page": 4,
+          "parent": "Identify the object",
+          "pdf_top": 334.7796,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-04.2",
+          "level": 3,
+          "title": "Retain the origin of the words",
+          "page": 4,
+          "parent": "Identify the object",
+          "pdf_top": 232.94342,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-05",
+          "level": 2,
+          "title": "Evaluate the evidence",
+          "page": 5,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.1153,
+          "pdf_left": 53.505657,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-05.1",
+          "level": 3,
+          "title": "Finding on the original claim",
+          "page": 5,
+          "parent": "Evaluate the evidence",
+          "pdf_top": 636.27985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-05.2",
+          "level": 3,
+          "title": "Distinguish a scoped alternative",
+          "page": 5,
+          "parent": "Evaluate the evidence",
+          "pdf_top": 345.27985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-06",
+          "level": 2,
+          "title": "Hand over the decision record",
+          "page": 6,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.1153,
+          "pdf_left": 53.505657,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-06.1",
+          "level": 3,
+          "title": "Choose the disposition precisely",
+          "page": 6,
+          "parent": "Hand over the decision record",
+          "pdf_top": 602.52985,
+          "pdf_left": 90.622864,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-06.2",
+          "level": 3,
+          "title": "Preserve uncertainty and disagreement",
+          "page": 6,
+          "parent": "Hand over the decision record",
+          "pdf_top": 484.02985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-06.3",
+          "level": 3,
+          "title": "Integrate or stop the work",
+          "page": 6,
+          "parent": "Hand over the decision record",
+          "pdf_top": 382.02985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07",
+          "level": 2,
+          "title": "Appendix. Protocol and sources",
+          "page": 7,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.1153,
+          "pdf_left": 51.174793,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07.1",
+          "level": 3,
+          "title": "Governing method",
+          "page": 7,
+          "parent": "Appendix. Protocol and sources",
+          "pdf_top": 690.27985,
+          "pdf_left": 90.622864,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07.2",
+          "level": 3,
+          "title": "Technical precedents",
+          "page": 7,
+          "parent": "Appendix. Protocol and sources",
+          "pdf_top": 572.52985,
+          "pdf_left": 90.329025,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07.3",
+          "level": 3,
+          "title": "Read a detached passage",
+          "page": 7,
+          "parent": "Appendix. Protocol and sources",
+          "pdf_top": 470.52985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07.4",
+          "level": 3,
+          "title": "Cover reproduction",
+          "page": 7,
+          "parent": "Appendix. Protocol and sources",
+          "pdf_top": 352.02985,
+          "pdf_left": 90.622864,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        }
+      ],
+      "contents_link_destinations_on_page_two": {
+        "p1": 1,
+        "p3": 3,
+        "p4": 4,
+        "p5": 5,
+        "p6": 6,
+        "p7": 7
+      },
+      "subsection_citation_lookup": {
+        "locator": "AC-05.1",
+        "printed_heading": "Finding on the original claim",
+        "page": 5
+      },
+      "linked_extract_readback": {
+        "extract": {
+          "id": "EX-12",
+          "brief": "WB-02",
+          "placement": [
+            "B",
+            "Figure 6"
+          ],
+          "quoted_words": "Crop checked.",
+          "section": "AC-03.4",
+          "page": 3
+        },
+        "source": {
+          "register": "IR-7",
+          "frozen_at": "2026-12-03T09:00:00Z",
+          "row": [
+            "C17",
+            "PH-18",
+            "03",
+            "Crop checked."
+          ],
+          "pdf_and_html_link_destination": "C17",
+          "page": 4
+        },
+        "reperformed": {
+          "original": {
+            "transcription": "match",
+            "object_revision": "mismatch"
+          },
+          "test_copy_correct_scope_PH18_rev03": {
+            "transcription": "match",
+            "object_revision": "match"
+          },
+          "test_copy_altered_words": {
+            "transcription": "mismatch",
+            "object_revision": "mismatch"
+          },
+          "test_copy_unavailable_original": {
+            "transcription": "open",
+            "object_revision": "open"
+          }
+        },
+        "retention": "Retain EX-12 with its circulated placement and IR-7/C17 with the frozen original object and revision."
+      },
+      "artwork_readback": {
+        "only_artwork": "artwork/acr-wordmark.png",
+        "pdf_raster_images_by_page": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "complete_source_image_embedded_in_HTML": true,
+        "decoded_PDF_image_matches_reusable_RGB_pixels": true,
+        "Scarlett_mascots_observed": 0
+      },
+      "links_to_internal_named_destinations": [
+        "AC-03",
+        "AC-03.1",
+        "AC-04",
+        "AC-05",
+        "AC-06",
+        "C17",
+        "p1",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "preserved_external_pdf_links": [
+        "https://csrc.nist.gov/Pubs/sp/800/53/a/r5/final",
+        "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md",
+        "https://helpx.adobe.com/ca/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html",
+        "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+        "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23",
+        "https://www.w3.org/TR/annotation-model/#text-quote-selector",
+        "https://www.w3.org/TR/prov-o/#wasQuotedFrom"
+      ],
+      "widths_checked_css_px": [
+        320,
+        768,
+        1280
+      ],
+      "detected_html_horizontal_overflow": false,
+      "detected_print_overflow": false,
+      "paint_by_page_and_view": {
+        "screen320": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(164, 30, 17)"
+            ],
+            "minimum_text_contrast": 7.575
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ],
+        "screen768": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(164, 30, 17)"
+            ],
+            "minimum_text_contrast": 7.575
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ],
+        "screen1280": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(164, 30, 17)"
+            ],
+            "minimum_text_contrast": 7.575
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ],
+        "print": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)",
+              "rgb(164, 30, 17)"
+            ],
+            "minimum_text_contrast": 7.575
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ]
+      },
+      "embedded_relief_image_measurements": [],
+      "keyboard_contents_by_width": {
+        "320": [
+          {
+            "id": "p1",
+            "label": "Adversarial Claim Review Page 1",
+            "page": 1,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Define the claim and its scope Page 3",
+            "page": 3,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "Identify the object Page 4",
+            "page": 4,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Evaluate the evidence Page 5",
+            "page": 5,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Hand over the decision record Page 6",
+            "page": 6,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Appendix. Protocol and sources Page 7",
+            "page": 7,
+            "tabPresses": 11,
+            "activated": true
+          }
+        ],
+        "768": [
+          {
+            "id": "p1",
+            "label": "Adversarial Claim Review Page 1",
+            "page": 1,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Define the claim and its scope Page 3",
+            "page": 3,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "Identify the object Page 4",
+            "page": 4,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Evaluate the evidence Page 5",
+            "page": 5,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Hand over the decision record Page 6",
+            "page": 6,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Appendix. Protocol and sources Page 7",
+            "page": 7,
+            "tabPresses": 11,
+            "activated": true
+          }
+        ],
+        "1280": [
+          {
+            "id": "p1",
+            "label": "Adversarial Claim Review Page 1",
+            "page": 1,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Define the claim and its scope Page 3",
+            "page": 3,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "Identify the object Page 4",
+            "page": 4,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Evaluate the evidence Page 5",
+            "page": 5,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Hand over the decision record Page 6",
+            "page": 6,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Appendix. Protocol and sources Page 7",
+            "page": 7,
+            "tabPresses": 11,
+            "activated": true
+          }
+        ]
+      },
+      "pdf_source_row_landing": {
+        "id": "C17",
+        "target_folio": 4,
+        "source_cell_text": [
+          "C17",
+          "PH-18",
+          "03",
+          "Crop checked."
+        ],
+        "source_sections": [
+          "AC-03.4"
+        ],
+        "source_folios": [
+          3
+        ],
+        "actual_pdf_left_pt": 51.0,
+        "actual_pdf_top_from_page_top_pt": 408.75,
+        "printed_row_top_pt": 409.4282858931557,
+        "printed_row_bottom_pt": 436.8439445886746,
+        "actual_annotation_count_per_source_folio": {
+          "3": 1
+        }
+      }
+    },
+    {
+      "document": "acr-relief",
+      "pages": 7,
+      "paper": "A4",
+      "page_structure": "Dedicated cover, linked contents on page two, final appendix.",
+      "page_evidence": [
+        {
+          "page": 1,
+          "document_id": "ACR-OV-05",
+          "section": "AC-01",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Adversarial Claim Review",
+          "words_extracted": 62,
+          "production_rgb_proof_sha256": "ff6005fa983344a95387ecca98f9310946939a35e60891104796e40891ced919",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 1,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "f7e241a33ecef15d5575d627aec0486d53b5316b49859799e6fab88f776b07c2"
+          }
+        },
+        {
+          "page": 2,
+          "document_id": "ACR-OV-05",
+          "section": "AC-02",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Contents",
+          "words_extracted": 103,
+          "production_rgb_proof_sha256": "9e3d51d46570726a4612bf1bdea635fe4c8fd5cdf1d7b5d9938e707d4d03cf81",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 2,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "cfabb2b88f7041a32ce4a88b3bf20d1196b1bcddb2c7dca52aa52062e51c0b04"
+          }
+        },
+        {
+          "page": 3,
+          "document_id": "ACR-OV-05",
+          "section": "AC-03",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Define the claim and its scope",
+          "words_extracted": 394,
+          "production_rgb_proof_sha256": "038cf58b21823a087357e1f3089dd6c1a473dacd80ca2a90367501cf1f7bd14f",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 3,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "1abfac85610e4a8b0a224d6e67e429264897e27e52543f35c438331ac9c91bfc"
+          }
+        },
+        {
+          "page": 4,
+          "document_id": "ACR-OV-05",
+          "section": "AC-04",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Identify the object",
+          "words_extracted": 253,
+          "production_rgb_proof_sha256": "e58770f4a573dc7f49b10b394ddb7e7110789d0628cc6cbf76ad784a94c19ed3",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold",
+              "EAAAAA+SegoeUI-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 4,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "ab6cbe01dc9a57474c0a7656c3294831d0957a45b76ef025a80840e7596ca9b3"
+          }
+        },
+        {
+          "page": 5,
+          "document_id": "ACR-OV-05",
+          "section": "AC-05",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Evaluate the evidence",
+          "words_extracted": 245,
+          "production_rgb_proof_sha256": "6cf856e12e6149cba60de30086e2cdf9e4590438e14b78dd9a0c6239a5a9d60e",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold",
+              "EAAAAA+SegoeUI-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 5,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "ad9edfc551aaf0aac7c8e0d517865c4d976be4f6e156ba88f7e8d9c110422dde"
+          }
+        },
+        {
+          "page": 6,
+          "document_id": "ACR-OV-05",
+          "section": "AC-06",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Hand over the decision record",
+          "words_extracted": 266,
+          "production_rgb_proof_sha256": "379c281f5cf39c7538dcd09b6e1679ed431a2130a43c9c6d38fcf17fc016fd80",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 6,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "5aa9534ca7464d862dc1cc89524bd8a247f604ef745de2de7a4871e9a2d91012"
+          }
+        },
+        {
+          "page": 7,
+          "document_id": "ACR-OV-05",
+          "section": "AC-07",
+          "status": "Reference edition",
+          "issue_date": "2026-12-03",
+          "printed_record_and_live_pdf_link": "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+          "printed_heading": "Appendix. Protocol and sources",
+          "words_extracted": 280,
+          "production_rgb_proof_sha256": "21117975f47b2d43e4e550da9d1d975adceb0695acef88bfb8836d33f86a8e90",
+          "production_rgb_pixel_observation": {
+            "pixel_count": 967590,
+            "chromatic_pixels": 0,
+            "max_channel_delta": 0,
+            "actual_vector_text_colors": [
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "actual_embedded_fonts": [
+              "AAAAAA+SegoeUI-Bold",
+              "BAAAAA+SegoeUI-Semibold",
+              "CAAAAA+SegoeUI",
+              "DAAAAA+Consolas-Bold"
+            ]
+          },
+          "grayscale_readback": {
+            "page": 7,
+            "size_px": [
+              827,
+              1170
+            ],
+            "grayscale_footer_tone_range": [
+              0,
+              255
+            ],
+            "grayscale_raster_sha256": "445150dd09e6091b5a9783c7b7d30e4352752b51ad52cd753b44b9c306e38989"
+          }
+        }
+      ],
+      "raster_proof_resolution_dpi": 100,
+      "pdf_tagged": true,
+      "outline": [
+        {
+          "code": "AC-01",
+          "level": 1,
+          "title": "Adversarial Claim Review",
+          "page": 1,
+          "parent": "",
+          "pdf_top": 483.82449,
+          "pdf_left": 51.194305,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-02",
+          "level": 2,
+          "title": "Contents",
+          "page": 2,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 746.23755,
+          "pdf_left": 52.143463,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03",
+          "level": 2,
+          "title": "Define the claim and its scope",
+          "page": 3,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.47858,
+          "pdf_left": 53.505657,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03.1",
+          "level": 3,
+          "title": "Set the evidence boundary",
+          "page": 3,
+          "parent": "Define the claim and its scope",
+          "pdf_top": 619.7796,
+          "pdf_left": 90.745865,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03.2",
+          "level": 3,
+          "title": "Commission the right amount of work",
+          "page": 3,
+          "parent": "Define the claim and its scope",
+          "pdf_top": 501.44366,
+          "pdf_left": 90.622864,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03.3",
+          "level": 3,
+          "title": "Identify responsibilities",
+          "page": 3,
+          "parent": "Define the claim and its scope",
+          "pdf_top": 382.94366,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-03.4",
+          "level": 3,
+          "title": "Trace the linked extract",
+          "page": 3,
+          "parent": "Define the claim and its scope",
+          "pdf_top": 264.2796,
+          "pdf_left": 90.329025,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-04",
+          "level": 2,
+          "title": "Identify the object",
+          "page": 4,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.47858,
+          "pdf_left": 53.505657,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-04.1",
+          "level": 3,
+          "title": "Read the two registers together",
+          "page": 4,
+          "parent": "Identify the object",
+          "pdf_top": 334.7796,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-04.2",
+          "level": 3,
+          "title": "Retain the origin of the words",
+          "page": 4,
+          "parent": "Identify the object",
+          "pdf_top": 232.94342,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-05",
+          "level": 2,
+          "title": "Evaluate the evidence",
+          "page": 5,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.1153,
+          "pdf_left": 53.505657,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-05.1",
+          "level": 3,
+          "title": "Finding on the original claim",
+          "page": 5,
+          "parent": "Evaluate the evidence",
+          "pdf_top": 636.27985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-05.2",
+          "level": 3,
+          "title": "Distinguish a scoped alternative",
+          "page": 5,
+          "parent": "Evaluate the evidence",
+          "pdf_top": 345.27985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-06",
+          "level": 2,
+          "title": "Hand over the decision record",
+          "page": 6,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.1153,
+          "pdf_left": 53.505657,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-06.1",
+          "level": 3,
+          "title": "Choose the disposition precisely",
+          "page": 6,
+          "parent": "Hand over the decision record",
+          "pdf_top": 602.52985,
+          "pdf_left": 90.622864,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-06.2",
+          "level": 3,
+          "title": "Preserve uncertainty and disagreement",
+          "page": 6,
+          "parent": "Hand over the decision record",
+          "pdf_top": 484.02985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-06.3",
+          "level": 3,
+          "title": "Integrate or stop the work",
+          "page": 6,
+          "parent": "Hand over the decision record",
+          "pdf_top": 382.02985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07",
+          "level": 2,
+          "title": "Appendix. Protocol and sources",
+          "page": 7,
+          "parent": "Adversarial Claim Review",
+          "pdf_top": 747.1153,
+          "pdf_left": 51.174793,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07.1",
+          "level": 3,
+          "title": "Governing method",
+          "page": 7,
+          "parent": "Appendix. Protocol and sources",
+          "pdf_top": 690.27985,
+          "pdf_left": 90.622864,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07.2",
+          "level": 3,
+          "title": "Technical precedents",
+          "page": 7,
+          "parent": "Appendix. Protocol and sources",
+          "pdf_top": 572.52985,
+          "pdf_left": 90.329025,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07.3",
+          "level": 3,
+          "title": "Read a detached passage",
+          "page": 7,
+          "parent": "Appendix. Protocol and sources",
+          "pdf_top": 470.52985,
+          "pdf_left": 91.237877,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        },
+        {
+          "code": "AC-07.4",
+          "level": 3,
+          "title": "Cover reproduction",
+          "page": 7,
+          "parent": "Appendix. Protocol and sources",
+          "pdf_top": 352.02985,
+          "pdf_left": 90.622864,
+          "actual_heading_fonts": [
+            "AAAAAA+SegoeUI-Bold"
+          ]
+        }
+      ],
+      "contents_link_destinations_on_page_two": {
+        "p1": 1,
+        "p3": 3,
+        "p4": 4,
+        "p5": 5,
+        "p6": 6,
+        "p7": 7
+      },
+      "subsection_citation_lookup": {
+        "locator": "AC-05.1",
+        "printed_heading": "Finding on the original claim",
+        "page": 5
+      },
+      "linked_extract_readback": {
+        "extract": {
+          "id": "EX-12",
+          "brief": "WB-02",
+          "placement": [
+            "B",
+            "Figure 6"
+          ],
+          "quoted_words": "Crop checked.",
+          "section": "AC-03.4",
+          "page": 3
+        },
+        "source": {
+          "register": "IR-7",
+          "frozen_at": "2026-12-03T09:00:00Z",
+          "row": [
+            "C17",
+            "PH-18",
+            "03",
+            "Crop checked."
+          ],
+          "pdf_and_html_link_destination": "C17",
+          "page": 4
+        },
+        "reperformed": {
+          "original": {
+            "transcription": "match",
+            "object_revision": "mismatch"
+          },
+          "test_copy_correct_scope_PH18_rev03": {
+            "transcription": "match",
+            "object_revision": "match"
+          },
+          "test_copy_altered_words": {
+            "transcription": "mismatch",
+            "object_revision": "mismatch"
+          },
+          "test_copy_unavailable_original": {
+            "transcription": "open",
+            "object_revision": "open"
+          }
+        },
+        "retention": "Retain EX-12 with its circulated placement and IR-7/C17 with the frozen original object and revision."
+      },
+      "artwork_readback": {
+        "only_artwork": "artwork/acr-relief.png",
+        "pdf_raster_images_by_page": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "complete_source_image_embedded_in_HTML": true,
+        "decoded_PDF_image_matches_reusable_RGB_pixels": true,
+        "Scarlett_mascots_observed": 0
+      },
+      "links_to_internal_named_destinations": [
+        "AC-03",
+        "AC-03.1",
+        "AC-04",
+        "AC-05",
+        "AC-06",
+        "C17",
+        "p1",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7"
+      ],
+      "preserved_external_pdf_links": [
+        "https://csrc.nist.gov/Pubs/sp/800/53/a/r5/final",
+        "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md",
+        "https://helpx.adobe.com/ca/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html",
+        "https://kirtusj.github.io/scarlett/records/acr-ov-05/",
+        "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23",
+        "https://www.w3.org/TR/annotation-model/#text-quote-selector",
+        "https://www.w3.org/TR/prov-o/#wasQuotedFrom"
+      ],
+      "widths_checked_css_px": [
+        320,
+        768,
+        1280
+      ],
+      "detected_html_horizontal_overflow": false,
+      "detected_print_overflow": false,
+      "paint_by_page_and_view": {
+        "screen320": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ],
+        "screen768": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ],
+        "screen1280": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ],
+        "print": [
+          {
+            "page": 1,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 2,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 3,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 4,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 5,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 6,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          },
+          {
+            "page": 7,
+            "paper": "rgb(255, 255, 255)",
+            "inks": [
+              "rgb(0, 0, 0)"
+            ],
+            "minimum_text_contrast": 21
+          }
+        ]
+      },
+      "embedded_relief_image_measurements": [
+        {
+          "alt": "ACR protocol mark.",
+          "pixel_count": 1125600,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        }
+      ],
+      "keyboard_contents_by_width": {
+        "320": [
+          {
+            "id": "p1",
+            "label": "Adversarial Claim Review Page 1",
+            "page": 1,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Define the claim and its scope Page 3",
+            "page": 3,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "Identify the object Page 4",
+            "page": 4,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Evaluate the evidence Page 5",
+            "page": 5,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Hand over the decision record Page 6",
+            "page": 6,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Appendix. Protocol and sources Page 7",
+            "page": 7,
+            "tabPresses": 11,
+            "activated": true
+          }
+        ],
+        "768": [
+          {
+            "id": "p1",
+            "label": "Adversarial Claim Review Page 1",
+            "page": 1,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Define the claim and its scope Page 3",
+            "page": 3,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "Identify the object Page 4",
+            "page": 4,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Evaluate the evidence Page 5",
+            "page": 5,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Hand over the decision record Page 6",
+            "page": 6,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Appendix. Protocol and sources Page 7",
+            "page": 7,
+            "tabPresses": 11,
+            "activated": true
+          }
+        ],
+        "1280": [
+          {
+            "id": "p1",
+            "label": "Adversarial Claim Review Page 1",
+            "page": 1,
+            "tabPresses": 6,
+            "activated": true
+          },
+          {
+            "id": "p3",
+            "label": "Define the claim and its scope Page 3",
+            "page": 3,
+            "tabPresses": 7,
+            "activated": true
+          },
+          {
+            "id": "p4",
+            "label": "Identify the object Page 4",
+            "page": 4,
+            "tabPresses": 8,
+            "activated": true
+          },
+          {
+            "id": "p5",
+            "label": "Evaluate the evidence Page 5",
+            "page": 5,
+            "tabPresses": 9,
+            "activated": true
+          },
+          {
+            "id": "p6",
+            "label": "Hand over the decision record Page 6",
+            "page": 6,
+            "tabPresses": 10,
+            "activated": true
+          },
+          {
+            "id": "p7",
+            "label": "Appendix. Protocol and sources Page 7",
+            "page": 7,
+            "tabPresses": 11,
+            "activated": true
+          }
+        ]
+      },
+      "pdf_source_row_landing": {
+        "id": "C17",
+        "target_folio": 4,
+        "source_cell_text": [
+          "C17",
+          "PH-18",
+          "03",
+          "Crop checked."
+        ],
+        "source_sections": [
+          "AC-03.4"
+        ],
+        "source_folios": [
+          3
+        ],
+        "actual_pdf_left_pt": 51.0,
+        "actual_pdf_top_from_page_top_pt": 408.75,
+        "printed_row_top_pt": 409.4282858931557,
+        "printed_row_bottom_pt": 436.8439445886746,
+        "actual_annotation_count_per_source_folio": {
+          "3": 1
+        }
+      }
+    }
+  ],
+  "worked_example_check": {
+    "source": "AC-03.1, AC-04 exhibits PM-2 and IR-7, AC-05.1 and AC-06.1.",
+    "cutoff": "2026-12-03T09:00:00Z",
+    "source_placement_rows": [
+      [
+        "M1",
+        "A",
+        "Figure 6",
+        "PH-18",
+        "03"
+      ],
+      [
+        "M2",
+        "B",
+        "Figure 6",
+        "PH-41",
+        "01"
+      ],
+      [
+        "M3",
+        "B",
+        "Figure 9",
+        "PH-18",
+        "03"
+      ]
+    ],
+    "source_check_rows": [
+      [
+        "C17",
+        "PH-18",
+        "03",
+        "Crop checked."
+      ],
+      [
+        "C18",
+        "PH-41",
+        "00",
+        "Crop checked."
+      ],
+      [
+        "C19",
+        "PH-41",
+        "01",
+        "Caption checked."
+      ]
+    ],
+    "reperformed": {
+      "original_B_figure_6": {
+        "placement": "M2",
+        "object": "PH-41",
+        "revision": "01",
+        "qualifying_checks": []
+      },
+      "positive_test_copy_C19_crop_wording": {
+        "placement": "M2",
+        "object": "PH-41",
+        "revision": "01",
+        "qualifying_checks": [
+          "C19"
+        ]
+      },
+      "fault_ignore_image_revision": {
+        "placement": "M2",
+        "object": "PH-41",
+        "revision": "01",
+        "qualifying_checks": [
+          "C18"
+        ]
+      },
+      "fault_resolve_against_proof_A": {
+        "placement": "M1",
+        "object": "PH-18",
+        "revision": "03",
+        "qualifying_checks": [
+          "C17"
+        ]
+      },
+      "different_scope_B_figure_9": {
+        "placement": "M3",
+        "object": "PH-18",
+        "revision": "03",
+        "qualifying_checks": [
+          "C17"
+        ]
+      }
+    },
+    "finding": "REFUTED_IN_SCOPE on the complete bounded register. An incomplete export would leave an access gap. The publication editor retains decision authority."
+  },
+  "edition_comparison": {
+    "method": "Compared visible HTML and extracted PDF text across editions after normalizing spacing and edition labels. The PDF comparison also normalized Unicode. Compared all heading names, locators, hierarchy, positions and pages.",
+    "html_normalized_text_sha256": {
+      "text": "44d5c3d0a79aa26c90124ce54d0be8833516c5d36d7fbe7d2d6829ecb7db040f",
+      "printText": "44d5c3d0a79aa26c90124ce54d0be8833516c5d36d7fbe7d2d6829ecb7db040f"
+    },
+    "pdf_normalized_text_sha256": "0efbe580dcf572d9c7226e6407ac28d4b360a977f75ef89e65f8717217b29386",
+    "compared_print_heading_coordinates": 22,
+    "largest_paired_heading_offset_pt": 0.0
+  },
+  "reader_rehearsal": "Opened the saved PDF, retrieved the issue record from each printed page, resolved the contents links and the explicitly numbered subsection, traced its worked evidence and distinguished the finding from the authority to act.",
+  "visual_review": "The production operator inspected raster proofs for both editions and the larger gallery proof where applicable. The raster and grayscale measurements above are reproducible technical evidence.",
+  "superseded_proof_observations": [],
+  "limits": [
+    "The worked registers and campaign notice are fictional teaching examples.",
+    "No independent assessor, enterprise-reader study, assistive-technology assessment, physical press proof or embossed sample was used.",
+    "Digital grayscale evidence measures the rendering path and tonal separation. Copier and embossing outcomes require physical samples.",
+    "This local receipt records external URI preservation. The public deployment is checked in its own release record."
+  ],
+  "cover_colour_source": {
+    "file": "artwork/officers-colour.png",
+    "xy": [
+      238,
+      810
+    ],
+    "hex": "#A41E11"
+  }
+}
