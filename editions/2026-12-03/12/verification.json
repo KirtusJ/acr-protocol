@@ -1,0 +1,311 @@
+{
+  "identifier": "ACR-OV-12",
+  "issue_record": "https://kirtusj.github.io/scarlett/records/acr-ov-12/",
+  "browser_edition": "https://kirtusj.github.io/scarlett/editions/12/read/acr/",
+  "browser_sha256": "45f4bf2045e943687527e50d4f43be762c6e72a8f76235c290a86cf220a5c12a",
+  "pdfs": {
+    "acr": {
+      "sha256": "2c910aeb93c356e2ef27f01bcce421ad1f92bff160b67322ab8366a28fb239d5",
+      "pages": 9,
+      "errors": [],
+      "structure": {
+        "bookmarks": 30,
+        "toc_rows": 8,
+        "named_links": 42,
+        "all_links": 42,
+        "leaf_images_with_alt": 1,
+        "scoped_headers": 19
+      },
+      "approved_source": {
+        "checks_by_element": {
+          "H2": 8,
+          "P": 33,
+          "H3": 21,
+          "Caption": 5,
+          "TH": 19,
+          "TD": 57
+        },
+        "data_and_header_cells_preserved": 76,
+        "errors": []
+      },
+      "previous_edition": {
+        "changed_existing_prose": [
+          {
+            "p": 4,
+            "tag": "p",
+            "previous_excerpt": "M1 and M2 both say Figure 6. They name different image "
+          }
+        ],
+        "errors": []
+      },
+      "workshop": {
+        "pairs_in_print_order": [
+          [
+            "J1",
+            "A17"
+          ],
+          [
+            "J2",
+            "A24"
+          ],
+          [
+            "J3",
+            "A17"
+          ],
+          [
+            "J4",
+            "A35"
+          ],
+          [
+            "J5",
+            "A49"
+          ],
+          [
+            "J6",
+            "A58"
+          ]
+        ],
+        "checked_in_distinct_accounts": [
+          "A17",
+          "A24",
+          "A35",
+          "A49"
+        ],
+        "event_count": 5,
+        "rows_including_registration": 6,
+        "deduplication_control": true,
+        "registration_control": true,
+        "three_observed_after_withholding_J5": [
+          "A17",
+          "A24",
+          "A35"
+        ],
+        "printed_status_and_limit": {
+          "check_in": true,
+          "registered_only": true,
+          "four_accounts": true,
+          "absent_completion_field": true
+        },
+        "passed": true,
+        "one_concealed": {
+          "visible_distinct_accounts": [
+            "A17",
+            "A24",
+            "A35"
+          ],
+          "possible_totals_with_one_hidden_row": [
+            3,
+            4
+          ],
+          "five_possible": false,
+          "printed_boundary": true,
+          "passed": true
+        }
+      },
+      "retained_link_targets": [
+        1,
+        10,
+        3,
+        2,
+        1,
+        2,
+        7,
+        4,
+        2
+      ],
+      "evidence": {
+        "whole_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "clipped_control_omits": "D1",
+        "body_to_footer_pt": {
+          "2": 217.75,
+          "3": 55.0,
+          "4": 70.75,
+          "5": 34.75,
+          "6": 220.0,
+          "7": 157.0,
+          "8": 135.25,
+          "9": 91.0
+        }
+      },
+      "plate": {
+        "archival_file": "acr-splash.pdf",
+        "sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501",
+        "native_content_identical": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1
+      },
+      "treatment_body_parity": true
+    },
+    "acr-relief": {
+      "sha256": "a01ab5c867f04a8f7977f86da83ce7218d4939d2045198603d06bdfcf1fcc314",
+      "pages": 9,
+      "errors": [],
+      "structure": {
+        "bookmarks": 30,
+        "toc_rows": 8,
+        "named_links": 42,
+        "all_links": 42,
+        "leaf_images_with_alt": 1,
+        "scoped_headers": 19
+      },
+      "approved_source": {
+        "checks_by_element": {
+          "H2": 8,
+          "P": 33,
+          "H3": 21,
+          "Caption": 5,
+          "TH": 19,
+          "TD": 57
+        },
+        "data_and_header_cells_preserved": 76,
+        "errors": []
+      },
+      "previous_edition": {
+        "changed_existing_prose": [
+          {
+            "p": 4,
+            "tag": "p",
+            "previous_excerpt": "M1 and M2 both say Figure 6. They name different image "
+          }
+        ],
+        "errors": []
+      },
+      "workshop": {
+        "pairs_in_print_order": [
+          [
+            "J1",
+            "A17"
+          ],
+          [
+            "J2",
+            "A24"
+          ],
+          [
+            "J3",
+            "A17"
+          ],
+          [
+            "J4",
+            "A35"
+          ],
+          [
+            "J5",
+            "A49"
+          ],
+          [
+            "J6",
+            "A58"
+          ]
+        ],
+        "checked_in_distinct_accounts": [
+          "A17",
+          "A24",
+          "A35",
+          "A49"
+        ],
+        "event_count": 5,
+        "rows_including_registration": 6,
+        "deduplication_control": true,
+        "registration_control": true,
+        "three_observed_after_withholding_J5": [
+          "A17",
+          "A24",
+          "A35"
+        ],
+        "printed_status_and_limit": {
+          "check_in": true,
+          "registered_only": true,
+          "four_accounts": true,
+          "absent_completion_field": true
+        },
+        "passed": true,
+        "one_concealed": {
+          "visible_distinct_accounts": [
+            "A17",
+            "A24",
+            "A35"
+          ],
+          "possible_totals_with_one_hidden_row": [
+            3,
+            4
+          ],
+          "five_possible": false,
+          "printed_boundary": true,
+          "passed": true
+        }
+      },
+      "retained_link_targets": [
+        1,
+        10,
+        3,
+        2,
+        1,
+        2,
+        7,
+        4,
+        2
+      ],
+      "evidence": {
+        "whole_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "clipped_control_omits": "D1",
+        "body_to_footer_pt": {
+          "2": 217.75,
+          "3": 55.0,
+          "4": 70.75,
+          "5": 34.75,
+          "6": 220.0,
+          "7": 157.0,
+          "8": 135.25,
+          "9": 91.0
+        }
+      },
+      "plate": {
+        "archival_file": "acr-cover-relief.png",
+        "sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+        "native_content_identical": true
+      },
+      "paper": {
+        "identification_with_art_removed": true,
+        "folio_url_ink_after_5mm_clip": 1.0,
+        "wrong_issue_address_rejected": true,
+        "art_invocations_removed": 1,
+        "max_neutral_channel_spread": 0
+      },
+      "treatment_body_parity": true
+    }
+  },
+  "package": [
+    {
+      "path": "acr-relief.html",
+      "sha256": "6a6f65bdae49b0a0447e46fa0945d6d683d4fc920256a3ee50e295c10cb61bb6",
+      "bytes": 206798
+    },
+    {
+      "path": "acr-relief.pdf",
+      "sha256": "a01ab5c867f04a8f7977f86da83ce7218d4939d2045198603d06bdfcf1fcc314",
+      "bytes": 347149
+    },
+    {
+      "path": "acr.html",
+      "sha256": "824123db2d5b12760f54b2b4030fc871ce4791f8ad4c5deb352b757a3592dcdb",
+      "bytes": 84112
+    },
+    {
+      "path": "acr.pdf",
+      "sha256": "2c910aeb93c356e2ef27f01bcce421ad1f92bff160b67322ab8366a28fb239d5",
+      "bytes": 226746
+    }
+  ]
+}
