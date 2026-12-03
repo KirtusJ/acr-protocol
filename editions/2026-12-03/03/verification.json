@@ -1,0 +1,832 @@
+{
+  "schema": "enterprise-reading-copy-verification/1",
+  "document_id": "ACR-OV-03",
+  "publication_date": "2026-12-03",
+  "reference_status": "Reference edition",
+  "scope": "Production self-check of local final reading copies before publication. Public delivery and deployment require separately observed evidence.",
+  "observed_by": "Codex production reviewer and delegated rendering utility within the umbrella unary review. Technical assistance does not establish an independent assessor.",
+  "files": [
+    {
+      "path": "acr.html",
+      "role": "HTML print master",
+      "bytes": 52247,
+      "sha256": "e0976b745a27927c89d91a86d4180c1b99b3ff32ba2d3b7a2f7ec727c9e22433"
+    },
+    {
+      "path": "acr-relief.html",
+      "role": "HTML print master",
+      "bytes": 62130,
+      "sha256": "453d1a99d35e7048da28c44579d54bb95099ee755ee36d217f2f43d1004912bc"
+    },
+    {
+      "path": "acr.pdf",
+      "role": "PDF reading copy",
+      "bytes": 168693,
+      "sha256": "63b7b2cbc0c9906eb97a725ef625d3764696d83f34268280e11742c62287d28d"
+    },
+    {
+      "path": "acr-relief.pdf",
+      "role": "PDF reading copy",
+      "bytes": 212553,
+      "sha256": "5b82b71ad0e528243ed1b9a85b966d1127ecfb859cf413ad9f9cc85fc1157b32"
+    },
+    {
+      "path": "artwork/acr-wordmark.png",
+      "role": "reusable artwork",
+      "bytes": 25394,
+      "sha256": "4662fb2529d4fdaa2ffc26b45f4d75dc1174482b3d9921aa32fb76bb451282cc"
+    },
+    {
+      "path": "artwork/acr-relief.png",
+      "role": "reusable artwork",
+      "bytes": 32822,
+      "sha256": "30d066c9fc0c8d7e3f498b5ee57c948258d1e7b81c6ca3a235595f579dd6e5af"
+    }
+  ],
+  "reading_copies": [
+    {
+      "document": "acr",
+      "format": "PDF and HTML print master",
+      "page_count": 7,
+      "page_structure": "Dedicated cover, linked contents on page 2, final appendix.",
+      "page_evidence": [
+        {
+          "page": 1,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Adversarial Claim Review",
+          "words_extracted": 70,
+          "production_raster_sha256": "79d52dc03ddafa20791bd56dc29cb2202ca2d0aa8593a4c51eda71ce9e747412",
+          "pixel_count": 967590,
+          "chromatic_pixels": 190110,
+          "max_channel_delta": 147,
+          "red_pixels": 59052,
+          "white_pixels": 758504,
+          "off_ramp_pixels": 0
+        },
+        {
+          "page": 2,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Contents",
+          "words_extracted": 102,
+          "production_raster_sha256": "7392868288bed0dd73f7058d9b1a68313838bbfadb386a2346c8e7590f2876e3",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 3,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Set the review contract",
+          "words_extracted": 264,
+          "production_raster_sha256": "175078568cf69087ccfc72c2b51878ced668a6a4359e9ad71c516ade2db0fba2",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 4,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Reconstruct the cutoff",
+          "words_extracted": 238,
+          "production_raster_sha256": "47f3f3008e8ca9bbf2d781595d4641913b98e7c8ac6fc331e4eab165d1bc655b",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 5,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Challenge the result",
+          "words_extracted": 248,
+          "production_raster_sha256": "7a4127cf74a0e608b47b1ba9d4377d914683236fc9f7664466d2700cf9279299",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 6,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Transfer the finding",
+          "words_extracted": 256,
+          "production_raster_sha256": "a62be023954864d961fb18d3b82e81c2dd7eb59613af9ff18cd85ee58d7984dd",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 7,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Appendix. Source and authority",
+          "words_extracted": 267,
+          "production_raster_sha256": "cfed4a181f9c877f29a692adc4c1e99fc521503249596bd8ba94569c9cb0b982",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        }
+      ],
+      "render_resolution_dpi": 100,
+      "tagged_pdf": true,
+      "bookmarks": [
+        {
+          "title": "Adversarial Claim Review",
+          "page": 1
+        },
+        {
+          "title": "Contents",
+          "page": 2
+        },
+        {
+          "title": "Set the review contract",
+          "page": 3
+        },
+        {
+          "title": "Define what would settle the claim",
+          "page": 3
+        },
+        {
+          "title": "Choose the extent of review",
+          "page": 3
+        },
+        {
+          "title": "Identify the participant’s contribution",
+          "page": 3
+        },
+        {
+          "title": "Reconstruct the cutoff",
+          "page": 4
+        },
+        {
+          "title": "Apply the criterion to each row",
+          "page": 4
+        },
+        {
+          "title": "Challenge the result",
+          "page": 5
+        },
+        {
+          "title": "Trace an apparently corroborating source",
+          "page": 5
+        },
+        {
+          "title": "Retain the claim when the wording changes",
+          "page": 5
+        },
+        {
+          "title": "Transfer the finding",
+          "page": 6
+        },
+        {
+          "title": "Interpret strength and uncertainty",
+          "page": 6
+        },
+        {
+          "title": "Distinguish other outcomes",
+          "page": 6
+        },
+        {
+          "title": "Close and transfer responsibility",
+          "page": 6
+        },
+        {
+          "title": "Appendix. Source and authority",
+          "page": 7
+        },
+        {
+          "title": "Governing source",
+          "page": 7
+        },
+        {
+          "title": "Review sequence",
+          "page": 7
+        },
+        {
+          "title": "Professional grounding",
+          "page": 7
+        },
+        {
+          "title": "Cover and correction record",
+          "page": 7
+        }
+      ],
+      "contents_destinations": {
+        "p1": 1,
+        "p3": 3,
+        "p4": 4,
+        "p5": 5,
+        "p6": 6,
+        "p7": 7
+      },
+      "external_link_annotations": [
+        "https://csrc.nist.gov/Pubs/sp/800/53/a/r5/final",
+        "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md",
+        "https://helpx.adobe.com/ca/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html",
+        "https://kirtusj.github.io/scarlett/corrections/",
+        "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23"
+      ],
+      "viewport_widths_css_px": [
+        320,
+        768,
+        1280
+      ],
+      "print_layout_overflow_detected": false,
+      "html_horizontal_overflow_detected": false,
+      "normalized_paired_html_text_sha256": {
+        "text": "b35e149c6c0b27b95d8229d1593e408321b4edd3da4af02cb8a5c3005fa1056e",
+        "printText": "b35e149c6c0b27b95d8229d1593e408321b4edd3da4af02cb8a5c3005fa1056e"
+      },
+      "normalized_paired_pdf_text_sha256": "9909097ff8c6a5d726688e66bba89ac04c9ec9217915a296b006efeea18e25c8",
+      "relief_image_samples": [],
+      "computed_paint": {
+        "screen320": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 7.575
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ],
+        "screen768": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 7.575
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ],
+        "screen1280": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 7.575
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ],
+        "print": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 7.575
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ]
+      }
+    },
+    {
+      "document": "acr-relief",
+      "format": "PDF and HTML print master",
+      "page_count": 7,
+      "page_structure": "Dedicated cover, linked contents on page 2, final appendix.",
+      "page_evidence": [
+        {
+          "page": 1,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Adversarial Claim Review",
+          "words_extracted": 66,
+          "production_raster_sha256": "25f54a0b42d7b96a135d815cd6529863ca777d03441c37bb5730de87d6b72e2d",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 2,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Contents",
+          "words_extracted": 100,
+          "production_raster_sha256": "df91348c9636045d8950fef6ca1f30210633e25f03780250e748ac7bdf992085",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 3,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Set the review contract",
+          "words_extracted": 262,
+          "production_raster_sha256": "c522f7d5a583e48302dc3601cf2f34bf5d93ed43f75f76cd0173af33908f05c6",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 4,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Reconstruct the cutoff",
+          "words_extracted": 236,
+          "production_raster_sha256": "a79bb1accb6cd1791a06f618a72ff5b3cbaa30dfb0e99d89ee0671a46a096d3e",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 5,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Challenge the result",
+          "words_extracted": 246,
+          "production_raster_sha256": "77d0add160df352d6ec5a8b9d2c53093fc8cffd8fdb3f7c206b95b01268c0859",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 6,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Transfer the finding",
+          "words_extracted": 254,
+          "production_raster_sha256": "288a988e8b904b101a61bcf2f916b38fb08b2efcb589fcee8b619bcc43c104bc",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        },
+        {
+          "page": 7,
+          "document_id": "ACR-OV-03",
+          "status": "Reference edition",
+          "date": "3 December 2026",
+          "locator": "kirtusj.github.io/scarlett/corrections/",
+          "heading": "Appendix. Source and authority",
+          "words_extracted": 265,
+          "production_raster_sha256": "be19d4f25ce51828a3982c24aa69c196d5cf7823a726ff5cdb3e9c17daf03a2b",
+          "pixel_count": 967590,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        }
+      ],
+      "render_resolution_dpi": 100,
+      "tagged_pdf": true,
+      "bookmarks": [
+        {
+          "title": "Adversarial Claim Review",
+          "page": 1
+        },
+        {
+          "title": "Contents",
+          "page": 2
+        },
+        {
+          "title": "Set the review contract",
+          "page": 3
+        },
+        {
+          "title": "Define what would settle the claim",
+          "page": 3
+        },
+        {
+          "title": "Choose the extent of review",
+          "page": 3
+        },
+        {
+          "title": "Identify the participant’s contribution",
+          "page": 3
+        },
+        {
+          "title": "Reconstruct the cutoff",
+          "page": 4
+        },
+        {
+          "title": "Apply the criterion to each row",
+          "page": 4
+        },
+        {
+          "title": "Challenge the result",
+          "page": 5
+        },
+        {
+          "title": "Trace an apparently corroborating source",
+          "page": 5
+        },
+        {
+          "title": "Retain the claim when the wording changes",
+          "page": 5
+        },
+        {
+          "title": "Transfer the finding",
+          "page": 6
+        },
+        {
+          "title": "Interpret strength and uncertainty",
+          "page": 6
+        },
+        {
+          "title": "Distinguish other outcomes",
+          "page": 6
+        },
+        {
+          "title": "Close and transfer responsibility",
+          "page": 6
+        },
+        {
+          "title": "Appendix. Source and authority",
+          "page": 7
+        },
+        {
+          "title": "Governing source",
+          "page": 7
+        },
+        {
+          "title": "Review sequence",
+          "page": 7
+        },
+        {
+          "title": "Professional grounding",
+          "page": 7
+        },
+        {
+          "title": "Cover and correction record",
+          "page": 7
+        }
+      ],
+      "contents_destinations": {
+        "p1": 1,
+        "p3": 3,
+        "p4": 4,
+        "p5": 5,
+        "p6": 6,
+        "p7": 7
+      },
+      "external_link_annotations": [
+        "https://csrc.nist.gov/Pubs/sp/800/53/a/r5/final",
+        "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md",
+        "https://helpx.adobe.com/ca/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html",
+        "https://kirtusj.github.io/scarlett/corrections/",
+        "https://www.faa.gov/about/initiatives/maintenance_hf/FFP_Operator_Manual.pdf#page=23"
+      ],
+      "viewport_widths_css_px": [
+        320,
+        768,
+        1280
+      ],
+      "print_layout_overflow_detected": false,
+      "html_horizontal_overflow_detected": false,
+      "normalized_paired_html_text_sha256": {
+        "text": "b35e149c6c0b27b95d8229d1593e408321b4edd3da4af02cb8a5c3005fa1056e",
+        "printText": "b35e149c6c0b27b95d8229d1593e408321b4edd3da4af02cb8a5c3005fa1056e"
+      },
+      "normalized_paired_pdf_text_sha256": "9909097ff8c6a5d726688e66bba89ac04c9ec9217915a296b006efeea18e25c8",
+      "relief_image_samples": [
+        {
+          "alt": "ACR protocol mark.",
+          "pixel_count": 1125600,
+          "chromatic_pixels": 0,
+          "max_channel_delta": 0
+        }
+      ],
+      "computed_paint": {
+        "screen320": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ],
+        "screen768": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ],
+        "screen1280": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ],
+        "print": [
+          {
+            "page": 1,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 2,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 3,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 4,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 5,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 6,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          },
+          {
+            "page": 7,
+            "background": "rgb(255, 255, 255)",
+            "minimum_text_contrast": 14.743
+          }
+        ]
+      }
+    }
+  ],
+  "worked_example_checks": [
+    {
+      "source": "Exhibit E, HTML print master and PDF page 4.",
+      "test": "Select P6 rows for required desks with both receipt and posting times at or before the inclusive cutoff.",
+      "observed": {
+        "at_1400": [
+          "R1",
+          "R3"
+        ],
+        "positive_control": [
+          "R1",
+          "R3",
+          "R4"
+        ],
+        "ignore_posted_time": [
+          "R1",
+          "R3",
+          "R4"
+        ],
+        "strict_boundary": [
+          "R1"
+        ],
+        "successor_1410": [
+          "R1",
+          "R3",
+          "R4"
+        ]
+      },
+      "interpretation": "R1 and R3 qualify at 14:00. Moving R4 posting to the boundary yields all three. Ignoring posting time falsely accepts R4. A strict cutoff incorrectly loses R3. A later cutoff is a separate claim."
+    }
+  ],
+  "comparison_method": "Paired HTML and print-visible text were whitespace-normalized. The two edition labels were replaced by one token. PDF comparison used Unicode normalization and removed whitespace caused by line breaks. Document ID, substantive wording, section order and evidence remained in the comparison.",
+  "reader_tasks": "The production check recovered the issue, date, reference status, page number and literal correction address from all 14 pages in this family. It traced the worked claim or notice to its printed evidence. The operator inspected rendered proofs. This records documentary retrieval rather than observed success by an enterprise reader.",
+  "superseded_proof_observations": [
+    {
+      "observation": "The first rendered covers identified the issue only in the footer. The publication check found the identifier lacked prominence beside the edition name.",
+      "change": "The final cover repeats its issue identifier alongside the edition label. The final exports were regenerated, visually inspected and rechecked.",
+      "affected": "Page 1 of both editions."
+    }
+  ],
+  "limits": [
+    "No independent enterprise audit or user comprehension study was performed.",
+    "A digital grayscale render does not establish physical photocopy, press or embossing performance.",
+    "The presence of PDF tags and destinations does not establish full accessibility conformance.",
+    "The contents-link checks resolve local PDF destinations. External link annotations were checked for preservation in these PDFs."
+  ],
+  "cover_colour_source": {
+    "file": "artwork/officers-colour.png",
+    "x": 238,
+    "y": 810,
+    "hex": "#A41E11"
+  }
+}

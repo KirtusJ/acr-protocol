@@ -1,4 +1,6 @@
 *.pdf binary
 *.png binary
+*.webp binary
 *.html -text
+*.css -text
 *.json -text
