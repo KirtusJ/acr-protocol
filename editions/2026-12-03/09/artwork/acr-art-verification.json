@@ -1,0 +1,977 @@
+{
+  "issue": "ACR-OV-09",
+  "art_direction": "Three rounded doglegs accelerate toward the upper-right edge. At the apex, each receives one pause. The pauses grow progressively longer from top to bottom.",
+  "scope": "Digital colour and neutral cover art; live typography belongs to the document compositor.",
+  "reference": {
+    "supplied_ae_image_sha256": "0651ec04f564fe91c17186f865b43c5172bac653984b37413f888c837070f0c3",
+    "primary": "https://www.michaelrigley.com/work/ae-splash-screen/",
+    "separations": "https://helpx.adobe.com/illustrator/desktop/manage-colors/learn-color-basics/preview-color-separations.html",
+    "observed": "The supplied After Effects splash places the live title on a quiet surface and concentrates detail toward the right. These original paths use that separation of attention; Adobe\u2019s separation-preview guidance informs the independent colour-space check."
+  },
+  "review_history": [
+    "The issue 08 cover contained a single transverse crossing of similar width on all three rails. The archival input was separately sampled on its original rail centrelines.",
+    "The rejected fine-timing trial placed three narrow cuts on each rounded track. All nine survived at 320 pixels, but the third track lost a mark at 160 pixels in the standard copy test and the groups merged in the darker test.",
+    "The selected study uses one progressively wider cut per track. The input contained all three registered shapes. A keyboard edit in the PCP guest applied the timing surface and the guest exported the changed editable source, PDF and PNG.",
+    "Both variants leave the bottom 18 mm and masthead field white. The relief reproduces the stepped pauses as breaks in three shallow neutral ribs."
+  ],
+  "guest_runs": {
+    "fine-96": {
+      "profile_sha256": "9a3275feff24fe016f6e4a187b4b4d35dea59786d08aa131aa622c8ff1433d6e",
+      "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+      "svgproof_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+      "serial_sha256": "d2da7dd9d13421ac9d14316c1318e9a4bd311d904aa1f02c29108d900dd2f768",
+      "guest_output": {
+        "source_sha256": "ab15ff6a76a274566d79c41a78cdf2d5c726b4d6ad293c9deea00292ccc73d30",
+        "png_sha256": "ac6f793a27118683303a31bdd388a8f40ef7a863d559ce4afa053c24c553704b",
+        "guest_rgb_sha256": "295e5b58de7de6c83b911a1d481a1790779b485ee26caed270d8e40476d5a847",
+        "image_pixels": [
+          816,
+          1145
+        ],
+        "preview_pixels": [
+          770,
+          1080
+        ],
+        "png_bytes": 79041,
+        "pdf_sha256": "f5b2105edc8a39451440138d1178649c0810941a43292d825ebf5519d78aee39",
+        "declared_pixels_per_metre": 3780,
+        "frame_sha256": "2d5e022df5003d0b358f4f60518b0fc6255ac7357ad714f8db2a479d26e7e62e",
+        "matched_frame_pixels": 2073600
+      }
+    },
+    "cadence-301": {
+      "profile_sha256": "9e1a51231df520c919466370f45148ad15d95b2ec8db764cdbe062e722981467",
+      "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+      "svgproof_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+      "serial_sha256": "ecf023f1e47e6956a353d1a3aa53264cb1fc682d63097170b0511c918ed90ab2",
+      "guest_output": {
+        "source_sha256": "25beb0e5159510250f1ba521bdd329f6494549e237b9abed268dfd73d798bc61",
+        "png_sha256": "a10a9479b704af7df9308f2987bb81efa7541fb01e5e8bf5023fb2b74ea2fcca",
+        "guest_rgb_sha256": "2c4d533ebedd76bf83a6beea7b06dd18cb6885a44c7e1c2e8d75d21b133b6b4f",
+        "image_pixels": [
+          2560,
+          3591
+        ],
+        "preview_pixels": [
+          770,
+          1080
+        ],
+        "png_bytes": 422131,
+        "pdf_sha256": "afadf7ec67a8f65e00a190c0a3e00a47eed281753bf6b2fb436d2bf6cfa7abde",
+        "declared_pixels_per_metre": 11850,
+        "frame_sha256": "9a5c38be50bd075e6da8b977381fd62eb9d7baa592a89ba5b53e799190b2cfe0",
+        "matched_frame_pixels": 2073600
+      },
+      "edited_guest_output": {
+        "source_sha256": "ffd625d30fba4d30467e9c59dbcef4e48027c3b13e1220ed33c737363ce7da11",
+        "png_sha256": "551909749738c399515662480ccae4a4b7e0414de234692fab320d0ef76c7393",
+        "guest_rgb_sha256": "c8f578237682d2e56999c6fe6e1b04e226a7f8ee5f454fcd5ee80876f401606a",
+        "image_pixels": [
+          2560,
+          3591
+        ],
+        "preview_pixels": [
+          770,
+          1080
+        ],
+        "png_bytes": 425690,
+        "pdf_sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501",
+        "declared_pixels_per_metre": 11850,
+        "frame_sha256": "2bcecae28d25c553e294086a16e76fb75330d85d0d3eed93aeb3a454a1b50c57",
+        "matched_frame_pixels": 2073600
+      }
+    },
+    "relief-301": {
+      "profile_sha256": "b654acd96c0e0c25f43cf69fe989eaf379205e4dbf5abd692309837d2212a0d5",
+      "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+      "svgproof_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+      "serial_sha256": "b0f9a3a66f36dc772a9d4ad151cefeb0f596834a6e64a55001f41afddc7e2902",
+      "guest_output": {
+        "source_sha256": "ef1b7cc2df7f9a286f43a710a5bdbbd6c92d8bbb0d6caa0c58ef0167b0722f3f",
+        "png_sha256": "1ab6486548fc2a5f1b1f2379915347601401e23942250a5423463b0444d523fa",
+        "guest_rgb_sha256": "5be190315704e313e624ccfb0f8f5783a875a4e980dca5e5be9597302bdec8d7",
+        "image_pixels": [
+          2560,
+          3591
+        ],
+        "preview_pixels": [
+          770,
+          1080
+        ],
+        "png_bytes": 488599,
+        "pdf_sha256": null,
+        "declared_pixels_per_metre": 11850,
+        "frame_sha256": "dd36893ff5f113d1d47294c8206cfb87e287f65f9510482d65bfb666b28f8a04",
+        "matched_frame_pixels": 2073600
+      }
+    }
+  },
+  "guest_edit_changed_pixels": 29743,
+  "guest_edit_changed_bounds_px": [
+    1162,
+    1692,
+    1739,
+    2192
+  ],
+  "plate_size_mm": [
+    216.0,
+    303.0
+  ],
+  "intended_trim_mm": [
+    210,
+    297
+  ],
+  "bleed_per_edge_mm": 3,
+  "resolution_pixels": [
+    2560,
+    3591
+  ],
+  "native_export_dpi": 301,
+  "colour_print": {
+    "spot": "RodrickRed",
+    "operands": [
+      0,
+      1
+    ],
+    "rgb_alternate": [
+      164,
+      30,
+      17
+    ],
+    "raster_images": 0,
+    "physical_page_points": [
+      0.0,
+      0.0,
+      612.2834,
+      858.8977
+    ],
+    "independent_pdfium_fraction_above_35_rgb_levels": 0.002494248608534323
+  },
+  "portal_raster": {
+    "palette": [
+      [
+        164,
+        30,
+        17
+      ],
+      [
+        255,
+        255,
+        255
+      ]
+    ],
+    "encoding": "1-bit palette. Each native antialiased boundary pixel is assigned to its nearest of the two specified colours.",
+    "changed_edge_pixel_count": 30115,
+    "recommended_16_to_9_crop_normalized": [
+      0,
+      0.34,
+      1,
+      0.74085
+    ]
+  },
+  "relief": {
+    "mode": "L",
+    "pixel_equivalence_to_guest_rgb": true,
+    "tone_range": [
+      174,
+      255
+    ],
+    "standard_binary_copy_at_160px": "all white over the art field"
+  },
+  "title_and_footer_rectangles_mm_from_bleed_sheet_top_left": {
+    "upper_title": [
+      12,
+      12,
+      140,
+      67
+    ],
+    "lower_footer": [
+      0,
+      285,
+      216,
+      303
+    ]
+  },
+  "three_track_pixel_spans_at_page_widths": {
+    "2560": {
+      "0.7": [
+        [
+          1470,
+          1619
+        ],
+        [
+          1803,
+          1922
+        ],
+        [
+          2086,
+          2159
+        ]
+      ],
+      "0.72": [
+        [
+          1403,
+          1547
+        ],
+        [
+          1739,
+          1865
+        ],
+        [
+          2064,
+          2148
+        ]
+      ],
+      "0.74": [
+        [
+          1336,
+          1476
+        ],
+        [
+          1674,
+          1797
+        ],
+        [
+          2009,
+          2117
+        ]
+      ],
+      "0.76": [
+        [
+          1292,
+          1404
+        ],
+        [
+          1609,
+          1728
+        ],
+        [
+          1945,
+          2053
+        ]
+      ]
+    },
+    "320": {
+      "0.7": [
+        [
+          183,
+          201
+        ],
+        [
+          225,
+          239
+        ],
+        [
+          261,
+          269
+        ]
+      ],
+      "0.72": [
+        [
+          175,
+          193
+        ],
+        [
+          217,
+          232
+        ],
+        [
+          258,
+          268
+        ]
+      ],
+      "0.74": [
+        [
+          167,
+          184
+        ],
+        [
+          210,
+          224
+        ],
+        [
+          252,
+          264
+        ]
+      ],
+      "0.76": [
+        [
+          161,
+          174
+        ],
+        [
+          201,
+          215
+        ],
+        [
+          243,
+          255
+        ]
+      ]
+    },
+    "160": {
+      "0.7": [
+        [
+          91,
+          100
+        ],
+        [
+          112,
+          119
+        ],
+        [
+          130,
+          134
+        ]
+      ],
+      "0.72": [
+        [
+          87,
+          95
+        ],
+        [
+          108,
+          115
+        ],
+        [
+          128,
+          133
+        ]
+      ],
+      "0.74": [
+        [
+          83,
+          91
+        ],
+        [
+          104,
+          111
+        ],
+        [
+          125,
+          131
+        ]
+      ],
+      "0.76": [
+        [
+          80,
+          87
+        ],
+        [
+          100,
+          107
+        ],
+        [
+          121,
+          127
+        ]
+      ]
+    },
+    "128": {
+      "0.7": [
+        [
+          74,
+          80
+        ],
+        [
+          90,
+          96
+        ],
+        [
+          105,
+          107
+        ]
+      ],
+      "0.72": [
+        [
+          70,
+          76
+        ],
+        [
+          87,
+          92
+        ],
+        [
+          103,
+          107
+        ]
+      ],
+      "0.74": [
+        [
+          67,
+          73
+        ],
+        [
+          84,
+          90
+        ],
+        [
+          101,
+          105
+        ]
+      ],
+      "0.76": [
+        [
+          64,
+          69
+        ],
+        [
+          80,
+          85
+        ],
+        [
+          97,
+          102
+        ]
+      ]
+    }
+  },
+  "copy_and_reduction": {
+    "interval": "One digital sample per display pixel along the central 82% of each local rail centreline. Count only a dark span bounded by white on both sides.",
+    "screen": "Grayscale Lanczos resize; 145 threshold at the sampling step.",
+    "copy": "Lanczos resize, Gaussian blur 0.45 px, 168/255 binary threshold.",
+    "dark-copy": "Lanczos resize, Gaussian blur 0.65 px, 183/255 threshold, 3-by-3 minimum filter (one-pixel ink spread).",
+    "issue_08_art_sha256": "266d6707dbcc3f00e941e6fbc2f4ea8198815ace54cb32da01434237682c1f8b",
+    "issue_08_standard_160px": [
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ]
+    ],
+    "measured_copy_controls": {
+      "320": {
+        "screen": {
+          "selected_gap_widths_px": [
+            [
+              8
+            ],
+            [
+              14
+            ],
+            [
+              21
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ],
+          "selected_progression_resolved": true
+        },
+        "copy": {
+          "selected_gap_widths_px": [
+            [
+              8
+            ],
+            [
+              14
+            ],
+            [
+              21
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              2,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              2,
+              1,
+              2
+            ]
+          ],
+          "selected_progression_resolved": true
+        },
+        "dark-copy": {
+          "selected_gap_widths_px": [
+            [
+              11
+            ],
+            [
+              16
+            ],
+            [
+              23
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              4,
+              5,
+              4
+            ],
+            [
+              5,
+              4,
+              5
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "selected_progression_resolved": true
+        }
+      },
+      "160": {
+        "screen": {
+          "selected_gap_widths_px": [
+            [
+              4
+            ],
+            [
+              7
+            ],
+            [
+              10
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "selected_progression_resolved": true
+        },
+        "copy": {
+          "selected_gap_widths_px": [
+            [
+              4
+            ],
+            [
+              7
+            ],
+            [
+              10
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "selected_progression_resolved": true
+        },
+        "dark-copy": {
+          "selected_gap_widths_px": [
+            [
+              7
+            ],
+            [
+              10
+            ],
+            [
+              13
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              10
+            ],
+            [
+              9
+            ],
+            [
+              10
+            ]
+          ],
+          "selected_progression_resolved": true
+        }
+      },
+      "128": {
+        "screen": {
+          "selected_gap_widths_px": [
+            [
+              3
+            ],
+            [
+              5
+            ],
+            [
+              8
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "selected_progression_resolved": true
+        },
+        "copy": {
+          "selected_gap_widths_px": [
+            [
+              3
+            ],
+            [
+              5
+            ],
+            [
+              8
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "selected_progression_resolved": true
+        },
+        "dark-copy": {
+          "selected_gap_widths_px": [
+            [
+              7
+            ],
+            [
+              9
+            ],
+            [
+              11
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              9
+            ],
+            [
+              8
+            ],
+            [
+              8
+            ]
+          ],
+          "selected_progression_resolved": true
+        }
+      },
+      "112": {
+        "screen": {
+          "selected_gap_widths_px": [
+            [
+              2
+            ],
+            [
+              5
+            ],
+            [
+              7
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "selected_progression_resolved": true
+        },
+        "copy": {
+          "selected_gap_widths_px": [
+            [
+              3
+            ],
+            [
+              5
+            ],
+            [
+              8
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "selected_progression_resolved": true
+        },
+        "dark-copy": {
+          "selected_gap_widths_px": [
+            [
+              6
+            ],
+            [
+              8
+            ],
+            [
+              1
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              3
+            ],
+            [
+              7
+            ],
+            [
+              1
+            ]
+          ],
+          "selected_progression_resolved": false
+        }
+      },
+      "96": {
+        "screen": {
+          "selected_gap_widths_px": [
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              6
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "selected_progression_resolved": true
+        },
+        "copy": {
+          "selected_gap_widths_px": [
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              6
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "selected_progression_resolved": true
+        },
+        "dark-copy": {
+          "selected_gap_widths_px": [
+            [
+              5
+            ],
+            [
+              7
+            ],
+            []
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [
+              6
+            ],
+            []
+          ],
+          "selected_progression_resolved": false
+        }
+      },
+      "80": {
+        "screen": {
+          "selected_gap_widths_px": [
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              5
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "selected_progression_resolved": true
+        },
+        "copy": {
+          "selected_gap_widths_px": [
+            [
+              2
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "selected_progression_resolved": true
+        },
+        "dark-copy": {
+          "selected_gap_widths_px": [
+            [
+              12
+            ],
+            [],
+            []
+          ],
+          "fine_trial_gap_widths_px": [
+            [
+              10
+            ],
+            [],
+            []
+          ],
+          "selected_progression_resolved": false
+        }
+      },
+      "64": {
+        "screen": {
+          "selected_gap_widths_px": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              4
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "selected_progression_resolved": false
+        },
+        "copy": {
+          "selected_gap_widths_px": [
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ]
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "selected_progression_resolved": true
+        },
+        "dark-copy": {
+          "selected_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "fine_trial_gap_widths_px": [
+            [],
+            [],
+            []
+          ],
+          "selected_progression_resolved": false
+        }
+      }
+    },
+    "working_width": "At every tested width of 128 px or larger, both copy profiles preserved the selected progression. At 112 px the darker profile no longer preserved it."
+  },
+  "files": {
+    "acr-cover-relief.png": {
+      "sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+      "bytes": 123151
+    },
+    "acr-cover-relief.svg": {
+      "sha256": "ef1b7cc2df7f9a286f43a710a5bdbbd6c92d8bbb0d6caa0c58ef0167b0722f3f",
+      "bytes": 3998
+    },
+    "acr-rejected-fine-timing.png": {
+      "sha256": "5282ad6c16f59afba98f558620dad47d1953ccaae5059b398825e18d74c19a68",
+      "bytes": 2749
+    },
+    "acr-splash-guest.png": {
+      "sha256": "551909749738c399515662480ccae4a4b7e0414de234692fab320d0ef76c7393",
+      "bytes": 425690
+    },
+    "acr-splash.pdf": {
+      "sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501",
+      "bytes": 4027
+    },
+    "acr-splash.png": {
+      "sha256": "f5ce9e097863f420eef73e4635b6ea7e92fcce1312da57b625540996643d54eb",
+      "bytes": 31134
+    },
+    "acr-splash.svg": {
+      "sha256": "ffd625d30fba4d30467e9c59dbcef4e48027c3b13e1220ed33c737363ce7da11",
+      "bytes": 1292
+    }
+  },
+  "limits": [
+    "All copier findings refer to the specified digital simulation. No physical photocopier, press or embossing sample was tested.",
+    "The neutral relief disappears under the binary copy simulation. Its normal RGB/grayscale display and the separate high-contrast colour artwork serve different output conditions.",
+    "Final document typography, trimming, printing and the physical spot-ink mixture are outside this art receipt."
+  ]
+}

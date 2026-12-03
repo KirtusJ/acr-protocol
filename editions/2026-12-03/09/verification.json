@@ -1,0 +1,366 @@
+{
+  "document": "ACR-OV-09",
+  "issued": "2026-12-03",
+  "status": "Reference edition",
+  "parent_review": "Publication identity, reader access, evidence, disposition, correction history and distribution",
+  "cover_review": "https://kirtusj.github.io/scarlett/design-system/09/graphic-review/#acr",
+  "source_and_artwork": "https://github.com/KirtusJ/acr-protocol/tree/main/editions/2026-12-03/09",
+  "checks": {
+    "files": {
+      "acr": {
+        "sha256": "88daf21fa3c1f783172e6343d20cf146640937d424db7024c91d76dca6052fbd",
+        "pages": 9,
+        "bookmarks_checked": 28,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "acr-splash.pdf",
+        "native_plate_sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501",
+        "paper_tasks": {
+          "source_sha256": "88daf21fa3c1f783172e6343d20cf146640937d424db7024c91d76dca6052fbd",
+          "suppressed_art_invocations": 1,
+          "negative_control_removed_text_operators": 185,
+          "control_has_no_extractable_text": true,
+          "suppressed_type_lines": [
+            {
+              "text": "ACR / Protocol overview",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3799,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3257
+            },
+            {
+              "text": "Adversarial",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5796,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5694
+            },
+            {
+              "text": "Claim Review",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5948,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5757
+            },
+            {
+              "text": "Adversarial Claim Review / ACR-OV-09 · Red and white · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4211,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3388
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3644,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.296
+            }
+          ],
+          "ordinary_grayscale_type_lines": [
+            {
+              "text": "ACR / Protocol overview",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3799,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3257
+            },
+            {
+              "text": "Adversarial",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5796,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5694
+            },
+            {
+              "text": "Claim Review",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5948,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5757
+            },
+            {
+              "text": "Adversarial Claim Review / ACR-OV-09 · Red and white · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4211,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3388
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+              "peak_grayscale_ink_contrast": 9.59,
+              "visible_text_pixels_ratio_at_3_to_1": 0.3644,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.296
+            }
+          ],
+          "printer_margin_stress_control": {
+            "margin_mm": 5,
+            "scope": "Actual-size hard clipping at the four trim edges; simulated, no physical printer tested.",
+            "printed_issue_url_lines": [
+              {
+                "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+                "glyph_box_clearance_from_bottom_trim_mm": 6.34,
+                "visible_glyph_ink_pixels": 2775,
+                "after_5mm_hard_margin_ink_pixels": 2775,
+                "fraction_of_url_ink_retained": 1.0
+              }
+            ]
+          },
+          "paper_issue_visible": true,
+          "paper_family_title_visible": true,
+          "paper_status_visible": true,
+          "paper_date_visible": true,
+          "paper_variant_visible": true,
+          "paper_typed_record_visible": true,
+          "digital_record_link_present": true,
+          "wrong_edition_record_control": {
+            "replaced_actions": 1,
+            "observed_wrong_action": "https://kirtusj.github.io/scarlett/records/acr-ov-08/",
+            "expected_family_action_rejected": true
+          },
+          "expected_family_record": "https://kirtusj.github.io/scarlett/records/acr-ov-09/",
+          "body_sample_p2": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          },
+          "body_sample_p9": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          }
+        },
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      },
+      "acr-relief": {
+        "sha256": "495e525e171d55c238011eddae33d30b507f164302e8e6712edd86f596cff3f0",
+        "pages": 9,
+        "bookmarks_checked": 28,
+        "cover_box_mm": [
+          0.0,
+          0.0,
+          216.0,
+          303.0
+        ],
+        "cover_trim_box_mm": [
+          3.0,
+          3.0,
+          213.0,
+          300.0
+        ],
+        "source_artwork": "acr-cover-relief.png",
+        "native_plate_sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+        "paper_tasks": {
+          "source_sha256": "495e525e171d55c238011eddae33d30b507f164302e8e6712edd86f596cff3f0",
+          "suppressed_art_invocations": 1,
+          "negative_control_removed_text_operators": 183,
+          "control_has_no_extractable_text": true,
+          "suppressed_type_lines": [
+            {
+              "text": "ACR / Protocol overview",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4065,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3667
+            },
+            {
+              "text": "Adversarial",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5906,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5763
+            },
+            {
+              "text": "Claim Review",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.6073,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.59
+            },
+            {
+              "text": "Adversarial Claim Review / ACR-OV-09 · Bas-relief · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4698,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.4144
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4193,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3578
+            }
+          ],
+          "ordinary_grayscale_type_lines": [
+            {
+              "text": "ACR / Protocol overview",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4065,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3667
+            },
+            {
+              "text": "Adversarial",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.5906,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.5763
+            },
+            {
+              "text": "Claim Review",
+              "peak_grayscale_ink_contrast": 15.91,
+              "visible_text_pixels_ratio_at_3_to_1": 0.6073,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.59
+            },
+            {
+              "text": "Adversarial Claim Review / ACR-OV-09 · Bas-relief · Reference edition · 3 December 2026",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4698,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.4144
+            },
+            {
+              "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+              "peak_grayscale_ink_contrast": 17.93,
+              "visible_text_pixels_ratio_at_3_to_1": 0.4193,
+              "visible_text_pixels_ratio_at_4_5_to_1": 0.3578
+            }
+          ],
+          "printer_margin_stress_control": {
+            "margin_mm": 5,
+            "scope": "Actual-size hard clipping at the four trim edges; simulated, no physical printer tested.",
+            "printed_issue_url_lines": [
+              {
+                "text": "Issue and corrections kirtusj.github.io/scarlett/records/acr-ov-09/",
+                "glyph_box_clearance_from_bottom_trim_mm": 6.34,
+                "visible_glyph_ink_pixels": 2898,
+                "after_5mm_hard_margin_ink_pixels": 2898,
+                "fraction_of_url_ink_retained": 1.0
+              }
+            ]
+          },
+          "paper_issue_visible": true,
+          "paper_family_title_visible": true,
+          "paper_status_visible": true,
+          "paper_date_visible": true,
+          "paper_variant_visible": true,
+          "paper_typed_record_visible": true,
+          "digital_record_link_present": true,
+          "wrong_edition_record_control": {
+            "replaced_actions": 1,
+            "observed_wrong_action": "https://kirtusj.github.io/scarlett/records/acr-ov-08/",
+            "expected_family_action_rejected": true
+          },
+          "expected_family_record": "https://kirtusj.github.io/scarlett/records/acr-ov-09/",
+          "body_sample_p2": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          },
+          "body_sample_p9": {
+            "identifier_in_text": true,
+            "full_record_in_text": true
+          }
+        },
+        "checks": [
+          "Cover identification and embedded live type",
+          "Native artwork placement through all four bleed edges",
+          "Page-two contents and internal destinations",
+          "Final appendix and release record",
+          "Substantive text and citation comparison across treatments"
+        ]
+      }
+    },
+    "nested_review": "https://kirtusj.github.io/scarlett/design-system/09/graphic-review/#acr",
+    "reading_case": "AC-09. R1 and R2 preserve the bounded assessments. D1 supplies the decision owner’s separate hold. Removing D1 leaves the decision unknown to the reader."
+  },
+  "files": [
+    {
+      "path": "acr-relief.html",
+      "bytes": 204174,
+      "sha256": "ba6acd7b3940e4d05dcd67e380075ec1945953d7aae3acfa628f82f7b863318d"
+    },
+    {
+      "path": "acr-relief.pdf",
+      "bytes": 338320,
+      "sha256": "495e525e171d55c238011eddae33d30b507f164302e8e6712edd86f596cff3f0"
+    },
+    {
+      "path": "acr.html",
+      "bytes": 81488,
+      "sha256": "e98a808f52686025c2edeacedae3a20307d3357494ab6dcdd80464f27c4cf5ef"
+    },
+    {
+      "path": "acr.pdf",
+      "bytes": 217928,
+      "sha256": "88daf21fa3c1f783172e6343d20cf146640937d424db7024c91d76dca6052fbd"
+    },
+    {
+      "path": "artwork/acr-art-verification.json",
+      "bytes": 22637,
+      "sha256": "f781f21b446ac05b8dc0b2cffb0c4dfab2bb10c8d5ad51386060768f1c6d9e06"
+    },
+    {
+      "path": "artwork/acr-cover-relief.png",
+      "bytes": 123151,
+      "sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38"
+    },
+    {
+      "path": "artwork/acr-cover-relief.svg",
+      "bytes": 3998,
+      "sha256": "ef1b7cc2df7f9a286f43a710a5bdbbd6c92d8bbb0d6caa0c58ef0167b0722f3f"
+    },
+    {
+      "path": "artwork/acr-rejected-fine-timing.png",
+      "bytes": 2749,
+      "sha256": "5282ad6c16f59afba98f558620dad47d1953ccaae5059b398825e18d74c19a68"
+    },
+    {
+      "path": "artwork/acr-relief.png",
+      "bytes": 32822,
+      "sha256": "30d066c9fc0c8d7e3f498b5ee57c948258d1e7b81c6ca3a235595f579dd6e5af"
+    },
+    {
+      "path": "artwork/acr-splash-guest.png",
+      "bytes": 425690,
+      "sha256": "551909749738c399515662480ccae4a4b7e0414de234692fab320d0ef76c7393"
+    },
+    {
+      "path": "artwork/acr-splash.pdf",
+      "bytes": 4027,
+      "sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501"
+    },
+    {
+      "path": "artwork/acr-splash.png",
+      "bytes": 31134,
+      "sha256": "f5ce9e097863f420eef73e4635b6ea7e92fcce1312da57b625540996643d54eb"
+    },
+    {
+      "path": "artwork/acr-splash.svg",
+      "bytes": 1292,
+      "sha256": "ffd625d30fba4d30467e9c59dbcef4e48027c3b13e1220ed33c737363ce7da11"
+    },
+    {
+      "path": "artwork/acr-wordmark.png",
+      "bytes": 25394,
+      "sha256": "4662fb2529d4fdaa2ffc26b45f4d75dc1174482b3d9921aa32fb76bb451282cc"
+    },
+    {
+      "path": "banners/acr-colour-preview.png",
+      "bytes": 1956,
+      "sha256": "146c88e931b69f04f3ad45948c8e38b70566caae4df7374d7f1704ed8e303489"
+    },
+    {
+      "path": "banners/acr-colour.png",
+      "bytes": 4375,
+      "sha256": "afd05cb41612b9ed14aac35745e28aeb4c96278da12955b219466546abf61955"
+    },
+    {
+      "path": "banners/acr-relief-preview.png",
+      "bytes": 11183,
+      "sha256": "56d0d51be62b2f6c91c30dce5bc86f7ecc9431288d53060bd81af6048a06bddf"
+    },
+    {
+      "path": "banners/acr-relief.png",
+      "bytes": 18919,
+      "sha256": "1b6eb921ed83bb07a9db283d04ee3e985a088f3208da3b22ab641c0c9a077fbb"
+    }
+  ]
+}
