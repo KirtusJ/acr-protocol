@@ -1,8 +1,10 @@
 # Adversarial Claim Review
 
-[![White directional lines cross the Rodrick-red ACR field](branding/acr-colour.png)](https://kirtusj.github.io/scarlett/acr/)
+[![White directional lines cross the Rodrick-red ACR field](branding/library/acr-page-colour/high.png)](https://kirtusj.github.io/scarlett/acr/)
 
 Adversarial Claim Review (ACR) v1.0.0 defines how an organization commissions a review, tests a claim against evidence and records a finding for the person authorized to act. The commission identifies the question and its scope. The review record shows which evidence supports the finding, which alternatives were examined and what remains unresolved.
+
+Scarlett is a research, development and publishing organization that uses ACR in its own work and in collaborations. Its modules provide discipline-specific evidence criteria when selected for a review. Scarlett OS / ACR OS names the operating-system work within Scarlett’s product portfolio. The protocol can be used independently of that software. [Scarlett organization and products](https://kirtusj.github.io/scarlett/scarlett/)
 
 ## Protocol publications and governing text
 
@@ -31,3 +33,5 @@ The ACR printed references can be recovered from a loose sheet or from the index
 The PDF files are available directly from this repository. The evaluation brief describes a proposed comparison of review outcomes and the limits of the published evidence. [Protocol overview in red and white](publications/acr/red-and-white.pdf) · [Overview in bas-relief](publications/acr/bas-relief.pdf) · [Specification in red and white](publications/acr/specification/red-and-white.pdf) · [Specification in bas-relief](publications/acr/specification/bas-relief.pdf) · [Evaluation brief](https://kirtusj.github.io/scarlett/publications/acr/evaluation/)
 
 The governing text and conditional supplements carry the [ACR source notice](method/NOTICE.md). The Scarlett module library provides the complete associated method texts and the editorial applications for each discipline. [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)
+
+[ACR artwork and LinkedIn exports](branding/library/README.md) · [Shared visual library](https://kirtusj.github.io/scarlett/design-system/identity/)

@@ -1,7 +1,7 @@
 {
-  "scope": "Source fidelity, identification, publication navigation, visual reproduction and authority in technical documentation.",
+  "scope": "Publication identity, organizational and protocol scope, reader navigation, source fidelity, design assets and high-resolution artwork delivery.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-03T20:49:22.366481+00:00",
+  "checked_utc": "2026-12-03T21:09:42.442921+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,16 +11,16 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 55281772,
-        "sha256": "ac9bbea1aad32811dfc17bdb7ae6399809c84242c8db8482df1da44c5746010b",
+        "bytes": 55285789,
+        "sha256": "5178cefa36337ea6e68366e6f6a197edef6cc6a5546ecfa4d862f3d026b63381",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 30667934,
-        "sha256": "2320f00a9ee0d5410574fc3aa85e8b789864f56d6a22d3d0a13a6b8c04318484",
+        "bytes": 30671913,
+        "sha256": "a6efab8301c0122c7321784c994ccdb7657cb52e127f15b76519e286afe3fdc6",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527
@@ -200,14 +200,14 @@
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "b3fc4e44cf966a0175bca350a506616b41dc2e435d1755c7719012fe612b3dd1",
+      "sha256": "f7bdf5f6581c751ea6242a9b04d5fdbc7de4853b99738c488d1166c0e09b53dc",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "cd5a2d45c2102507417936fe934a052a9b35c62bb0d6461612d037dd3b270937",
+      "sha256": "96eef977c6de6ba3c2dc2e19bc345306bd346b68544556b030f924dab2ebb53d",
       "pages": 10
     },
     {
@@ -312,14 +312,14 @@
       "path": "/scarlett/publications/scarlett/brand/colour.pdf",
       "name": "scarlett-brand-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "896ae680592c0b8489e8575341d822ae6873b71d568206c66c18f6505d3d8693",
+      "sha256": "abd500bd6f8115a71369be12916286db4cbd454caaf449262556c1ee35c2f03d",
       "pages": 7
     },
     {
       "path": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "name": "scarlett-brand-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "7edf8a0efa25998518101958d0b9ea0aee935753a3d4af4e8535d50ce44dce0b",
+      "sha256": "fd2c3e7c0b39b253c3495b101dfe5c0637b06e75e6044f1a3e3f799c80f38bf1",
       "pages": 7
     }
   ],
@@ -336,11 +336,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 248,
+    "registered_saved_copies": 252,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 292,
+    "html_pages_checked": 296,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -472,5 +472,30 @@
     "source_sha256": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6"
   },
   "evaluation": "https://kirtusj.github.io/scarlett/publications/acr/evaluation/",
-  "limits": "The source comparison covers the fourteen module overview and specification texts. Rendered checks use normalized text, while the source-file digests cover the original bytes. Physical office-printer reproduction, technician trials in operator conditions, protocol effectiveness and operational airworthiness authorization remain outside the demonstrated results."
+  "limits": "The source comparison covers the fourteen module overview and specification texts. Rendered checks use normalized text, while the source-file digests cover the original bytes. Physical office-printer reproduction, technician trials in operator conditions, protocol effectiveness and operational airworthiness authorization remain outside the demonstrated results.",
+  "visual_assets": {
+    "treatments": 52,
+    "unique_files": 143,
+    "raster_exports": 112,
+    "neutral_rasters": 54,
+    "banner_compositions": 8,
+    "crop_checks": 28,
+    "addresses": "https://kirtusj.github.io/scarlett/assets/identity/downloads/catalogue.json",
+    "limits": "Crop models cover the specified viewport and photograph placement. LinkedIn applies its own processing after upload."
+  },
+  "current_release_checks": {
+    "pdfs_rendered": [
+      "publications/acr/red-and-white.pdf",
+      "publications/acr/bas-relief.pdf",
+      "publications/scarlett/brand/colour.pdf",
+      "publications/scarlett/brand/bas-relief.pdf"
+    ],
+    "unchanged_pdfs_confirmed_by_digest": 38,
+    "links_with_corrected_navigation": [
+      "design-system/scarlett-tiers/index.html",
+      "publications/acr/evaluation/index.html",
+      "publications/scarlett/tiers/index.html"
+    ],
+    "notation_passages_verified": 10304
+  }
 }
