@@ -29,3 +29,5 @@ The ACR printed references can be recovered from a loose sheet or from the index
 ## Repository copies and evaluation evidence
 
 The PDF files are available directly from this repository. The evaluation brief describes a proposed comparison of review outcomes and the limits of the published evidence. [Protocol overview in red and white](publications/acr/red-and-white.pdf) · [Overview in bas-relief](publications/acr/bas-relief.pdf) · [Specification in red and white](publications/acr/specification/red-and-white.pdf) · [Specification in bas-relief](publications/acr/specification/bas-relief.pdf) · [Evaluation brief](https://kirtusj.github.io/scarlett/publications/acr/evaluation/)
+
+The governing text and conditional supplements carry the [ACR source notice](method/NOTICE.md). The Scarlett module library provides the complete associated method texts and the editorial applications for each discipline. [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)

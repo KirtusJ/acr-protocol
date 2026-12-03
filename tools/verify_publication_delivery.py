@@ -34,7 +34,7 @@ def main():
         print(f"{repo} main {refs[repo]}", flush=True)
     with request(PORTAL + "/scarlett/verify/register.json") as response:
         register = json.load(response)
-    registered = {r["pdf"]: r["sha256"] for group in ("files", "companions", "coreTiers") for r in register[group] if r["current"]}
+    registered = {r["pdf"]: r["sha256"] for group in ("files", "companions", "coreTiers", "brandGuides") for r in register[group] if r["current"]}
     expected = {r["path"]: r["sha256"] for r in records}
     if len(records) != len(expected) or expected != registered:
         raise ValueError("The publication manifest and the deployed current register differ.")

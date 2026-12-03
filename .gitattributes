@@ -1,10 +1,1 @@
-*.pdf binary
-*.png binary
-*.webp binary
-*.woff binary
-*.woff2 binary
-*.ttf binary
-*.otf binary
-design-system/** -text
-publications/** -text
-branding/** -text
+* -text
