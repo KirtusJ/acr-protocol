@@ -1,0 +1,131 @@
+{
+  "identifier": "ACR-OV-10",
+  "status_at_issue": "Reference edition",
+  "issued": "2026-12-03",
+  "record": "https://kirtusj.github.io/scarlett/records/acr-ov-10/",
+  "publication_checks": {
+    "acr": {
+      "sha256": "2949ebc0c32d5386079f438200bf6082987b388b9291fca272eaa6d11ac67897",
+      "pages": 9,
+      "errors": [],
+      "structure": {
+        "bookmarks": 29,
+        "named_links": 39,
+        "actual_links": 39,
+        "leaf_figure_alternatives": 1,
+        "scoped_table_headers": 19,
+        "language": "en"
+      },
+      "appendix": {
+        "new_subheading": "Applicability to a later proof",
+        "withheld_row_control": "D1",
+        "prior_evidence_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "proof_b_findings_not_transferred_to_c": true
+      },
+      "cover": {
+        "original_file": "acr-splash.pdf",
+        "original_sha256": "242bb5be97cc8a16f137d7fbb3c4492a339a879fc4f6deb2881e18c75e35c501",
+        "exact_native_content": true,
+        "effective_ppi": null,
+        "spot": [
+          [
+            "/RodrickRed",
+            0.0
+          ],
+          [
+            "/RodrickRed",
+            1.0
+          ]
+        ]
+      },
+      "paper": {
+        "paper_issue_visible": true,
+        "paper_family_title_visible": true,
+        "paper_status_visible": true,
+        "paper_date_visible": true,
+        "paper_variant_visible": true,
+        "paper_typed_record_visible": true,
+        "digital_record_link_present": true,
+        "control_wrong_edition_rejected": true,
+        "url_ink_kept_after_5mm_clip": 1.0,
+        "removed_first_page_art_invocations": 1
+      },
+      "treatment_text_parity": true
+    },
+    "acr-relief": {
+      "sha256": "60340b066a3374739204cf7bc1799dd748c0cfebec16e22cb1a4264f638700d2",
+      "pages": 9,
+      "errors": [],
+      "structure": {
+        "bookmarks": 29,
+        "named_links": 39,
+        "actual_links": 39,
+        "leaf_figure_alternatives": 1,
+        "scoped_table_headers": 19,
+        "language": "en"
+      },
+      "appendix": {
+        "new_subheading": "Applicability to a later proof",
+        "withheld_row_control": "D1",
+        "prior_evidence_rows": [
+          "R1",
+          "R2",
+          "D1"
+        ],
+        "proof_b_findings_not_transferred_to_c": true
+      },
+      "cover": {
+        "original_file": "acr-cover-relief.png",
+        "original_sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+        "exact_native_content": true,
+        "effective_ppi": [
+          301.04,
+          301.03
+        ],
+        "spot": [],
+        "maximum_relief_channel_difference": 0
+      },
+      "paper": {
+        "paper_issue_visible": true,
+        "paper_family_title_visible": true,
+        "paper_status_visible": true,
+        "paper_date_visible": true,
+        "paper_variant_visible": true,
+        "paper_typed_record_visible": true,
+        "digital_record_link_present": true,
+        "control_wrong_edition_rejected": true,
+        "url_ink_kept_after_5mm_clip": 1.0,
+        "removed_first_page_art_invocations": 1
+      },
+      "treatment_text_parity": true
+    }
+  },
+  "artwork": "Original approved cover plates from edition 09, retained in edition 10.",
+  "scope": "Digital self-check. Physical printing, independent review and full conformity assessment remain open.",
+  "files": [
+    {
+      "path": "acr-relief.html",
+      "sha256": "dbdf06fedba603d7a44d8f2c3d162c8762d8f15f748830debf2730ead66fbb30",
+      "bytes": 204570
+    },
+    {
+      "path": "acr-relief.pdf",
+      "sha256": "60340b066a3374739204cf7bc1799dd748c0cfebec16e22cb1a4264f638700d2",
+      "bytes": 338354
+    },
+    {
+      "path": "acr.html",
+      "sha256": "6adaeb0d56027e0ab8e40a64eb03f5b8d83518d0c9fc21de7f4053af62b9d0d8",
+      "bytes": 81884
+    },
+    {
+      "path": "acr.pdf",
+      "sha256": "2949ebc0c32d5386079f438200bf6082987b388b9291fca272eaa6d11ac67897",
+      "bytes": 217945
+    }
+  ]
+}
