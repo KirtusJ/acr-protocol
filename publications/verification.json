@@ -1,37 +1,41 @@
 {
   "publication_date": "2026-12-03",
   "protocol": "ACR Protocol v1.0.0",
-  "assessment": "Production checks of the published guides and library by Codex.",
+  "scope": "Production review of the four guides, their browser reading copies, the shared design system and the saved-copy and print-inspection workflows.",
+  "reviewer": "Codex",
+  "checked_utc": "2026-12-03T16:45:15.704088+00:00",
   "reading_copies": {
     "publications/scarlett/colour.pdf": {
+      "sha256": "2fe11afdf73dc921a7a6fd4d6ad0383f0f8a71e37686598afd26a89daff55fbc",
       "treatment": "Colour",
-      "sha256": "6843c543dd0fefc592b254a9a005143a85fc25fe63051e367b9a9af6979dcb09",
       "pages": 11,
       "structure": {
         "bookmarks": 31,
         "toc_rows": 10,
-        "named_links": 44,
-        "all_links": 44,
+        "named_links": 45,
+        "all_links": 45,
         "leaf_images_with_alt": 9,
         "scoped_headers": 22
-      }
+      },
+      "print_example_page": 8
     },
     "publications/scarlett/bas-relief.pdf": {
+      "sha256": "ad2c81f820a9bff696a7f454da7a4f1c6d1ef9493982e3004d05e5dc50dcb780",
       "treatment": "Bas-relief",
-      "sha256": "1da832b73c5df77f16f18de34acdba4013b7fa288ffbc9102e5c67fa0875c0ab",
       "pages": 11,
       "structure": {
         "bookmarks": 31,
         "toc_rows": 10,
-        "named_links": 44,
-        "all_links": 44,
+        "named_links": 45,
+        "all_links": 45,
         "leaf_images_with_alt": 9,
         "scoped_headers": 22
-      }
+      },
+      "print_example_page": 8
     },
     "publications/acr/red-and-white.pdf": {
+      "sha256": "47e76c956fd41fca3b079a0fccb6d2f7575d95bd894141678e3a92bdfd782d0e",
       "treatment": "Red and white",
-      "sha256": "0d1c8afc18f7b9a401dd547958291613c4177f56f93f5def4990b42f02e93266",
       "pages": 9,
       "structure": {
         "bookmarks": 30,
@@ -40,11 +44,12 @@
         "all_links": 39,
         "leaf_images_with_alt": 1,
         "scoped_headers": 19
-      }
+      },
+      "print_example_page": 7
     },
     "publications/acr/bas-relief.pdf": {
+      "sha256": "9535eb18ea46b0123fe696a2cfe4d6545fe45da08bf6d2907c74196e7788480a",
       "treatment": "Bas-relief",
-      "sha256": "417679c7c15b93df3b9100f843fe19a9fb58b42a3f798799a40340bf4687c434",
       "pages": 9,
       "structure": {
         "bookmarks": 30,
@@ -53,60 +58,79 @@
         "all_links": 39,
         "leaf_images_with_alt": 1,
         "scoped_headers": 19
-      }
+      },
+      "print_example_page": 7
     }
   },
-  "reader_checks": {
-    "scarlett": {
-      "sha256": "ebb99e33b0d39b838f2f2db639ddb1032694c0ef2aca47bfda343bf5674b878f",
-      "complete_sections": 10,
-      "headings": 30,
-      "paragraphs": 38,
-      "ordered_table_cells": 60,
-      "tables": 5,
-      "figures": 8,
-      "matched_pdf_page_references": 11
-    },
-    "acr": {
-      "sha256": "eb566a5c4c8dff7ea9d1a045e8aacde18cb93ae7cfd83ee3e09a941b9f758a75",
-      "complete_sections": 8,
-      "headings": 29,
-      "paragraphs": 32,
-      "ordered_table_cells": 76,
-      "tables": 5,
-      "figures": 0,
-      "matched_pdf_page_references": 9
-    }
+  "editorial_review": {
+    "finding": "The two treatments in each family carry the same substantive text. Scarlett’s example on page 8 distinguishes a legible caption from the feather boundary being examined. Page 7 of ACR distinguishes an observation about printed paths from the authority to publish.",
+    "source": "Tagged PDFs, source HTML, browser reading copies and rendered page comparisons.",
+    "rendered_pages": 40,
+    "comparison_resolution_dpi": 72,
+    "changed_pages_inspected_at_dpi": 130
   },
-  "publication_identity": "Current print text, PDF properties, bookmarks, links, image alternatives and browser text were examined for publication names and numbering.",
-  "library_checks": {
-    "current_html_pages": 16,
-    "current_resources": 69,
-    "keyboard_and_layout_checks": 48,
-    "tested_widths_in_pixels": [
+  "public_names": {
+    "current_html_documents_checked": 21,
+    "finding": "Scarlett retains its publication name. ACR Protocol v1.0.0 is the protocol designation."
+  },
+  "print_record": {
+    "sha256": "85bd94c2851277f520a7bc787adad43cac77990015563ddc55a58789f384db3f",
+    "scope": "Screen layout, keyboard access, browser-generated A4 and Letter output and local data entry. Illustrative observations in the guides are hypothetical.",
+    "checked_viewport_widths_px": [
       320,
       390,
+      768,
       1280
     ],
-    "working_example_checks": 15,
-    "first_screen": "Both guide links were visible and operable at each tested viewport, including 320 × 568 pixels."
+    "adverse_tests": [
+      "Switching to ACR cleared a Scarlett-only page selection.",
+      "Missing support retained a partial status. No physical sheet cleared and disabled the usable decision.",
+      "Long filename and 35-line observation retained for overflow and print extraction checks.",
+      "Downloaded blank form opened without a network connection and exported newly typed notes.",
+      "Printed a blank form with JavaScript disabled."
+    ],
+    "data_entry_network_requests": 0,
+    "physical_print_observed": false,
+    "print_page_counts": {
+      "blank-A4.pdf": 2,
+      "blank-Letter.pdf": 2,
+      "filled-A4.pdf": 2,
+      "filled-Letter.pdf": 2,
+      "long-Letter.pdf": 3,
+      "nojs-A4.pdf": 2
+    },
+    "minimum_readable_print_type_pt": 12.0
   },
-  "copy_identification": {
-    "current_files": 4,
-    "historical_files": 46,
-    "register_sha256": "26691cd29fae75c53a59bf6cab512492c805b9107c4b6eea9980f8090017557e",
-    "scope": "The browser compared the bytes of each PDF against the public register. Renaming a file preserved its match. Changing its bytes prevented an exact match. File selection and comparison kept the file on the device."
+  "saved_copy_check": {
+    "register_sha256": "46707544b88229c065acea308e74c1acb6e8e114dc9707237b37c919bab2b120",
+    "historical_pdfs": 50,
+    "current_pdfs": 4,
+    "files_exercised": 54,
+    "adverse_cases": 24,
+    "source": "Full file digests, the original commits and public family records. The four previously current files now resolve to individual deposit records."
   },
-  "reader_tasks": "The catalogue example distinguishes an image reference from the intended use. Counting the six workshop entries by distinct account and recorded check-in gives four accounts. The decision record identifies the office that may act.",
-  "limits": "The review covers digital files and browser output. Physical reproduction of fine relief and use with assistive technology require direct trials. No independent conformity assessment was conducted.",
-  "design_references": [
+  "web_reading": {
+    "keyboard_and_layout_checks": 63,
+    "saved_and_current_copy_journeys": 8,
+    "requests_after_file_selection": 0
+  },
+  "references": [
     {
-      "source": "https://helpx.adobe.com/ca/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html",
-      "application": "Position and page range for decorative artwork; evidence tables remain on white."
+      "url": "https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html",
+      "application": "Acrobat’s scaling settings can affect the printed area. The proof record captures this setting for the sheet examined."
     },
     {
-      "source": "https://www.w3.org/TR/WebCryptoAPI/",
-      "application": "Local SHA-256 digest of the selected bytes; approval and publication authority are recorded separately."
+      "url": "https://www.w3.org/WAI/tutorials/forms/labels/",
+      "application": "Visible, associated labels identify controls. The browser checks establish the behavior exercised in this record."
+    },
+    {
+      "url": "https://carbondesignsystem.com/components/form/usage/",
+      "application": "Related inputs are grouped by task. The desk completing the record determines whether the print serves its intended use."
+    },
+    {
+      "url": "https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files",
+      "application": "Each permanent deposit points to a particular commit. The complete file digest binds the PDF content."
     }
-  ]
+  ],
+  "limits": "The checks cover digital files and browser output. A physical sheet, device, stock and operator observations are required for a paper finding. Independent protocol conformity and use across screen readers were outside this production review."
 }

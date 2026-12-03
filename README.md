@@ -14,6 +14,10 @@ The commissioning section defines the claim, its scope and the evidence needed t
 
 The finding records the scope of the evidence and who examined it. A separate decision record identifies the office with authority to act and the conditions of its decision. [Findings and decision authority](https://kirtusj.github.io/scarlett/publications/acr/#AC-06) · [Protocol artwork and publication guidance](https://kirtusj.github.io/scarlett/design-system/)
 
+## Evidence from a printed reading copy
+
+The protocol overview uses a single printed sheet to illustrate the scope of a finding. A reader records what can be seen at the bend of the three paths and identifies the person responsible for deciding whether the sheet can be used. The printable record identifies the PDF, printer, paper, settings and decision. [Office print inspection record](https://kirtusj.github.io/scarlett/design-system/print-proof/) · [Deposited reading copies](https://kirtusj.github.io/scarlett/archive/#publication-deposits)
+
 ## Identifying a saved copy and locating notices
 
 The publication record lists both reading copies and their file digests. A reader can compare a downloaded PDF on their device and consult the record for applicable notices. [Publication record](https://kirtusj.github.io/scarlett/records/acr/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Production checks](https://kirtusj.github.io/scarlett/publications/verification.json)
