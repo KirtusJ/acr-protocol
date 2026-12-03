@@ -35,3 +35,5 @@ The PDF files are available directly from this repository. The evaluation brief 
 The governing text and conditional supplements carry the [ACR source notice](method/NOTICE.md). The Scarlett module library provides the complete associated method texts and the editorial applications for each discipline. [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)
 
 [ACR artwork and LinkedIn exports](branding/library/README.md) · [Shared visual library](https://kirtusj.github.io/scarlett/design-system/identity/)
+
+The [publication design system](https://kirtusj.github.io/scarlett/design-system/#saved-pdf-navigation) describes document titles, bookmarks and the identification of saved copies.
