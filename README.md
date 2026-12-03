@@ -28,6 +28,10 @@ The protocol overview uses a single printed sheet to illustrate the scope of a f
 
 The source register directs readers to the governing ACR clauses and the NIST assessment guidance used for comparison. The case record supplies the evidence for the finding and identifies the office responsible for acting on it. [Publication sources](https://kirtusj.github.io/scarlett/design-system/sources/) · [Cited passage](https://kirtusj.github.io/scarlett/design-system/sources/#acr-core) · [Related publication deposits](https://kirtusj.github.io/scarlett/archive/#sources-deposits)
 
+## References for requirements and acceptance examples
+
+The implementation specification includes four acceptance examples. The delegated-work example examines the result the supervisor actually read and what happened on replay. Its citation identifies the printed example and the separately maintained governing Core. [Delegation and replay](https://kirtusj.github.io/scarlett/publications/acr/specification/#delegated-work-test) · [Printed reference index](https://kirtusj.github.io/scarlett/publications/documents/requirements/) · [Download the citation record](design-system/templates/specification-citation.md)
+
 ## Identifying a printed passage or a complete file
 
 A sheet marked AC-04.1 leads to the placement and check registers for the catalogue. Compare its heading and page number before applying a publication notice. [Find a printed section](https://kirtusj.github.io/scarlett/design-system/section-finder/)

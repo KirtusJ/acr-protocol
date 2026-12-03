@@ -2,8 +2,8 @@
   "publication_date": "2026-12-03",
   "protocol": "ACR Protocol v1.0.0",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-03T17:56:09.176090+00:00",
-  "scope": "The document library, its worked examples, both visual treatments of each flagship overview, and delivery through the portal and repository catalogues.",
+  "checked_utc": "2026-12-03T18:15:53.185168+00:00",
+  "scope": "Production review of the current guides and companion library, with exact printed passage citations, source ownership, deposit identity and accessible download navigation.",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
     "logical_documents": 16,
@@ -16,53 +16,53 @@
   },
   "reading_copies": {
     "publications/scarlett/colour.pdf": {
-      "sha256": "00dfceb21635bcef4c2f324663a2184b1b2ff31b8fc1da07fce8de1930154b66",
+      "sha256": "c42693ae3fd384ade1153ca3b69c3ec2b1884ec238595a8c48806286ac05fea7",
       "pages": 12,
       "treatment": "Colour",
       "structure": {
         "bookmarks": 34,
         "toc_rows": 11,
-        "named_links": 66,
-        "all_links": 66,
+        "named_links": 69,
+        "all_links": 69,
         "leaf_images_with_alt": 9,
         "scoped_headers": 31
       }
     },
     "publications/scarlett/bas-relief.pdf": {
-      "sha256": "29beb72efbc0507734c60a8346583227e0e2471d0eeb779e8cfe901eaf7429bc",
+      "sha256": "e04a961082ea0907a506785913894b5af49425058e9f53c4f1846f2266749b05",
       "pages": 12,
       "treatment": "Bas-relief",
       "structure": {
         "bookmarks": 34,
         "toc_rows": 11,
-        "named_links": 66,
-        "all_links": 66,
+        "named_links": 69,
+        "all_links": 69,
         "leaf_images_with_alt": 9,
         "scoped_headers": 31
       }
     },
     "publications/acr/red-and-white.pdf": {
-      "sha256": "61d28fbf8f3505e2a3eb30137ba2fb5558261e07db1d9453ad7cb9a8b070578f",
+      "sha256": "07575d45c92ee0b749aea72f8d124f3832feb951d65ad30f29d31c99fbbd9efc",
       "pages": 10,
       "treatment": "Red and white",
       "structure": {
         "bookmarks": 33,
         "toc_rows": 9,
-        "named_links": 51,
-        "all_links": 51,
+        "named_links": 53,
+        "all_links": 53,
         "leaf_images_with_alt": 1,
         "scoped_headers": 27
       }
     },
     "publications/acr/bas-relief.pdf": {
-      "sha256": "68e781e6e23cf28b619e570119ffde503a6d0132ed4c756060ad7237c394e305",
+      "sha256": "116df9cdb06c587ddd82a0a71cbee2302d4f5ba10aca2dccee9e9513744c41da",
       "pages": 10,
       "treatment": "Bas-relief",
       "structure": {
         "bookmarks": 33,
         "toc_rows": 9,
-        "named_links": 51,
-        "all_links": 51,
+        "named_links": 53,
+        "all_links": 53,
         "leaf_images_with_alt": 1,
         "scoped_headers": 27
       }
@@ -75,7 +75,7 @@
       "pages": 4,
       "sha256": "6d66a1b65af4ff25c23b366531352175542fcfcd718d123943d02c40eb3ad6b3",
       "sourceSha256": "dea6fdc143569364708b928265e26f12658a9105a950df31064dea7c3520bb98",
-      "readerSha256": "1e2bd8f3f2042ce77af85bd58d75a156b137159ee26553884d8ac497b27393e8",
+      "readerSha256": "c089d30356583f97ca9d1126a99be58e2dffd0dbace48c317752c9d578fb1dfc",
       "contentsTargets": {
         "publication-identity-and-ownership": 3,
         "evidence-scope-and-correction": 3,
@@ -106,7 +106,7 @@
       "pages": 4,
       "sha256": "6e13caa6323ae86955b5042f9eaf47360163b2714a8bdbdff80a145142cfdcea",
       "sourceSha256": "e4f1886b02bb30a89a87989083cb8bb4623fccd1bf8155265ab3f9b8794499fe",
-      "readerSha256": "711e181f729b11f1eaf53a972852cf576acba119170b8348d2e8180f3b641da3",
+      "readerSha256": "feb408008c92a56635a8c4c2a247f5a794c59c3dc244e7628d06e4b32633363f",
       "contentsTargets": {
         "the-observation-record-and-its-provenance": 3,
         "interpretation-and-independent-checks": 3,
@@ -136,7 +136,7 @@
       "pages": 4,
       "sha256": "6367d3a152467bb07b4f3bd940927ab1595cc0d66ad58a357581743266e3c323",
       "sourceSha256": "642d53b06cf3ca00912cbe10c7b865626f35d6bac3e2b4429a4f3e0327e30005",
-      "readerSha256": "a8455a155a2e75c58b21659c7b83089cf8bc9364a3aa7823d1e035769c207dd2",
+      "readerSha256": "59f41525aa4c20581ff4c813c5e979b2189cf0023e362ff43e2168fe5fd9286d",
       "contentsTargets": {
         "statement-domain-and-inference": 3,
         "boundary-cases-and-application": 3,
@@ -166,7 +166,7 @@
       "pages": 4,
       "sha256": "e817807516e62e48d80470071153ffca0c1a22da3a4586dd8aacf23a9c979080",
       "sourceSha256": "e8c1db9eae88db11a2f7e2850192272dff0f7c50be227c15d8de9e07097d0601",
-      "readerSha256": "55b90c3b275dfde81f5e5ee3d9a7593554f3a53d96bec3e91d08cdefe39a9ca8",
+      "readerSha256": "f00ec86e774e17e9ec750028bfe4d0c2d8cef01a6e7a502d0c44f0589b4e1a63",
       "contentsTargets": {
         "configuration-and-the-decision-rule": 3,
         "verification-results-and-change-of-configuration": 3,
@@ -196,7 +196,7 @@
       "pages": 4,
       "sha256": "eca8fd833407c7bdac81c16d8c33dc0e44f0052afcf8ed90f0d1cbb767f369b2",
       "sourceSha256": "27eb67a069f1d98ac9181aa7b98358c55b2da46fcc3ba5cf1cc1c3e6ad8ccfd2",
-      "readerSha256": "01ec364401f00c99c714652af06c100eb21804099c162a95b598cf803ee1b6ae",
+      "readerSha256": "dfc5fe538eb542ce12d3d1533059c6c60ccd861cc70ef57a7c3f46b8c353d99d",
       "contentsTargets": {
         "population-units-and-admissible-records": 3,
         "calculation-uncertainty-and-acceptance": 3,
@@ -226,7 +226,7 @@
       "pages": 4,
       "sha256": "b02480cfe80558d7d021459366e2c4d242da60ff8ff0bc688380605e06bb6e07",
       "sourceSha256": "1783ff65c2bf6cd620fc4f408f2276fb119819f06d73ea0572e2bd8570cd3a9a",
-      "readerSha256": "c362c8f09ad7471ad6e5a6c3ce8072addda42cf7e4b3afdb24bfd035d4c2bc3e",
+      "readerSha256": "b4e1bc862babfc117316021754dc30e168028fdc1e284b9da743755b1d407afc",
       "contentsTargets": {
         "inspection-basis-and-exception-record": 3,
         "evidence-of-correction-and-authority-to-close": 3,
@@ -256,7 +256,7 @@
       "pages": 4,
       "sha256": "d0f02b2b729b48621d3851aa81997cb6ce9f350e828292da3ccbf7b8d355491b",
       "sourceSha256": "2d449e74761a04565c46a891df9c3caba6f550c7a8c4543265d1dc92b50a6dd8",
-      "readerSha256": "5cb054dd1b0b4d972ffe1841d2a83135f531d86cda6a4a5e66bd891ea8ccf3b2",
+      "readerSha256": "78c30c08bdd822ecf1729bc75fea718af04ee56e4eada4cf116a610a1e144a18",
       "contentsTargets": {
         "identifying-the-object-and-the-expected-value": 3,
         "reporting-the-comparison-and-its-limits": 3,
@@ -271,7 +271,7 @@
       "pages": 5,
       "sha256": "5720683a392447f1a01c0939cbd2aa6a14a08c8d43504a7e06608151b7c985e8",
       "sourceSha256": "cd2fe6869244bdb2e0a683f0a7361f6f324463055362e05876f3ce5bb1444abe",
-      "readerSha256": "d327be8c750dc11d73099651786cf00a5b11562887513ba25914768805d00a26",
+      "readerSha256": "5190e1e289b8977e5c9608a5d1cba45edfc842a2ee6452778f4ccd881ad66e86",
       "contentsTargets": {
         "commission-and-authority": 3,
         "procedure-and-evidence": 3,
@@ -311,29 +311,22 @@
     "substantive_source_blocks_checked": 127
   },
   "document_navigation": {
-    "companion_page_width_checks": 45,
-    "companion_destinations_checked": 119,
-    "integrated_widths_px": [
-      320,
-      390,
-      1280
-    ],
-    "integrated_layouts": 72,
-    "keyboard_routes": 9,
-    "static_internal_targets": 1453,
-    "printed_finder_sections": 59,
-    "flagship_cover_anchors": 2
+    "current_page_width_checks": 39,
+    "keyboard_and_download_journeys": 12,
+    "catalogue_format_link_names": 34,
+    "section_finder_entries": 61,
+    "prior_document_text_and_pdf_checks": "The unchanged companion files retain their original digital rendering checks. The exact passages and PDF pages were checked again using those files."
   },
   "saved_copy_check": {
-    "register_sha256": "d55673009cb3ad10b99ef4d5e87b02e6a960e81ad9282a54669c2a8a6bfb09f2",
-    "historical_flagship_pdfs": 66,
+    "register_sha256": "224f20bd49577aa3c23aa80b256a3d7ee0709195176eae41c94c7232905ddec1",
+    "historical_flagship_pdfs": 70,
     "current_flagship_pdfs": 4,
     "companion_pdfs": 14,
-    "files_exercised": 84,
+    "files_exercised": 88,
     "adverse_controls": 37
   },
   "public_names": {
-    "current_pages_checked": 55,
+    "current_pages_checked": 60,
     "scarlett": "Scarlett",
     "protocol": "ACR Protocol v1.0.0"
   },
@@ -343,5 +336,30 @@
     "The science and cryptography tables have visible column boundaries through headings and aligned groups. The SHA-256 appendix retains all four source groups in order.",
     "Covers, contents, body headings and final appendix headings have distinct reading hierarchies, with no clipped headings or table cells observed in the rendered set."
   ],
-  "limits": "Review covered digital files, rendered pages, links and keyboard tasks. Physical reproduction of the relief artwork, a full assistive-technology audit and independent protocol conformity remain unverified."
+  "limits": "Review covered digital files, rendered pages, links and keyboard tasks. Physical reproduction of the relief artwork, a full assistive-technology audit and independent protocol conformity remain unverified.",
+  "requirement_citations": {
+    "index": "https://kirtusj.github.io/scarlett/publications/documents/requirements/",
+    "reusable_record": "https://kirtusj.github.io/scarlett/design-system/templates/specification-citation.md",
+    "previous_observation": "Eight specification readers contained the printed passages without a direct link to each requirement or acceptance example.",
+    "scarlett_requirements": 30,
+    "acr_acceptance_examples": 4,
+    "pdf_markdown_and_browser_matches": 34,
+    "wrong_owner_comparisons": 238,
+    "checked_print_pages": {
+      "Scarlett_requirements": 3,
+      "ACR_acceptance_examples": 5
+    },
+    "scope": "A citation identifies the passage examined. Its applicability, and authority to act on a finding, require separate evidence.",
+    "source_provenance": {
+      "governing_core": "https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md",
+      "verified_clause_anchors": [
+        "73-work-stopping-and-residual-effects",
+        "112-publish-consume-and-retry"
+      ],
+      "pinned_companion_source_bytes": {
+        "https://raw.githubusercontent.com/KirtusJ/scarlett/fbe1fb6912b77efdad1de9621c15df22d4950819/publications/scarlett/modules/engineering/specification/source.md": "e8c1db9eae88db11a2f7e2850192272dff0f7c50be227c15d8de9e07097d0601",
+        "https://raw.githubusercontent.com/KirtusJ/acr-protocol/e64b40fd31d8d7153f245363da57e519de4dd463/publications/acr/specification/source.md": "cd2fe6869244bdb2e0a683f0a7361f6f324463055362e05876f3ce5bb1444abe"
+      }
+    }
+  }
 }
