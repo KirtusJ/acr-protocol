@@ -25,7 +25,8 @@ def remote_digest(url):
     return result.hexdigest()
 
 def main():
-    records = json.loads((ROOT / "publications/verification.json").read_text(encoding="utf-8"))["reading_copies"]
+    report = json.loads((ROOT / "publications/verification.json").read_text(encoding="utf-8"))
+    records = report["reading_copies"]
     refs = {}
     for repo in REPOS:
         address = f"https://github.com/KirtusJ/{repo}.git"
@@ -54,6 +55,21 @@ def main():
         for path in pool.map(verify, records):
             print(f"Verified {path}", flush=True)
     print(f"Verified {len(records)} PDFs against the public register and both repository snapshots.")
+
+    exhibits = report["current_release_checks"]["west_hall_exhibits"]["downloads"]
+    case_dir = "/scarlett/publications/acr/evidence/"
+    paths = {case_dir + name for name in ("pm-2-placements.csv", "ir-7-checks.csv")}
+    if len(exhibits) != len(paths) or {row["path"] for row in exhibits} != paths:
+        raise ValueError("The West Hall exhibit list differs from the published pair.")
+    for row in exhibits:
+        relative = row["path"].removeprefix("/scarlett/")
+        local = (ROOT / relative).read_bytes()
+        with request(PORTAL + row["path"]) as response:
+            published = response.read()
+        if published != local or len(local) != row["bytes"] or sha256(local).hexdigest() != row["sha256"]:
+            raise ValueError(f"Publication delivery differs for {relative}")
+        print(f"Verified case exhibit {relative}", flush=True)
+
 
 if __name__ == "__main__":
     main()

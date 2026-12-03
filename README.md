@@ -4,6 +4,8 @@
 
 Adversarial Claim Review (ACR) v1.0.0 defines how an organization commissions a review, tests a claim against evidence and records a finding for the person authorized to act. The commission identifies the question and its scope. The review record shows which evidence supports the finding, which alternatives were examined and what remains unresolved.
 
+The [placement map](publications/acr/evidence/pm-2-placements.csv) and [check register](publications/acr/evidence/ir-7-checks.csv) reproduce the evidence in the fictional West Hall commission. Both CSV files preserve the row identifiers and evidence cutoff.
+
 The [Figure 6 case on the Scarlett website](https://kirtusj.github.io/scarlett/scarlett/claim-review/) follows a catalogue claim from the register entry to the editor responsible for release. The [Scarlett module catalogue](https://kirtusj.github.io/scarlett/scarlett/technology/) identifies the discipline-specific methods available to a commission.
 
 Use the [saved PDF checker](https://kirtusj.github.io/scarlett/verify/) to identify a file and the notices indexed for it. Each notice names the affected document, printed cover or catalogue entry. [Publication notices](https://kirtusj.github.io/scarlett/corrections/)

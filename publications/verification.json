@@ -1,7 +1,7 @@
 {
-  "scope": "Scarlett organizational website and editorial introductions, current publication files and notices for saved PDFs.",
+  "scope": "Identification and verification of fictional evidence in the ACR overview, publication authority in the Scarlett Brand overview, and delivery of issued files.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-03T22:00:30.360135+00:00",
+  "checked_utc": "2026-12-03T22:10:57.892914+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,16 +11,16 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 55240779,
-        "sha256": "a1c119e9050f1bfd5deec5e2fbfdd2d0e8ffd928aee81471fce985024f011158",
+        "bytes": 55242849,
+        "sha256": "7c8a0888f2c040f830881df6b0ac3f32cbd6d3ec28757565c85cfd7594e8ca11",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 30635992,
-        "sha256": "e661e788bab44750ef99d54a314395e5dc294cc724be58c5ed179cd0f8c8f4c5",
+        "bytes": 30638997,
+        "sha256": "bb60d1bb6479ea8dfe7872bf2c960694b1bb071afe6ee44e2f0c737781f29cd3",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 527
@@ -200,14 +200,14 @@
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "5b89fab452bd3dd539f0f61a1c1684ce49dfb285e09aeb5831a9ee7ffd6754a7",
+      "sha256": "41ef29b3fa6037a68db11c5692f7238fa614393b24a235974af0edf9abc69136",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "01835bf26871640cc2bf5a2ead6aec474c0d8e865c55d5c46ec20aa7326d98bf",
+      "sha256": "f389156f7ee73e1a69606e9d4df1384446727933516dd28bca4bea19e06101b2",
       "pages": 10
     },
     {
@@ -312,14 +312,14 @@
       "path": "/scarlett/publications/scarlett/brand/colour.pdf",
       "name": "scarlett-brand-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "6d2aa1b43d7a3bacd9256ad8e905bb5985f40e5cc444d8042bf9477307988e9f",
+      "sha256": "41f0bff2bd713d95f9c9f5b9714ec4e8bfdae94ca4eb87ce62b7feee2e4590c3",
       "pages": 7
     },
     {
       "path": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "name": "scarlett-brand-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "f20939fa7f3814bc7cc25fc69f06ed0a22a0086261776faa7baee55696a53d7a",
+      "sha256": "eef72df5ac302ee02ed4e5fc5512dbcdd2534e72be207a406867b0a1e1ccd8b1",
       "pages": 7
     }
   ],
@@ -336,11 +336,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 298,
+    "registered_saved_copies": 302,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 347,
+    "html_pages_checked": 351,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -536,7 +536,7 @@
       "Statistics"
     ],
     "notice_census": {
-      "registered_file_identities": 298,
+      "registered_file_identities": 302,
       "current": 42,
       "files_with_one_or_more_indexed_notices": 50,
       "assignments_by_notice": {
@@ -554,7 +554,13 @@
         "pages": 10,
         "bookmarks": 33,
         "changed_pages": [
-          2
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10
         ]
       },
       {
@@ -562,7 +568,13 @@
         "pages": 10,
         "bookmarks": 33,
         "changed_pages": [
-          2
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10
         ]
       },
       {
@@ -570,8 +582,7 @@
         "pages": 7,
         "bookmarks": 8,
         "changed_pages": [
-          3,
-          7
+          4
         ]
       },
       {
@@ -579,23 +590,22 @@
         "pages": 7,
         "bookmarks": 8,
         "changed_pages": [
-          3,
-          7
+          4
         ]
       }
     ],
     "other_current_pdfs_preserved_by_digest": 38,
     "prior_overview_records": [
-      "records/deposit/47e6644047d5005099575498659cb9d622f65ae86e56722d2b5737f1b003bb71/",
-      "records/deposit/fb04942178f87dd2ef6ff97c7b422756e82b71cf0d783323204d397f69a8f945/",
-      "records/deposit/0e7269ac35168f51fae6b3e09b17c88cf8ce954a6d44a85c50a8f4b322109f42/",
-      "records/deposit/e6096398ff4331ef31707dea5b36560755e2817f24dca87a10cffbfb7f6d3c2a/"
+      "records/deposit/5b89fab452bd3dd539f0f61a1c1684ce49dfb285e09aeb5831a9ee7ffd6754a7/",
+      "records/deposit/01835bf26871640cc2bf5a2ead6aec474c0d8e865c55d5c46ec20aa7326d98bf/",
+      "records/deposit/6d2aa1b43d7a3bacd9256ad8e905bb5985f40e5cc444d8042bf9477307988e9f/",
+      "records/deposit/f20939fa7f3814bc7cc25fc69f06ed0a22a0086261776faa7baee55696a53d7a/"
     ],
     "website": {
       "address": "https://kirtusj.github.io/scarlett/scarlett/",
       "website_pages": 6,
       "public_source_files": 18,
-      "unique_site_destinations_checked": 46,
+      "unique_site_destinations_checked": 48,
       "site_fragment_occurrences_checked": 15,
       "heading_hierarchy_checked": true
     },
@@ -643,6 +653,89 @@
       ],
       "same_size_modified_file_rejected": true,
       "malformed_notice_index_fallback": true
+    },
+    "west_hall_exhibits": {
+      "tables": 2,
+      "source_rows": 6,
+      "original_cells_compared": 27,
+      "positive_figure_9": [
+        "C17"
+      ],
+      "matching_figure_6_rows": [],
+      "added_matching_row_positive_control": true,
+      "wrong_wording_negative_control": true,
+      "changed_pdf_pages_across_treatments": 16,
+      "neutral_pages_rendered": 17,
+      "pdf_pages_compared": 34,
+      "scope": "The fictional exhibits test whether the register records a check. They do not establish whether a check took place elsewhere.",
+      "browser": {
+        "row_entries": [
+          [
+            320,
+            "M2"
+          ],
+          [
+            320,
+            "C19"
+          ],
+          [
+            320,
+            "D1"
+          ],
+          [
+            390,
+            "M2"
+          ],
+          [
+            390,
+            "C19"
+          ],
+          [
+            390,
+            "D1"
+          ],
+          [
+            768,
+            "M2"
+          ],
+          [
+            768,
+            "C19"
+          ],
+          [
+            768,
+            "D1"
+          ],
+          [
+            1440,
+            "M2"
+          ],
+          [
+            1440,
+            "C19"
+          ],
+          [
+            1440,
+            "D1"
+          ]
+        ],
+        "csv_downloads_via_three_pages": 6,
+        "brand_to_release_decision": true,
+        "javascript_disabled": true
+      },
+      "downloads": [
+        {
+          "path": "/scarlett/publications/acr/evidence/pm-2-placements.csv",
+          "sha256": "37337f660509a42c0bd1ed2cee6336e5b7fd9a5fea439d113862d8dce0eb9780",
+          "bytes": 337
+        },
+        {
+          "path": "/scarlett/publications/acr/evidence/ir-7-checks.csv",
+          "sha256": "0aa96e260708c38bb66313407fbe6dc4345b3275e5ed755abe9a8ae5f344ab9f",
+          "bytes": 359
+        }
+      ],
+      "procedure": "Check both treatment PDFs and their online source against every row in the preceding PM-2 and IR-7 tables. Replay the Figure 6 and Figure 9 queries. Use an added positive row and a nonqualifying action as controls."
     }
   }
 }
