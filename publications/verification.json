@@ -596,7 +596,7 @@
     "shared_pdfs_compared_by_sha256": 24,
     "html_pages_checked": 226,
     "internal_link_errors": 0,
-    "registered_saved_copies": 168,
+    "registered_saved_copies": 188,
     "prior_complete_pdfs_preserved": 152,
     "current_registered_pdfs": 40,
     "cover_images_compared_with_approved_originals": 12,
@@ -612,7 +612,8 @@
     "pdf_content_pairs_compared": 6,
     "printed_destinations_checked": 340,
     "current_pdfs": 40,
-    "archival_and_current_identities": 168
+    "archival_and_current_identities": 188,
+    "archived_portal_pdfs_with_current_source_addresses": 20
   },
   "limits": "Physical bas-relief reproduction requires an observed office-printer sample. No completed comparative evaluation of protocol effectiveness was located in the two public publication repositories.",
   "printed_reference_recovery": {
