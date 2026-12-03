@@ -10,7 +10,7 @@ Adversarial Claim Review (ACR) v1.0.0 defines how an organization commissions a 
 | --- | --- |
 | [Protocol overview](https://kirtusj.github.io/scarlett/publications/acr/) | Follow a commission from the initial claim through evidence, finding and decision authority. |
 | [Implementation specification](https://kirtusj.github.io/scarlett/publications/acr/specification/) | Inspect the acceptance criteria, worked tests and their relationship to the governing Core clauses. |
-| [Governing ACR Core specification](https://github.com/KirtusJ/pcp-os-claude/blob/c0fbde739b4cc3bc409878d901de0974702c506e/method/MODULES/01_Core/SOURCE/Specification.md) | Consult the controlling method for an applicable obligation or exception. |
+| [Governing ACR Core specification](method/MODULES/01_Core/SOURCE/Specification.md) | Consult the controlling method for an applicable obligation or exception. |
 
 ## Using ACR within Scarlett
 
@@ -25,3 +25,7 @@ The protocol overview and its specification are available in red and white and i
 Use a printed section reference to recover its passage, or identify a complete saved PDF by its contents. Publication notices describe the affected material and the scope of a correction. [Printed reference index](https://kirtusj.github.io/scarlett/publications/documents/requirements/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Design system](https://kirtusj.github.io/scarlett/design-system/)
 
 The ACR printed references can be recovered from a loose sheet or from the index included in either complete PDF collection. [Find a printed passage](https://kirtusj.github.io/scarlett/design-system/section-finder/) · [Download the indexed collections](https://kirtusj.github.io/scarlett/publications/documents/#collections)
+
+## Repository copies and evaluation evidence
+
+The PDF files are available directly from this repository. The evaluation brief describes a proposed comparison of review outcomes and the limits of the published evidence. [Protocol overview in red and white](publications/acr/red-and-white.pdf) · [Overview in bas-relief](publications/acr/bas-relief.pdf) · [Specification in red and white](publications/acr/specification/red-and-white.pdf) · [Specification in bas-relief](publications/acr/specification/bas-relief.pdf) · [Evaluation brief](https://kirtusj.github.io/scarlett/publications/acr/evaluation/)

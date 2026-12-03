@@ -1,7 +1,7 @@
 {
-  "scope": "Scarlett Core audience guides, specialist and ACR publication identity, catalogue and print collections.",
+  "scope": "Identification and delivery of current Scarlett and ACR publications, authority of the cited method, and limits of the evidence for reproduction and effectiveness.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-03T19:16:32.803502+00:00",
+  "checked_utc": "2026-12-03T19:57:28.670159+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,15 +11,15 @@
     "complete_collections": {
       "colour": {
         "documents": 20,
-        "bytes": 88549847,
-        "sha256": "c731b3ae858403f5c90a2e5588253a679eefa4c895e8f800cb4ed49d810b1720",
+        "bytes": 86538358,
+        "sha256": "92c213a63e8c8b402d53606f1cc85e940dca00bc1e1afc3a8faeeb5b75ab62d1",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html"
       },
       "bas-relief": {
         "documents": 20,
-        "bytes": 36898994,
-        "sha256": "c568549cbbb690eee0d41babd7b7510cee2d3ba913dee63312cde74b98ceaa2a",
+        "bytes": 36385163,
+        "sha256": "e2cc5bbbab280f7c618830d54c689ce73f2dc2733d8e55a5bad9cce4760fc966",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html"
       }
@@ -27,7 +27,7 @@
   },
   "audience_publications": [
     {
-      "publication": "Scarlett Personal Core overview",
+      "publication": "Scarlett Core overview · Personal tier",
       "treatment": "colour",
       "pages": 13,
       "contents_destinations": [
@@ -49,10 +49,12 @@
         3579,
         "2c6b54630a2deac201f4d9b059ea2add11bfb77e568b90fae6ced0b08b289cc4"
       ],
-      "sha256": "60f9fc03f58b87a7e0016c8b9790e7ce7e465967b3bed4009c1a4fbfc56ff289"
+      "sha256": "39236f37a9cd2f14b056e7d3b935c41cd7fdb14d57aa3343d6cc65d3629a89b3",
+      "module": "Core",
+      "tier": "Personal"
     },
     {
-      "publication": "Scarlett Personal Core overview",
+      "publication": "Scarlett Core overview · Personal tier",
       "treatment": "bas-relief",
       "pages": 13,
       "contents_destinations": [
@@ -74,10 +76,12 @@
         3579,
         "34bbd9caa2dcce2992cf6ed6474cd07d378a666470c79a3cde8778f5736ffbe8"
       ],
-      "sha256": "79703230cc0708d87c625891a2227cbc17f9599834e544047639570d1c11f9a6"
+      "sha256": "bd5ce48fbf17471519b22947f54ee057054aee9ffe4d1a72c993bd58606c951e",
+      "module": "Core",
+      "tier": "Personal"
     },
     {
-      "publication": "Scarlett Personal Core specification",
+      "publication": "Scarlett Core specification · Personal tier",
       "treatment": "colour",
       "pages": 5,
       "contents_destinations": [
@@ -92,10 +96,12 @@
         1594,
         "8fba2f296224956e44f514ee1eb0f97684317270c18df2df4b22ac730995b56a"
       ],
-      "sha256": "eca0f35c10ae8222f8b3a141a22ed7e9da2e15c59973112bea04406732d8f725"
+      "sha256": "f1faf7e027434dfc42d5a8697eefa6cdc4782fc9acc29cf566bba7d0df8cb0da",
+      "module": "Core",
+      "tier": "Personal"
     },
     {
-      "publication": "Scarlett Personal Core specification",
+      "publication": "Scarlett Core specification · Personal tier",
       "treatment": "bas-relief",
       "pages": 5,
       "contents_destinations": [
@@ -110,10 +116,12 @@
         1594,
         "e69812cdb585a0d87961c11dc666d077ab1d1ba31357a2800609ff61ce5bab6d"
       ],
-      "sha256": "bf3eaec8184db8e2487c1742f081b15c5589eafadc8079f04660e58ceb425b63"
+      "sha256": "0db421ee1e759490aed4e41bdee7881e16051ccdcd7654068eb700309066249a",
+      "module": "Core",
+      "tier": "Personal"
     },
     {
-      "publication": "Scarlett Commercial Core overview",
+      "publication": "Scarlett Core overview · Commercial tier",
       "treatment": "colour",
       "pages": 13,
       "contents_destinations": [
@@ -135,10 +143,12 @@
         3579,
         "2c6b54630a2deac201f4d9b059ea2add11bfb77e568b90fae6ced0b08b289cc4"
       ],
-      "sha256": "d900ff9e2d2a26ec9a463113589eba0f462ac2d65794bf1ad6877889a4f3a9c3"
+      "sha256": "5055b11823c3b2b9549c06dfebd0dff3c09597825e5c9653701b9def6f9e00ac",
+      "module": "Core",
+      "tier": "Commercial"
     },
     {
-      "publication": "Scarlett Commercial Core overview",
+      "publication": "Scarlett Core overview · Commercial tier",
       "treatment": "bas-relief",
       "pages": 13,
       "contents_destinations": [
@@ -160,10 +170,12 @@
         3579,
         "34bbd9caa2dcce2992cf6ed6474cd07d378a666470c79a3cde8778f5736ffbe8"
       ],
-      "sha256": "a5ca3bf6172a93f60371964c25071e7bba44dbbda772a5ea1c438bda1b924292"
+      "sha256": "fe040abd0001d2fe440ac438ab50e40ffa0edf1e6f6673b4daec9d05f35d209e",
+      "module": "Core",
+      "tier": "Commercial"
     },
     {
-      "publication": "Scarlett Commercial Core specification",
+      "publication": "Scarlett Core specification · Commercial tier",
       "treatment": "colour",
       "pages": 5,
       "contents_destinations": [
@@ -178,10 +190,12 @@
         1594,
         "8fba2f296224956e44f514ee1eb0f97684317270c18df2df4b22ac730995b56a"
       ],
-      "sha256": "2ecd069dfea2c3bf90442caf0055b3e8a44bad94f389e4550ffd9322bb2d717f"
+      "sha256": "47ef5382eac3d6cef821145e3e9462ae8f96b5f3ac30f90f8b821eacd859a533",
+      "module": "Core",
+      "tier": "Commercial"
     },
     {
-      "publication": "Scarlett Commercial Core specification",
+      "publication": "Scarlett Core specification · Commercial tier",
       "treatment": "bas-relief",
       "pages": 5,
       "contents_destinations": [
@@ -196,10 +210,12 @@
         1594,
         "e69812cdb585a0d87961c11dc666d077ab1d1ba31357a2800609ff61ce5bab6d"
       ],
-      "sha256": "1e5a7e20a4b551fc046cb0631852c9df7fcbbd73b1738a8af6e1b65ac2a63334"
+      "sha256": "c2f00352db03624d825e833703e2824f6e2be2fd02ee22bbb50ca7459f3d7e5c",
+      "module": "Core",
+      "tier": "Commercial"
     },
     {
-      "publication": "Scarlett Enterprise Core overview",
+      "publication": "Scarlett Core overview · Enterprise tier",
       "treatment": "colour",
       "pages": 13,
       "contents_destinations": [
@@ -221,10 +237,12 @@
         3579,
         "2c6b54630a2deac201f4d9b059ea2add11bfb77e568b90fae6ced0b08b289cc4"
       ],
-      "sha256": "3fe4dcdaec701168d4b9e07bf81acf443e1b3312c6015ecdcbf1b40285ab67f0"
+      "sha256": "ff861142fb52a31ea05f2bb067a2be7be7f6b972dc0b16f7e0d9e1821713fd6b",
+      "module": "Core",
+      "tier": "Enterprise"
     },
     {
-      "publication": "Scarlett Enterprise Core overview",
+      "publication": "Scarlett Core overview · Enterprise tier",
       "treatment": "bas-relief",
       "pages": 13,
       "contents_destinations": [
@@ -246,10 +264,12 @@
         3579,
         "34bbd9caa2dcce2992cf6ed6474cd07d378a666470c79a3cde8778f5736ffbe8"
       ],
-      "sha256": "137d1a37ee14efd15597c9e8820e8c94f7122c827fb54ae478437427c0448dc4"
+      "sha256": "29c8aaa2af75ede267531cb928ca4e93f526c5297c25b0160d3db2c656466b5c",
+      "module": "Core",
+      "tier": "Enterprise"
     },
     {
-      "publication": "Scarlett Enterprise Core specification",
+      "publication": "Scarlett Core specification · Enterprise tier",
       "treatment": "colour",
       "pages": 5,
       "contents_destinations": [
@@ -264,10 +284,12 @@
         1594,
         "8fba2f296224956e44f514ee1eb0f97684317270c18df2df4b22ac730995b56a"
       ],
-      "sha256": "d743d2330e2334e9c3479b789536ea1fdfcd590b63b603c2af771f9751f98661"
+      "sha256": "e4c4f0abb3a4dfb113343bdf9ebc180c4c768003cdda0861739b9fae306ff9ac",
+      "module": "Core",
+      "tier": "Enterprise"
     },
     {
-      "publication": "Scarlett Enterprise Core specification",
+      "publication": "Scarlett Core specification · Enterprise tier",
       "treatment": "bas-relief",
       "pages": 5,
       "contents_destinations": [
@@ -282,7 +304,9 @@
         1594,
         "e69812cdb585a0d87961c11dc666d077ab1d1ba31357a2800609ff61ce5bab6d"
       ],
-      "sha256": "eeb0d51e32030c3f6efcf1c0affae00b1ea60828c0e4ab2ed38fdc1c34eb0cf7"
+      "sha256": "e48376d4b49a3db6535c8120803c81825c0c173419955b924c49d042b3f67b40",
+      "module": "Core",
+      "tier": "Enterprise"
     }
   ],
   "reading_copies": [
@@ -458,122 +482,122 @@
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "07575d45c92ee0b749aea72f8d124f3832feb951d65ad30f29d31c99fbbd9efc",
+      "sha256": "4c37abdd499289b78e5343b83b3e0cb11e393274e9d6ddfb677ab89bac20ea51",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "116df9cdb06c587ddd82a0a71cbee2302d4f5ba10aca2dccee9e9513744c41da",
+      "sha256": "721ae11dcb93e8855072b12e8371cfb6f50cdd81c4880a448baf18dec8cd60c3",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/specification/red-and-white.pdf",
       "name": "acr-specification-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "596045c6fa5e21da8c73253a1233b908dafc268cab61644ac2fc5c36d315e28e",
+      "sha256": "5f2dd037a7d9171b6faf7612a88005bf5e0a3f778d490df61b4cb85856225499",
       "pages": 5
     },
     {
       "path": "/scarlett/publications/acr/specification/bas-relief.pdf",
       "name": "acr-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "fc69e5617b2f41686d02d71f29524ba9dc6f0af804c120b669426238cac5353f",
+      "sha256": "dbaaf39dc53cdd5912f2851a185d2afb25f27c42a3c21ecf6bca6ed08886f814",
       "pages": 5
     },
     {
       "path": "/scarlett/publications/scarlett/personal/overview/colour.pdf",
       "name": "scarlett-personal-core-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "60f9fc03f58b87a7e0016c8b9790e7ce7e465967b3bed4009c1a4fbfc56ff289",
+      "sha256": "39236f37a9cd2f14b056e7d3b935c41cd7fdb14d57aa3343d6cc65d3629a89b3",
       "pages": 13
     },
     {
       "path": "/scarlett/publications/scarlett/personal/overview/bas-relief.pdf",
       "name": "scarlett-personal-core-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "79703230cc0708d87c625891a2227cbc17f9599834e544047639570d1c11f9a6",
+      "sha256": "bd5ce48fbf17471519b22947f54ee057054aee9ffe4d1a72c993bd58606c951e",
       "pages": 13
     },
     {
       "path": "/scarlett/publications/scarlett/personal/specification/colour.pdf",
       "name": "scarlett-personal-core-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "eca0f35c10ae8222f8b3a141a22ed7e9da2e15c59973112bea04406732d8f725",
+      "sha256": "f1faf7e027434dfc42d5a8697eefa6cdc4782fc9acc29cf566bba7d0df8cb0da",
       "pages": 5
     },
     {
       "path": "/scarlett/publications/scarlett/personal/specification/bas-relief.pdf",
       "name": "scarlett-personal-core-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "bf3eaec8184db8e2487c1742f081b15c5589eafadc8079f04660e58ceb425b63",
+      "sha256": "0db421ee1e759490aed4e41bdee7881e16051ccdcd7654068eb700309066249a",
       "pages": 5
     },
     {
       "path": "/scarlett/publications/scarlett/commercial/overview/colour.pdf",
       "name": "scarlett-commercial-core-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "d900ff9e2d2a26ec9a463113589eba0f462ac2d65794bf1ad6877889a4f3a9c3",
+      "sha256": "5055b11823c3b2b9549c06dfebd0dff3c09597825e5c9653701b9def6f9e00ac",
       "pages": 13
     },
     {
       "path": "/scarlett/publications/scarlett/commercial/overview/bas-relief.pdf",
       "name": "scarlett-commercial-core-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "a5ca3bf6172a93f60371964c25071e7bba44dbbda772a5ea1c438bda1b924292",
+      "sha256": "fe040abd0001d2fe440ac438ab50e40ffa0edf1e6f6673b4daec9d05f35d209e",
       "pages": 13
     },
     {
       "path": "/scarlett/publications/scarlett/commercial/specification/colour.pdf",
       "name": "scarlett-commercial-core-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "2ecd069dfea2c3bf90442caf0055b3e8a44bad94f389e4550ffd9322bb2d717f",
+      "sha256": "47ef5382eac3d6cef821145e3e9462ae8f96b5f3ac30f90f8b821eacd859a533",
       "pages": 5
     },
     {
       "path": "/scarlett/publications/scarlett/commercial/specification/bas-relief.pdf",
       "name": "scarlett-commercial-core-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "1e5a7e20a4b551fc046cb0631852c9df7fcbbd73b1738a8af6e1b65ac2a63334",
+      "sha256": "c2f00352db03624d825e833703e2824f6e2be2fd02ee22bbb50ca7459f3d7e5c",
       "pages": 5
     },
     {
       "path": "/scarlett/publications/scarlett/enterprise/overview/colour.pdf",
       "name": "scarlett-enterprise-core-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "3fe4dcdaec701168d4b9e07bf81acf443e1b3312c6015ecdcbf1b40285ab67f0",
+      "sha256": "ff861142fb52a31ea05f2bb067a2be7be7f6b972dc0b16f7e0d9e1821713fd6b",
       "pages": 13
     },
     {
       "path": "/scarlett/publications/scarlett/enterprise/overview/bas-relief.pdf",
       "name": "scarlett-enterprise-core-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "137d1a37ee14efd15597c9e8820e8c94f7122c827fb54ae478437427c0448dc4",
+      "sha256": "29c8aaa2af75ede267531cb928ca4e93f526c5297c25b0160d3db2c656466b5c",
       "pages": 13
     },
     {
       "path": "/scarlett/publications/scarlett/enterprise/specification/colour.pdf",
       "name": "scarlett-enterprise-core-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "d743d2330e2334e9c3479b789536ea1fdfcd590b63b603c2af771f9751f98661",
+      "sha256": "e4c4f0abb3a4dfb113343bdf9ebc180c4c768003cdda0861739b9fae306ff9ac",
       "pages": 5
     },
     {
       "path": "/scarlett/publications/scarlett/enterprise/specification/bas-relief.pdf",
       "name": "scarlett-enterprise-core-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "eeb0d51e32030c3f6efcf1c0affae00b1ea60828c0e4ab2ed38fdc1c34eb0cf7",
+      "sha256": "e48376d4b49a3db6535c8120803c81825c0c173419955b924c49d042b3f67b40",
       "pages": 5
     }
   ],
   "review_results": {
     "core_pages_rendered": 108,
-    "shared_pdfs_compared_by_sha256": 28,
-    "html_pages_checked": 209,
+    "shared_pdfs_compared_by_sha256": 24,
+    "html_pages_checked": 226,
     "internal_link_errors": 0,
-    "registered_saved_copies": 152,
-    "prior_complete_pdfs_preserved": 140,
+    "registered_saved_copies": 168,
+    "prior_complete_pdfs_preserved": 152,
     "current_registered_pdfs": 40,
     "cover_images_compared_with_approved_originals": 12,
     "requirement_identifiers": [
@@ -582,9 +606,15 @@
       "CORE-03",
       "CORE-04",
       "CORE-05"
-    ]
+    ],
+    "pdf_pages_rendered": 234,
+    "neutral_pages_verified": 117,
+    "pdf_content_pairs_compared": 6,
+    "printed_destinations_checked": 340,
+    "current_pdfs": 40,
+    "archival_and_current_identities": 168
   },
-  "limits": "The print review used digital renders and grayscale comparisons. Definition of the relief on ordinary office printers remains open to physical inspection. This publication review does not establish independent protocol conformity.",
+  "limits": "Physical bas-relief reproduction requires an observed office-printer sample. No completed comparative evaluation of protocol effectiveness was located in the two public publication repositories.",
   "printed_reference_recovery": {
     "finder": "https://kirtusj.github.io/scarlett/design-system/section-finder/",
     "requirements": "https://kirtusj.github.io/scarlett/publications/documents/requirements/",
@@ -593,5 +623,12 @@
     "pdfs_republished_in_collections": 40,
     "offline_index": "Printed references.html"
   },
-  "reference_checked_utc": "2026-12-03T19:30:35.148598+00:00"
+  "reference_checked_utc": "2026-12-03T19:30:35.148598+00:00",
+  "authority": {
+    "repository": "KirtusJ/acr-protocol",
+    "source": "https://github.com/KirtusJ/acr-protocol/blob/97691cff28014112f87688a5930ac4965c3222ab/method/MODULES/01_Core/SOURCE/Specification.md",
+    "descriptor": "https://github.com/KirtusJ/acr-protocol/blob/97691cff28014112f87688a5930ac4965c3222ab/method/RELEASE/Core_Descriptor.json",
+    "source_sha256": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6"
+  },
+  "evaluation": "https://kirtusj.github.io/scarlett/publications/acr/evaluation/"
 }
