@@ -1,7 +1,7 @@
 {
-  "scope": "Alder Span engineering inspection, North Quay offline worksheets and public delivery of the four overview reading copies.",
+  "scope": "Meridian discrete mathematics case, four-case catalogue and distribution of the four overview PDFs.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T03:18:51.227673+00:00",
+  "checked_utc": "2026-12-04T03:31:54.751979+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,8 +56,8 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 25831223,
-      "sha256": "fe3a5e34855434a1b171b3a8a4f7304325aee86aff9975349f9f9784863c0cad",
+      "bytes": 25862988,
+      "sha256": "e0f01df7e23abd9540d1aa1d68f4319348ea8ae7fc164dc3ca6ff77fa5a09a0e",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
@@ -72,8 +72,9 @@
         "Case study files/nq-01-reviewer.zip": "32a8e2a976742ddf0348a2994f9201b8f078e69ee091c085c08aa136c27a4236",
         "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
         "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
-        "Case study files/index.html": "26650b6df0e4bd7c5d0b0daa3ca714db68aa557d7bcf339f06146b49f4fda3bf",
-        "Case study files/alder-span-workbench.zip": "522f715ecb9d1d95810e730267d8c2a470e696847b0d1fdb931aad6ed3c242e5"
+        "Case study files/index.html": "8a92cc8920a8ab8d1858566360e629095ac7436f6343ed82c8b82f5580a50160",
+        "Case study files/alder-span-workbench.zip": "522f715ecb9d1d95810e730267d8c2a470e696847b0d1fdb931aad6ed3c242e5",
+        "Case study files/meridian-workbench.zip": "6b42d4e43a2e9d1c54612a5e32051d112f937d915f060a166f1d6d94eb4444e5"
       }
     }
   },
@@ -390,7 +391,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 569,
+    "html_pages_checked": 573,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -2218,6 +2219,183 @@
         "script_free_briefing": true
       },
       "print_layout": "The recorded AS-02 workbench rendered to two A4 pages in Edge. Physical reproduction untested."
+    },
+    "meridian": {
+      "site": "https://kirtusj.github.io/acr-protocol/meridian/",
+      "modules": [
+        "Scarlett Core",
+        "Scarlett Mathematics"
+      ],
+      "results": [
+        {
+          "case": "MR-01",
+          "claim": "There is a simultaneous assignment giving every paper a distinct eligible reviewer in this window.",
+          "all_pending_excluded": {
+            "distinct_full_assignments": 0,
+            "example_assignment": null,
+            "nonempty_groups_checked": 15,
+            "groups_with_a_shortage": 1,
+            "smallest_shortage": {
+              "papers": [
+                "Atlas",
+                "Birch",
+                "Cedar"
+              ],
+              "reachable_reviewers": [
+                "Imani",
+                "Jules"
+              ]
+            }
+          },
+          "all_pending_eligible": {
+            "distinct_full_assignments": 0,
+            "example_assignment": null,
+            "nonempty_groups_checked": 15,
+            "groups_with_a_shortage": 1,
+            "smallest_shortage": {
+              "papers": [
+                "Atlas",
+                "Birch",
+                "Cedar"
+              ],
+              "reachable_reviewers": [
+                "Imani",
+                "Jules"
+              ]
+            }
+          },
+          "finding": "REFUTED_IN_SCOPE",
+          "appointment_decision": null
+        },
+        {
+          "case": "MR-02",
+          "claim": "There is a simultaneous assignment giving every paper a distinct eligible reviewer in this window.",
+          "all_pending_excluded": {
+            "distinct_full_assignments": 1,
+            "example_assignment": {
+              "Atlas": "Jules",
+              "Birch": "Imani",
+              "Cedar": "Noor",
+              "Delta": "Ravi"
+            },
+            "nonempty_groups_checked": 15,
+            "groups_with_a_shortage": 0,
+            "smallest_shortage": null
+          },
+          "all_pending_eligible": {
+            "distinct_full_assignments": 1,
+            "example_assignment": {
+              "Atlas": "Jules",
+              "Birch": "Imani",
+              "Cedar": "Noor",
+              "Delta": "Ravi"
+            },
+            "nonempty_groups_checked": 15,
+            "groups_with_a_shortage": 0,
+            "smallest_shortage": null
+          },
+          "finding": "SUPPORTED_IN_SCOPE",
+          "appointment_decision": null
+        },
+        {
+          "case": "MR-03",
+          "claim": "There is a simultaneous assignment giving every paper a distinct eligible reviewer in this window.",
+          "all_pending_excluded": {
+            "distinct_full_assignments": 0,
+            "example_assignment": null,
+            "nonempty_groups_checked": 15,
+            "groups_with_a_shortage": 1,
+            "smallest_shortage": {
+              "papers": [
+                "Atlas",
+                "Birch",
+                "Cedar"
+              ],
+              "reachable_reviewers": [
+                "Imani",
+                "Jules"
+              ]
+            }
+          },
+          "all_pending_eligible": {
+            "distinct_full_assignments": 1,
+            "example_assignment": {
+              "Atlas": "Jules",
+              "Birch": "Imani",
+              "Cedar": "Noor",
+              "Delta": "Ravi"
+            },
+            "nonempty_groups_checked": 15,
+            "groups_with_a_shortage": 0,
+            "smallest_shortage": null
+          },
+          "finding": "NOT_IDENTIFIED_IN_SCOPE",
+          "appointment_decision": null
+        }
+      ],
+      "limits": "Constructed finite instances. No statistical estimate of review effectiveness or independent reader study.",
+      "browser": {
+        "mode": "offline",
+        "results": [
+          [
+            "MR-01",
+            "REFUTED_IN_SCOPE"
+          ],
+          [
+            "MR-02",
+            "SUPPORTED_IN_SCOPE"
+          ],
+          [
+            "MR-03",
+            "NOT_IDENTIFIED_IN_SCOPE"
+          ]
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1250
+        ],
+        "page_errors": [],
+        "glossary_before_notation": true,
+        "script_free_entries": 4,
+        "controls": [
+          "shortage",
+          "complete assignment",
+          "repeat reviewer",
+          "ineligible reviewer",
+          "pending switch",
+          "first and latest handoff",
+          "no appointment authorization"
+        ]
+      },
+      "coverage": "The standalone checker compares permutations and Hall subsets. Controls cover all 512 complete three-by-three and all 81 partial two-by-two grids, plus boundary and input checks.",
+      "overview_copies": [
+        {
+          "file": "acr-overview-bas-relief.pdf",
+          "pages": 10,
+          "contents_links": 13,
+          "sha256": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea"
+        },
+        {
+          "file": "acr-overview-red-and-white.pdf",
+          "pages": 10,
+          "contents_links": 13,
+          "sha256": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007"
+        },
+        {
+          "file": "scarlett-brand-overview-bas-relief.pdf",
+          "pages": 7,
+          "contents_links": 5,
+          "sha256": "863ebf33ddd9adc67e4e9999b1e9eeaa348ed002e05bec8b6d15e756e0ff4713"
+        },
+        {
+          "file": "scarlett-brand-overview-colour.pdf",
+          "pages": 7,
+          "contents_links": 5,
+          "sha256": "be7a9c5e3b3ce139eedf5bd55e678f150b5530bc01a004ff1196da7bb0137483"
+        }
+      ]
     }
   }
 }

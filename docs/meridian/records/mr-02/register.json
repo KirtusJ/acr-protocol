@@ -1,0 +1,56 @@
+{
+  "glossary": "A matching assigns a different eligible reviewer to each selected manuscript. A witness is evidence another reader can check. A completion resolves every pending entry in a way consistent with the register. S denotes a group of manuscripts. N(S) denotes all distinct reviewers eligible for at least one manuscript in that group. Vertical bars count the members of a group. The sign ≥ means “at least”.",
+  "case": "MR-02",
+  "claim": "Under the actual eligibility relations at the cutoff, each of the four manuscripts can receive a different eligible reviewer during the same review window.",
+  "discipline": "Mathematics",
+  "modules": [
+    "Scarlett Core",
+    "Scarlett Mathematics"
+  ],
+  "cutoff": "2026-12-03T09:00:00Z",
+  "owner": "Meridian managing editor",
+  "papers": [
+    "Atlas",
+    "Birch",
+    "Cedar",
+    "Delta"
+  ],
+  "reviewers": [
+    "Imani",
+    "Jules",
+    "Noor",
+    "Ravi"
+  ],
+  "matrix": [
+    [
+      "eligible",
+      "eligible",
+      "excluded",
+      "excluded"
+    ],
+    [
+      "eligible",
+      "excluded",
+      "excluded",
+      "excluded"
+    ],
+    [
+      "eligible",
+      "eligible",
+      "eligible",
+      "excluded"
+    ],
+    [
+      "excluded",
+      "excluded",
+      "eligible",
+      "eligible"
+    ]
+  ],
+  "terms": {
+    "eligible": "Confirmed for this manuscript and window.",
+    "excluded": "Ruled out for this manuscript and window.",
+    "pending": "Either eligible or excluded is consistent with the record."
+  },
+  "scope": "Fictional single simultaneous window. Exactly one reviewer per paper. Each reviewer can take at most one paper. All constraints in the exercise are represented by these entries and capacities."
+}

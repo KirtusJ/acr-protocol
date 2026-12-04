@@ -1,0 +1,13 @@
+Meridian review window | MR-01
+
+Glossary
+A matching assigns a different eligible reviewer to each selected manuscript. A witness is evidence another reader can check. A completion resolves every pending entry in a way consistent with the register. S denotes a group of manuscripts. N(S) denotes all distinct reviewers eligible for at least one manuscript in that group. Vertical bars count the members of a group. The sign ≥ means “at least”.
+
+Claim under review
+Under the actual eligibility relations at the cutoff, each of the four manuscripts can receive a different eligible reviewer during the same review window.
+
+Fictional single simultaneous window. Exactly one reviewer per paper. Each reviewer can take at most one paper. All constraints in the exercise are represented by these entries and capacities.
+
+Read eligibility.csv. Yes is recorded as eligible. No is recorded as excluded. A pending cell can take either status. Each submitted row names one paper and one distinct person. The JSON register represents the same grid.
+
+Identify the decisive entries and give a checkable assignment, a shortage, or two compatible completions with different answers. A failed attempt to construct a matching does not decide the claim. The editor retains appointment authority. Evidence cutoff: 2026-12-03T09:00:00Z

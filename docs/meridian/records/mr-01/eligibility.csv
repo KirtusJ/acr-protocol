@@ -1,0 +1,17 @@
+manuscript,reviewer,eligibility
+Atlas,Imani,eligible
+Atlas,Jules,eligible
+Atlas,Noor,excluded
+Atlas,Ravi,excluded
+Birch,Imani,eligible
+Birch,Jules,excluded
+Birch,Noor,excluded
+Birch,Ravi,excluded
+Cedar,Imani,eligible
+Cedar,Jules,eligible
+Cedar,Noor,excluded
+Cedar,Ravi,excluded
+Delta,Imani,excluded
+Delta,Jules,excluded
+Delta,Noor,eligible
+Delta,Ravi,eligible
