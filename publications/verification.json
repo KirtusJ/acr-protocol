@@ -1,7 +1,7 @@
 {
-  "scope": "Linden Statistics case, six-case catalogue, overview contents routes and publication of the four overview reading copies.",
+  "scope": "Offline identification of the four overview PDFs, their page references and file-specific notices.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T03:56:22.604144+00:00",
+  "checked_utc": "2026-12-04T04:08:22.049784+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,8 +56,8 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 25973134,
-      "sha256": "cccd6e57b233c2bf5dc95bbef999a3937672fbdfaf5024420f25feb90d0b3f6d",
+      "bytes": 25977550,
+      "sha256": "c0568926e7ed076b889071159db8cbd793119205a07e1e2fc304c9f5c0c227e5",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
@@ -81,7 +81,12 @@
       },
       "entry_guide": {
         "file": "Start here.html",
-        "sha256": "e2fd129136782d4e154c58883c987034e6771e716fd57365d39131c710ff3407"
+        "sha256": "26f2d3be2931f992333f1257080be525fb6ebf109ee5746266253fe0291e5710"
+      },
+      "printed_copy_index": {
+        "file": "Printed copy index.html",
+        "sha256": "468a2a41e0c599b372429a9a963c9dd3a458736956a5381240a99f7725df2926",
+        "source_register_commit": "06109bc3c83ccbae01a7f08ba72c988aa586a1b8"
       }
     }
   },
@@ -398,7 +403,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 584,
+    "html_pages_checked": 585,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -2779,6 +2784,45 @@
         "https://doi.org/10.1111/j.2517-6161.1951.tb00088.x",
         "https://www.sciencedirect.com/science/article/pii/S0888613X04001124"
       ]
+    },
+    "offline_printed_copy_index": {
+      "index_file": "Printed copy index.html",
+      "source_register_commit": "06109bc3c83ccbae01a7f08ba72c988aa586a1b8",
+      "printed_codes": {
+        "927905": "scarlett-brand-overview-colour.pdf",
+        "586558": "scarlett-brand-overview-bas-relief.pdf",
+        "682455": "acr-overview-red-and-white.pdf",
+        "238512": "acr-overview-bas-relief.pdf"
+      },
+      "pages_verified": 34,
+      "copy_check": {
+        "mode": "offline",
+        "codes": [
+          "927905",
+          "586558",
+          "682455",
+          "238512"
+        ],
+        "page_links": 34,
+        "script_free": true,
+        "controls": [
+          "renamed",
+          "same-size edit",
+          "short file",
+          "clear file",
+          "superseded read"
+        ],
+        "widths": [
+          320,
+          390,
+          768,
+          1280
+        ],
+        "errors": []
+      },
+      "negative_control": "An index with a substituted page destination and a recomputed index digest was rejected.",
+      "statistical_reproduction": "Six unit-test groups passed from the included Linden Statistics workbench.",
+      "scope": "The dated register supplies file-specific notices. A current notice check requires a connection. Physical print and independent reader testing remain open."
     }
   }
 }

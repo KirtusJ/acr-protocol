@@ -401,7 +401,10 @@ def verify_overview_pack(report):
             guide = overview["entry_guide"]
             if guide["file"] != "Start here.html" or sha256(archive.read(guide["file"])).hexdigest() != guide["sha256"]:
                 raise ValueError("The collection entry guide differs.")
-            if sorted(archive.namelist()) != sorted([*expected, *extra, guide["file"], "Publication records.txt", "SHA256SUMS", "West Hall worked case.html"]):
+            from verify_printed_copy_index import verify_printed_copy_index
+            index = overview["printed_copy_index"]
+            verify_printed_copy_index(archive, index, expected)
+            if sorted(archive.namelist()) != sorted([*expected, *extra, guide["file"], index["file"], "Publication records.txt", "SHA256SUMS", "West Hall worked case.html"]):
                 raise ValueError("Overview bundle has unexpected contents.")
             case = archive.read("West Hall worked case.html")
             if sha256(case).hexdigest() != overview["worked_case"]["sha256"]:
