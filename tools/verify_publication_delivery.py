@@ -13,7 +13,8 @@ from urllib.request import Request, urlopen
 
 from verify_publication_study import verify_study
 from verify_reading_copies import verify_readers
-from pdf_contents import check_pdf_contents
+from pdf_contents import check_pdf_contents, pdfium_lock
+from verify_overview_links import verify_overview_links
 from verify_north_quay import verify_north_quay
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,7 +41,9 @@ def remote_digest(url, inspect_tags=False, contents=None):
     if inspect_tags:
         if re.search(r"/publications/(?:acr|scarlett/brand)/[^/]+\.pdf$",url):
             from verify_overview_cover import verify_overview_cover
-            verify_overview_cover(bytes(structure), "/publications/acr/" in url)
+            verify_overview_links(bytes(structure))
+            with pdfium_lock:
+                verify_overview_cover(bytes(structure), "/publications/acr/" in url)
         if "/publications/scarlett/brand/" in url:
             from verify_officers import verify_officers
             verify_officers(bytes(structure), url.rsplit("/", 1)[1])

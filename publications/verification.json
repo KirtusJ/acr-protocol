@@ -1,7 +1,7 @@
 {
-  "scope": "Publication delivery, offline reading and local reporting of reader observations.",
+  "scope": "Publication delivery, overview navigation and tagged PDF link associations.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T07:16:50.889870+00:00",
+  "checked_utc": "2026-12-04T07:24:12.988547+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -3786,6 +3786,55 @@
         "html_pages": 638,
         "internal_link_errors": 0
       }
+    },
+    "tagged_overview_links": {
+      "copies": {
+        "acr-overview-bas-relief.pdf": {
+          "title": "Adversarial Claim Review overview · ACR Protocol v1.0.0 · Bas-relief",
+          "language": "en",
+          "bookmarked_pages": 10,
+          "associated_links": 67,
+          "rejected_controls": [
+            "wrong parent",
+            "wrong tab order",
+            "wrong reference page"
+          ]
+        },
+        "acr-overview-red-and-white.pdf": {
+          "title": "Adversarial Claim Review overview · ACR Protocol v1.0.0 · Red and white",
+          "language": "en",
+          "bookmarked_pages": 10,
+          "associated_links": 67,
+          "rejected_controls": [
+            "wrong parent",
+            "wrong tab order",
+            "wrong reference page"
+          ]
+        },
+        "scarlett-brand-overview-bas-relief.pdf": {
+          "title": "Scarlett Brand overview · Bas-relief",
+          "language": "en",
+          "bookmarked_pages": 7,
+          "associated_links": 29,
+          "rejected_controls": [
+            "wrong parent",
+            "wrong tab order",
+            "wrong reference page"
+          ]
+        },
+        "scarlett-brand-overview-colour.pdf": {
+          "title": "Scarlett Brand overview · Colour",
+          "language": "en",
+          "bookmarked_pages": 7,
+          "associated_links": 29,
+          "rejected_controls": [
+            "wrong parent",
+            "wrong tab order",
+            "wrong reference page"
+          ]
+        }
+      },
+      "limit": "Structure and navigation checks. Independent screen-reader use and physical reproduction require observation."
     }
   }
 }
