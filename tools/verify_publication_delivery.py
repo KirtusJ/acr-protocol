@@ -242,6 +242,28 @@ def verify_collections(report):
 
 
 
+def verify_printed_references(register):
+    entries = json.loads((ROOT / "publications/printed-references.json").read_text(encoding="utf-8"))
+    with request(PORTAL + "/scarlett/p/index.json") as response:
+        if json.load(response) != entries:
+            raise ValueError("The online printed directory differs from the deposited catalogue.")
+    registered = {row["sha256"] for group in register.values() if isinstance(group, list) for row in group}
+    for code, entry in entries.items():
+        address = f"kirtusj.github.io/scarlett/p/{code}/"
+        if not re.fullmatch("[0-9]{6}", code) or entry["pdf"] != f"/scarlett/p/{code}/reading-copy.pdf":
+            raise ValueError(f"Invalid printed reference {code}")
+        with request(PORTAL + entry["pdf"]) as response:
+            data = response.read()
+        digest = sha256(data).hexdigest()
+        if digest != entry["sha256"] or digest not in registered:
+            raise ValueError(f"Unregistered file at printed reference {code}")
+        result = subprocess.run(["pdftotext", "-", "-"], input=data, capture_output=True, check=True)
+        pages = result.stdout.decode("utf-8").rstrip("\r\n\f").split("\f")
+        if len(pages) != entry["pages"] or any(address not in "".join(page.split()) for page in pages):
+            raise ValueError(f"Page count or printed address differs for {code}")
+    print(f"Verified every page in {len(entries)} printed references.", flush=True)
+
+
 def main():
     report = json.loads((ROOT / "publications/verification.json").read_text(encoding="utf-8"))
     records = report["reading_copies"]
@@ -274,6 +296,7 @@ def main():
             print(f"Verified {path}", flush=True)
     print(f"Verified {len(records)} PDFs against the public register and both repository snapshots. Poppler read each published tag tree.")
 
+    verify_printed_references(register)
     verify_collections(report)
     checks = report["current_release_checks"]
     case_dir = "/scarlett/publications/acr/evidence/"

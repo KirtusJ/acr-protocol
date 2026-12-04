@@ -1,0 +1,34 @@
+{
+  "145675": {
+    "path": "publications/scarlett/brand/colour.pdf",
+    "title": "Scarlett Brand overview",
+    "treatment": "Colour",
+    "sha256": "ff23f6402dc827a71866478d2521fd1aafd1077bf68d5dd14b050da4c47649a2",
+    "pages": 7,
+    "pdf": "/scarlett/p/145675/reading-copy.pdf"
+  },
+  "865553": {
+    "path": "publications/scarlett/brand/bas-relief.pdf",
+    "title": "Scarlett Brand overview",
+    "treatment": "Bas-relief",
+    "sha256": "3a810ea4835357cef5aa76df4710c66d7a58e1fdef728a5d08385d67dc971ee0",
+    "pages": 7,
+    "pdf": "/scarlett/p/865553/reading-copy.pdf"
+  },
+  "587424": {
+    "path": "publications/acr/red-and-white.pdf",
+    "title": "ACR Protocol v1.0.0 overview",
+    "treatment": "Red and white",
+    "sha256": "06b7b9d68d36a7d54c37637acb37211058bdd9681139856ecb8a99cbc195a15d",
+    "pages": 10,
+    "pdf": "/scarlett/p/587424/reading-copy.pdf"
+  },
+  "651694": {
+    "path": "publications/acr/bas-relief.pdf",
+    "title": "ACR Protocol v1.0.0 overview",
+    "treatment": "Bas-relief",
+    "sha256": "4ef069fae5d5282446c8972ec56ca48d6acac456266cbb2db28647bf1de04782",
+    "pages": 10,
+    "pdf": "/scarlett/p/651694/reading-copy.pdf"
+  }
+}
