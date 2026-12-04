@@ -94,5 +94,21 @@
     "sha256": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
     "pages": 10,
     "pdf": "/scarlett/p/238512/reading-copy.pdf"
+  },
+  "691069": {
+    "path": "publications/scarlett/brand/colour.pdf",
+    "title": "Scarlett Brand overview",
+    "treatment": "Colour",
+    "sha256": "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24",
+    "pages": 7,
+    "pdf": "/scarlett/p/691069/reading-copy.pdf"
+  },
+  "533089": {
+    "path": "publications/scarlett/brand/bas-relief.pdf",
+    "title": "Scarlett Brand overview",
+    "treatment": "Bas-relief",
+    "sha256": "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967",
+    "pages": 7,
+    "pdf": "/scarlett/p/533089/reading-copy.pdf"
   }
 }
