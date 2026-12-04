@@ -1,0 +1,9 @@
+{
+  "record_id": "NOTE-17",
+  "deposit": "NQ-17",
+  "algorithm": "SHA-256",
+  "expected_sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+  "source": "Note enclosed with the file",
+  "provenance": "The sender supplied this value with the enclosure. The publisher’s register is unavailable to this reviewer, and the sender’s authority to speak for the publisher has not been established.",
+  "evidence_cutoff": "2026-12-03T09:00:00Z"
+}

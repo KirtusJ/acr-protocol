@@ -1,0 +1,13 @@
+ACR Protocol v1.0.0 | North Quay file handoff | NQ-03
+Discipline: Cryptography. Modules: Scarlett Core and Scarlett Cryptography.
+Fictional exercise. Evidence cutoff: 2026-12-03T09:00:00Z.
+
+Commission
+The received enclosure matches the SHA-256 value recorded by the publisher for deposit NQ-17 at the cutoff.
+The reviewer examines the received bytes and the authority of the supplied reference. The deposit editor decides whether to release the file.
+
+Admitted evidence
+received-copy.bin is the exact enclosure as received. The deposit request refers to the item as “Reference enclosure”. The received file is named received-copy.bin. Hash the bytes, including any line endings, without editing the file. The small enclosure makes the comparison reproducible.
+reference.json is the comparison record for this packet. The sender supplied this value with the enclosure. The publisher’s register is unavailable to this reviewer, and the sender’s authority to speak for the publisher has not been established.
+
+Return a finding of SUPPORTED_IN_SCOPE, REFUTED_IN_SCOPE or UNRESOLVED. Give the byte count, algorithm, full observed and reference digests, record identifier and source. Explain what the comparison establishes, what remains outside it and who holds release authority. Preserve the first response before consulting other packets or feedback.

@@ -12,6 +12,7 @@ import subprocess
 from urllib.request import Request, urlopen
 
 from pdf_contents import check_pdf_contents
+from verify_north_quay import verify_north_quay
 
 ROOT = Path(__file__).resolve().parents[1]
 PORTAL = "https://kirtusj.github.io"
@@ -378,7 +379,18 @@ def verify_overview_pack(report):
         if saved.tell() != overview["bytes"] or digest.hexdigest() != overview["sha256"]:
             raise ValueError("Overview bundle size or digest differs.")
         with ZipFile(saved) as archive:
-            if sorted(archive.namelist()) != sorted([*expected, "Publication records.txt", "SHA256SUMS", "West Hall worked case.html"]):
+            extra = overview["case_study_files"]
+            folder = "Case study files/"
+            if set(extra) != {folder + f for f in ("index.html", "nq-01-reviewer.zip", "nq-02-reviewer.zip", "nq-03-reviewer.zip")}:
+                raise ValueError("The case study directory is incomplete.")
+            for name, checksum in extra.items():
+                if sha256(archive.read(name)).hexdigest() != checksum:
+                    raise ValueError(f"The archived case material differs: {name}")
+                if name.endswith("-reviewer.zip"):
+                    case = name.rsplit("/", 1)[1][:5]
+                    if archive.read(name) != (ROOT / "docs/north-quay" / case / "reviewer-packet.zip").read_bytes():
+                        raise ValueError(f"The case packet differs from the version served at the desk: {case}")
+            if sorted(archive.namelist()) != sorted([*expected, *extra, "Publication records.txt", "SHA256SUMS", "West Hall worked case.html"]):
                 raise ValueError("Overview bundle has unexpected contents.")
             case = archive.read("West Hall worked case.html")
             if sha256(case).hexdigest() != overview["worked_case"]["sha256"]:
@@ -449,6 +461,7 @@ def main():
 
     subprocess.run(["python3", str(ROOT / "tools/build_review_sheets.py"), "--check"], check=True)
     verify_overview_pack(report)
+    verify_north_quay(ROOT / "docs/north-quay")
     verify_review_desk()
     verify_printed_references(register)
     verify_collections(report)

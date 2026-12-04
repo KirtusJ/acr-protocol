@@ -1,7 +1,7 @@
 {
-  "scope": "Executive comprehension study materials, cross-references to the full and partial West Hall records, and offline delivery of the four current overview PDFs. Materials and delivery were checked; no reader results were collected.",
+  "scope": "Discipline-specific ACR demonstrations, West Hall assessor controls, release of the North Quay byte-comparison cases and direct library access to the four overview PDFs.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T02:31:41.551805+00:00",
+  "checked_utc": "2026-12-04T02:55:41.635263+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,8 +56,8 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 24321515,
-      "sha256": "8aa21369a9697218ea548a82a40f28c8ad217760b0ad9c6830eb7610ac5a1faa",
+      "bytes": 24326589,
+      "sha256": "e5cb1f5863be9ece2a7772a08a0f3098be9abb4ca598e4d7de72f76d1a2236f5",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
@@ -67,6 +67,12 @@
       "worked_case": {
         "file": "West Hall worked case.html",
         "sha256": "62f3b25f173496e6cc731ce7e210bcee5a871d2441b6083b74ba518c5fd0f315"
+      },
+      "case_study_files": {
+        "Case study files/nq-01-reviewer.zip": "1abf42406b71a222ebb8a1d2890769a37a7c4a2cbc1c06722f183624f34d197a",
+        "Case study files/nq-02-reviewer.zip": "904dcb06109a934a18708ce6524b13aea741aac72316de5034bee1483d2a0d4b",
+        "Case study files/nq-03-reviewer.zip": "ea6d6c223c1f44b31dc93c6353e93afd61bb7760d53c0c51782a591888196ad9",
+        "Case study files/index.html": "b0ef39dfb52b4f3eca3aafc5c39f0a14ad75f5fa3cc2860111e0e5d550f2deee"
       }
     }
   },
@@ -383,7 +389,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 556,
+    "html_pages_checked": 560,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -1159,8 +1165,8 @@
       "downloads": [
         {
           "path": "/scarlett/publications/acr/evaluation/west-hall/index.html",
-          "sha256": "0531aa457d028a5fb447b356a031e6a1ca71a7d43fa66cbb8da4e620867fbfd3",
-          "bytes": 6101
+          "sha256": "5544f5cce97f5a18a8943d3d370c05356c2631872eaa9792d1041e8cafc53b8c",
+          "bytes": 6569
         },
         {
           "path": "/scarlett/publications/acr/evaluation/west-hall/wh-01.txt",
@@ -1179,8 +1185,8 @@
         },
         {
           "path": "/scarlett/publications/acr/evaluation/west-hall/worksheet.html",
-          "sha256": "d54716f3c56576970deec07a69bc167240693a866dd3b43989ddd9e272f64579",
-          "bytes": 18610
+          "sha256": "005df0884bc7077fd3e1b504ced58361051a962ce8ff20dcf022807544a395e2",
+          "bytes": 20662
         },
         {
           "path": "/scarlett/publications/acr/evaluation/west-hall/wh-03-worked-assessment.json",
@@ -1963,6 +1969,192 @@
       "browser_print": "Four participant prints across A4 and Letter and the US Letter executive walkthrough each occupied one page.",
       "assessor": "Codex",
       "study_status": "Materials available. No participant responses collected or comparative outcomes estimated in this publication review."
+    },
+    "dual_case_review": {
+      "West Hall": {
+        "discipline": "Science",
+        "modules": [
+          "Scarlett Core",
+          "Scarlett Science"
+        ],
+        "source_checks": {
+          "WH-01": {
+            "finding": "REFUTED_IN_SCOPE",
+            "placement": "M2",
+            "required": [
+              "C17",
+              "C18",
+              "C19"
+            ],
+            "visible": [
+              "C17",
+              "C18",
+              "C19"
+            ]
+          },
+          "WH-02": {
+            "finding": "UNRESOLVED",
+            "placement": "M2",
+            "required": [
+              "C17",
+              "C18"
+            ],
+            "visible": [
+              "C17",
+              "C18"
+            ]
+          },
+          "WH-03": {
+            "finding": "SUPPORTED_IN_SCOPE",
+            "placement": "M3",
+            "required": [
+              "C17"
+            ],
+            "visible": [
+              "C17",
+              "C18",
+              "C19"
+            ]
+          }
+        },
+        "worksheet": "The three record checks retain their historical coverage rule. Repeated, additional visible and unavailable check citations are separately reported. Reasoning, scope and authority remain assessor judgments.",
+        "reference_packets_unchanged": true,
+        "comparison_source_commit": "32ca5b1b0c0e262a0523b14d46df3a69944858c6",
+        "limits": "Digest agreement identifies deposited bytes. It does not identify what a person received or establish prior exposure. The export time is not the evidence cutoff."
+      },
+      "North Quay": {
+        "discipline": "Cryptography",
+        "modules": [
+          "Scarlett Core",
+          "Scarlett Cryptography"
+        ],
+        "site": "https://kirtusj.github.io/acr-protocol/north-quay/",
+        "byte_checks": [
+          {
+            "case": "NQ-01",
+            "bytes": 3,
+            "observed": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            "reference": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            "controlled": true,
+            "record": "DR-17",
+            "packet_sha256": "1abf42406b71a222ebb8a1d2890769a37a7c4a2cbc1c06722f183624f34d197a"
+          },
+          {
+            "case": "NQ-02",
+            "bytes": 4,
+            "observed": "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb",
+            "reference": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            "controlled": true,
+            "record": "DR-17",
+            "packet_sha256": "904dcb06109a934a18708ce6524b13aea741aac72316de5034bee1483d2a0d4b"
+          },
+          {
+            "case": "NQ-03",
+            "bytes": 3,
+            "observed": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            "reference": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            "controlled": false,
+            "record": "NOTE-17",
+            "packet_sha256": "ea6d6c223c1f44b31dc93c6353e93afd61bb7760d53c0c51782a591888196ad9"
+          }
+        ],
+        "scope": "SHA-256 comparisons over issued enclosures, verified with a known input and one trailing-line-feed control. Publication authority and authenticity of a real-world custodian are outside the example."
+      },
+      "entry_screen": {
+        "before": [
+          {
+            "width": 320,
+            "height": 568,
+            "overview_link_bottoms": [
+              2686,
+              621
+            ]
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "overview_link_bottoms": [
+              2297,
+              555
+            ]
+          },
+          {
+            "width": 768,
+            "height": 1024,
+            "overview_link_bottoms": [
+              1780,
+              437
+            ]
+          },
+          {
+            "width": 1280,
+            "height": 800,
+            "overview_link_bottoms": [
+              1720,
+              566
+            ]
+          }
+        ],
+        "after": [
+          {
+            "width": 320,
+            "height": 568,
+            "overview_link_bottoms": [
+              296,
+              415
+            ]
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "overview_link_bottoms": [
+              277,
+              377
+            ]
+          },
+          {
+            "width": 768,
+            "height": 1024,
+            "overview_link_bottoms": [
+              356,
+              356
+            ]
+          },
+          {
+            "width": 1280,
+            "height": 800,
+            "overview_link_bottoms": [
+              394,
+              394
+            ]
+          }
+        ],
+        "meaning": "Bottom of each overview link in CSS pixels at the selected viewports, measured from the top of the page. Browser automation with scripts disabled."
+      },
+      "overview_reading_copies": [
+        {
+          "name": "acr-overview-bas-relief.pdf",
+          "sha256": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
+          "pages": 10
+        },
+        {
+          "name": "acr-overview-red-and-white.pdf",
+          "sha256": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
+          "pages": 10
+        },
+        {
+          "name": "scarlett-brand-overview-bas-relief.pdf",
+          "sha256": "863ebf33ddd9adc67e4e9999b1e9eeaa348ed002e05bec8b6d15e756e0ff4713",
+          "pages": 7
+        },
+        {
+          "name": "scarlett-brand-overview-colour.pdf",
+          "sha256": "be7a9c5e3b3ce139eedf5bd55e678f150b5530bc01a004ff1196da7bb0137483",
+          "pages": 7
+        }
+      ],
+      "assessor": "Codex",
+      "empirical_status": "Related variants of two public fictional cases. No independent reader trials or protocol effectiveness estimate."
     }
   }
 }

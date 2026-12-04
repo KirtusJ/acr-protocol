@@ -1,0 +1,9 @@
+{
+  "record_id": "DR-17",
+  "deposit": "NQ-17",
+  "algorithm": "SHA-256",
+  "expected_sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+  "source": "Publisher deposit register",
+  "provenance": "The commission admits this extract from the publisher’s register, supplied by the records custodian responsible for deposit NQ-17.",
+  "evidence_cutoff": "2026-12-03T09:00:00Z"
+}

@@ -1,0 +1,17 @@
+.quay .eyebrow{color:#523376}
+.quay .mast{border-bottom:4px solid #68429b}
+.quay .source{margin:1.2rem 0;display:grid;grid-template-columns:minmax(8.5rem,1fr) minmax(0,3fr);border-top:2px solid #34214f}
+.quay .source dt,.quay .source dd{border-bottom:1px solid #d8d2e1;margin:0;padding:.6rem .35rem}
+.quay .source dt{font-weight:650}
+.quay .source code,.quay .observed dd{overflow-wrap:anywhere}
+.quay .packet-links,.quay .case-list{display:flex;gap:.75rem 1.3rem;flex-wrap:wrap;margin:1rem 0}
+.quay .case-list{display:grid;padding-left:1.2rem}
+.quay #lab{border-block:1px solid #c5b9d0;margin:1.7rem 0;padding:0 0 1.2rem}
+.quay .primary{background:#34214f;margin:.7rem 0}
+.quay .primary:focus-visible{outline:3px solid #097788}
+.quay #finding-form fieldset{display:grid;gap:.52rem;padding:1rem;margin:1rem 0;border:1px solid #b5a6c5}
+.quay #finding-form label,.quay textarea{display:block}
+.quay textarea{width:100%;margin-top:.4rem}
+.quay #handoff h3{margin-top:1rem}
+@media(max-width:500px){.quay .source{display:block}.quay .source dt{padding-bottom:0;border:0}.quay .source dd{padding-top:.2rem}}
+@media print{.quay #lab,.quay .packet-links,.quay .sheet-links{display:none}.quay .source{font-size:9.5pt}.quay .source code{font-size:8pt}}
