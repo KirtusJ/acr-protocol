@@ -1,7 +1,7 @@
 {
-  "scope": "Current Scarlett and ACR publications, their supporting records and the scope of permissions in the Personal reading copies and offline collections.",
+  "scope": "Publication library, recovery of the exact page cited on a printed overview and the scope of Scarlett Personal.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T05:55:28.715828+00:00",
+  "checked_utc": "2026-12-04T06:15:00.488535+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,8 +11,8 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 52839508,
-        "sha256": "c8de8feb9c9856c1092bcc006e2ed9ff015736253b0fb8be874d18e9e16cfba7",
+        "bytes": 52853803,
+        "sha256": "4093ac8fc7e6b018aa839deec6a58db89e7be68f03950ea8e9531446ad21c136",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -53,8 +53,8 @@
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 29920187,
-        "sha256": "6ec47300ec2e1c3a4d9ff8969f629a8f9cf86425428fa35e859c88952ca9ba31",
+        "bytes": 29934276,
+        "sha256": "d410b318d614108c1409f6d59e2352f5f6d0465d8677022774f75a7c723d38a8",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -97,8 +97,8 @@
     "overview_collections": {
       "colour": {
         "path": "/scarlett/publications/documents/collections/colour-overviews.zip",
-        "bytes": 15691657,
-        "sha256": "409138280402d8c2c06d0f245c1c5f4673a175e292d96e0c225ec554a33cf82e",
+        "bytes": 15693407,
+        "sha256": "4fc4bfe750b4c4c7847daaac0d479ba2c7b5592117ccb12d3b4854af0c1b97ef",
         "pdfs": {
           "acr-overview-red-and-white.pdf": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122",
           "scarlett-brand-overview-colour.pdf": "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24"
@@ -125,15 +125,15 @@
         },
         "printed_copy_index": {
           "file": "Printed copy index.html",
-          "sha256": "5c1b0ecf2576a5c0e191076f1719ccf6ccbf0da897b4d0e9a992460df6f1f276",
+          "sha256": "fbfd8dec127995b6a3fa148b45eeff6dbfdf2365c99d76cb58fee60f79af5eaf",
           "source_register_sha256": "bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9",
           "source_register_url": "https://kirtusj.github.io/scarlett/verify/snapshots/bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9.json"
         }
       },
       "bas-relief": {
         "path": "/scarlett/publications/documents/collections/bas-relief-overviews.zip",
-        "bytes": 9179151,
-        "sha256": "517145a79e33814f37f7008021ed3299cba3f5b25096b794be5e57f26a0a5dd4",
+        "bytes": 9180901,
+        "sha256": "27eb675fa4bc36467f60f653eb6f6825c1a0957d87cc0245c3deb8d316ef1f3b",
         "pdfs": {
           "acr-overview-bas-relief.pdf": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
           "scarlett-brand-overview-bas-relief.pdf": "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967"
@@ -160,7 +160,7 @@
         },
         "printed_copy_index": {
           "file": "Printed copy index.html",
-          "sha256": "d049f4678db6021c0090e681a77430d0efef2cc420f806e853b5e58f9aa6f71d",
+          "sha256": "bb97210cc52cd7baab0e4c0707409ce967f5b7d0819c062bdcb272e83304e62e",
           "source_register_sha256": "bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9",
           "source_register_url": "https://kirtusj.github.io/scarlett/verify/snapshots/bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9.json"
         }
@@ -3297,6 +3297,133 @@
       ],
       "paired_pages_with_matching_substance": 79,
       "source_digest_negative_control": "A substituted rights-text digest was rejected."
+    },
+    "printed_page_lookup": {
+      "registered_printed_codes": 16,
+      "current_printed_codes": 4,
+      "archived_printed_codes": 12,
+      "registered_pages": 136,
+      "lookup_url": "https://kirtusj.github.io/scarlett/p/#find-page",
+      "included_pdf_codes_per_offline_index": 2,
+      "application_sha256": "b88e733deb2feac47111a29a97909f66c8ccd59452012323f5e7f506d9467331",
+      "pages_compared_with_pdf_footers": 136,
+      "wrong_archive_bindings_rejected": 4,
+      "bas_relief_pages_rendered_and_checked_neutral": 17,
+      "browser_tasks": {
+        "results": [
+          {
+            "width": 360,
+            "individualCommercialDraft": true
+          },
+          {
+            "width": 360,
+            "firstScreenPdfLinks": 4
+          },
+          {
+            "width": 360,
+            "onlinePagesChecked": 1,
+            "invalidInputs": 5,
+            "archivedHandoff": true
+          },
+          {
+            "width": 360,
+            "slug": "colour",
+            "sameSizeModifiedPdfRejected": true
+          },
+          {
+            "width": 360,
+            "slug": "colour",
+            "bundle": "overviews",
+            "offlineLookup": true
+          },
+          {
+            "width": 360,
+            "slug": "colour",
+            "bundle": "collection",
+            "offlineLookup": true
+          },
+          {
+            "width": 360,
+            "slug": "bas-relief",
+            "sameSizeModifiedPdfRejected": true
+          },
+          {
+            "width": 360,
+            "slug": "bas-relief",
+            "bundle": "overviews",
+            "offlineLookup": true
+          },
+          {
+            "width": 360,
+            "slug": "bas-relief",
+            "bundle": "collection",
+            "offlineLookup": true
+          },
+          {
+            "width": 1280,
+            "individualCommercialDraft": true
+          },
+          {
+            "width": 1280,
+            "firstScreenPdfLinks": 4
+          },
+          {
+            "width": 1280,
+            "onlinePagesChecked": 136,
+            "invalidInputs": 5,
+            "archivedHandoff": true
+          },
+          {
+            "width": 1280,
+            "slug": "colour",
+            "sameSizeModifiedPdfRejected": true
+          },
+          {
+            "width": 1280,
+            "slug": "colour",
+            "bundle": "overviews",
+            "offlineLookup": true
+          },
+          {
+            "width": 1280,
+            "slug": "colour",
+            "bundle": "collection",
+            "offlineLookup": true
+          },
+          {
+            "width": 1280,
+            "slug": "bas-relief",
+            "sameSizeModifiedPdfRejected": true
+          },
+          {
+            "width": 1280,
+            "slug": "bas-relief",
+            "bundle": "overviews",
+            "offlineLookup": true
+          },
+          {
+            "width": 1280,
+            "slug": "bas-relief",
+            "bundle": "collection",
+            "offlineLookup": true
+          }
+        ],
+        "staticDirectory": true
+      },
+      "limits": "The tests cover file identity and browser behaviour. Independent reader comprehension and reproduction on an office printer require separate observation."
+    },
+    "personal_source_scope": {
+      "licence_sha256": "f41e5218a52e121b9a759994c39a1e9c9acc034fd9e3fad0d04a5f2adecaef6a",
+      "zip_sha256": "f6e033dcf6a8a35e39e9ebbfb68cc9a795f86aad9149e5911bf919783db00d50",
+      "manuscripts": 14,
+      "verified_pages": [
+        "index.html",
+        "technology/index.html",
+        "products/index.html",
+        "pricing/index.html",
+        "pricing/quote/index.html"
+      ],
+      "permission": "Individual, independent, noncommercial use. Client, business and organizational work requires a written Commercial or Enterprise agreement, including unpaid evaluations. Existing independent grants retain their terms."
     }
   }
 }

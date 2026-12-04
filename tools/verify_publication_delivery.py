@@ -255,6 +255,7 @@ def verify_collections(report):
             with ZipFile(local) as archive:
                 pages = {row["name"]: row["pages"] for row in report["reading_copies"] if row["name"] in expected}
                 verify_directory(archive, entry, pages)
+                check_extracted_lookup(archive.read(entry["offline_index"]).decode("utf-8"), expected)
                 members = archive.namelist()
                 source_members = {"acr-method/" + n for n in sources} | {"acr-method/SHA256SUMS"}
                 expected_members = set(expected) | {"SHA256SUMS", entry["offline_index"]} | source_members | set(permissions)
@@ -362,11 +363,67 @@ class PrintedSections(HTMLParser):
             self.anchor = None
 
 
+class PrintedPageData(HTMLParser):
+    """Read only the JSON inventory used by the printed-page form."""
+
+    def __init__(self, markup, coverage):
+        super().__init__()
+        self.capture = False
+        self.blocks = []
+        self.feed(markup)
+        self.close()
+        if len(self.blocks) != 1:
+            raise ValueError("Expected one printed-page lookup inventory.")
+        payload = json.loads(self.blocks[0])
+        if payload["coverage"] != coverage:
+            raise ValueError("Printed-page lookup declares the wrong coverage.")
+        self.copies = payload["copies"]
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "script" and dict(attrs).get("id") == "printed-page-data":
+            self.capture = True
+            self.blocks.append("")
+
+    def handle_data(self, text):
+        if self.capture:
+            self.blocks[-1] += text
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.capture = False
+
+
+def check_lookup_copy(copy, code, entry, pdf, record, current):
+    metadata = (entry["title"], entry["treatment"], pdf, record, current)
+    if (copy["title"], copy["treatment"], copy["pdf"], copy["record"], copy["current"]) != metadata:
+        raise ValueError(f"Printed-page lookup identifies a different copy for {code}.")
+    headings = copy["headings"]
+    if len(headings) != entry["pages"] or headings[:2] != ["Cover and publication record", "Table of contents"]:
+        raise ValueError(f"Incomplete page directory for {code}.")
+
+
+def check_extracted_lookup(markup, expected):
+    copies = PrintedPageData(markup, "offline").copies
+    entries = json.loads((ROOT / "publications/printed-references.json").read_text(encoding="utf-8"))
+    files = {digest: name for name, digest in expected.items()}
+    codes = {code for code, entry in entries.items() if entry["sha256"] in files}
+    if len(codes) != 2 or codes != set(copies):
+        raise ValueError("Offline lookup must resolve exactly the supplied ACR and Scarlett overviews.")
+    for code in codes:
+        entry = entries[code]
+        record = f"{PORTAL}/scarlett/p/{code}/#publication-status"
+        check_lookup_copy(copies[code], code, entry, files[entry["sha256"]], record, True)
+
+
 def verify_printed_references(register):
     entries = json.loads((ROOT / "publications/printed-references.json").read_text(encoding="utf-8"))
     with request(PORTAL + "/scarlett/p/index.json") as response:
         if json.load(response) != entries:
             raise ValueError("The online printed directory differs from the deposited catalogue.")
+    with request(PORTAL + "/scarlett/p/") as response:
+        lookup = PrintedPageData(response.read().decode("utf-8"), "all").copies
+    if set(lookup) != set(entries):
+        raise ValueError("Printed-page search is missing a code or includes an unregistered copy.")
     registered = {row["sha256"]: row for group in register.values() if isinstance(group, list) for row in group}
     for code, entry in entries.items():
         address = f"kirtusj.github.io/scarlett/p/{code}/"
@@ -387,6 +444,13 @@ def verify_printed_references(register):
         sections.close()
         if sections.sections != 1:
             raise ValueError(f"Expected one section directory for {code}")
+        copy = lookup[code]
+        check_lookup_copy(copy, code, entry, entry["pdf"], f"/scarlett/p/{code}/#publication-status",
+                          registered[digest]["current"])
+        for section in sections.entries:
+            page = section["page"]
+            if page > 2 and copy["headings"][page - 1] != section["title"]:
+                raise ValueError(f"Lookup heading disagrees with page {page} of {code}.")
         check_pdf_contents(data, sections.entries)
         result = subprocess.run(["pdftotext", "-", "-"], input=data, capture_output=True, check=True)
         pages = result.stdout.decode("utf-8").rstrip("\r\n\f").split("\f")
@@ -446,6 +510,7 @@ def verify_treatment_pack(report, treatment, overview):
             from verify_printed_copy_index import verify_printed_copy_index
             index = overview["printed_copy_index"]
             verify_printed_copy_index(archive, index, expected)
+            check_extracted_lookup(archive.read(index["file"]).decode("utf-8"), expected)
             if sorted(archive.namelist()) != sorted([*expected, *extra, guide["file"], index["file"], "Publication records.txt", "SHA256SUMS", "West Hall worked case.html"]):
                 raise ValueError("Overview bundle has unexpected contents.")
             case = archive.read("West Hall worked case.html")
