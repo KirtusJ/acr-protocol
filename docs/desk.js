@@ -22,7 +22,16 @@
   function sourceRow(parent, cells, type, group, selected) {
     const label = document.createElement('label'); label.className='source-row';
     const input = document.createElement('input'); input.type=type; input.name=group; input.value=cells[0]; input.checked=selected;
-    label.append(input, make('strong',cells[0]), make('span',cells.slice(1).join(' · '))); parent.append(label);
+    const headings = group === 'placement' ? ['Proof', 'Position', 'Object', 'Intended use'] : ['Object', 'Intended use', 'Recorded words'];
+    const fields = document.createElement('span');
+    fields.className = 'record-fields';
+    for (const [index, heading] of headings.entries()) {
+      const field = document.createElement('span');
+      field.append(make('small', heading), make('span', cells[index + 1]));
+      fields.append(field);
+    }
+    label.append(input, make('strong',cells[0]), fields);
+    parent.append(label);
   }
   function storeInputs() {
     if (!state) return;
@@ -42,7 +51,7 @@
     if(!Object.hasOwn(packets,id))return;
     active=packets[id]; if(!drafts.has(id))drafts.set(id,blank());state=drafts.get(id);
     el('welcome').hidden=true;el('desk').hidden=false;el('packet-ref').textContent=id+' / Proof B';el('case-title').textContent=labels[id];
-    el('claim').textContent=active.claim;el('packet').href=active.source;el('extent').textContent=active.extent;
+    el('claim').textContent=active.claim;el('packet').href='cases/'+id.toLowerCase()+'/';el('extent').textContent=active.extent;
     el('placements').replaceChildren();el('checks').replaceChildren();
     active.placements.forEach(row=>sourceRow(el('placements'),row,'radio','placement',row[0]===state.placement));
     active.checks.forEach(row=>sourceRow(el('checks'),row,'checkbox','check',state.checks.includes(row[0])));
@@ -70,11 +79,46 @@
     el('your-reason').textContent='Reasoning: '+response.reason;el('your-limit').textContent='Scope: '+response.scope_limit;
     el('response-detail').open=false;step(2);
   }
-  for(const trigger of document.querySelectorAll('[data-case]')){
-    trigger.hidden=false;trigger.addEventListener('click',event=>{event.preventDefault();openCase(trigger.dataset.case);});
+  function caseURL(id) {
+    const url = new URL(location.href);
+    url.hash = '';
+    if (id) url.searchParams.set('case', id);
+    else url.searchParams.delete('case');
+    return url;
   }
+  function route() {
+    const id = new URL(location.href).searchParams.get('case');
+    if (id && Object.hasOwn(packets, id)) {
+      openCase(id);
+    } else {
+      el('desk').hidden = true;
+      el('welcome').hidden = false;
+      if (active) el('welcome').querySelector('button').focus();
+    }
+  }
+  function navigate(id) {
+    storeInputs();
+    history.pushState(null, '', caseURL(id));
+    route();
+  }
+  for (const trigger of document.querySelectorAll('[data-case]')) {
+    trigger.hidden = false;
+    if (trigger.tagName === 'A') trigger.href = caseURL(trigger.dataset.case);
+    trigger.addEventListener('click', event => {
+      if (event.ctrlKey || event.shiftKey || event.altKey || event.metaKey) return;
+      event.preventDefault();
+      navigate(trigger.dataset.case);
+    });
+  }
+  window.addEventListener('popstate', () => {
+    const current = new URL(location.href).searchParams.get('case');
+    if (!el('desk').hidden && current === active?.id) return;
+    storeInputs();
+    route();
+  });
   document.querySelector('a[href="#sources"]').addEventListener('click',()=>{el('sources').querySelector('details').open=true;});
-  el('cases').addEventListener('click',()=>{storeInputs();el('desk').hidden=true;el('welcome').hidden=false;el('welcome').querySelector('button').focus();});
+  el('cases').addEventListener('click',()=>navigate(null));
+  route();
   el('to-finding').addEventListener('click',()=>{
     storeInputs();
     if(!state.placement||!state.checks.length){

@@ -363,6 +363,28 @@ def verify_printed_references(register):
     print(f"Verified every page in {len(entries)} printed references.", flush=True)
 
 
+def verify_overview_pack(report):
+    overview = report["document_library"]["overview_collection"]
+    libraries = ("/scarlett/publications/acr/", "/scarlett/publications/scarlett/brand/")
+    expected = {row["name"]: row["sha256"] for row in report["reading_copies"]
+                if row["path"].rsplit("/", 1)[0] + "/" in libraries}
+    if len(expected) != 4 or overview["pdfs"] != expected:
+        raise ValueError("Overview bundle disagrees with the four current overview copies.")
+    with request(PORTAL + overview["path"]) as response, TemporaryFile() as saved:
+        digest = sha256()
+        for block in iter(lambda: response.read(1024 * 1024), b""):
+            saved.write(block)
+            digest.update(block)
+        if saved.tell() != overview["bytes"] or digest.hexdigest() != overview["sha256"]:
+            raise ValueError("Overview bundle size or digest differs.")
+        with ZipFile(saved) as archive:
+            if sorted(archive.namelist()) != sorted([*expected, "Publication records.txt", "SHA256SUMS"]):
+                raise ValueError("Overview bundle has unexpected contents.")
+            for name, checksum in expected.items():
+                if sha256(archive.read(name)).hexdigest() != checksum:
+                    raise ValueError(f"Overview copy differs: {name}")
+
+
 def verify_review_desk():
     """Confirm both public desks serve the deposited application and source packets."""
     source = ROOT / "docs"
@@ -422,6 +444,8 @@ def main():
             print(f"Verified {path}", flush=True)
     print(f"Verified {len(records)} PDFs against the public register and both repository snapshots. Poppler read each published tag tree.")
 
+    subprocess.run(["python3", str(ROOT / "tools/build_review_sheets.py"), "--check"], check=True)
+    verify_overview_pack(report)
     verify_review_desk()
     verify_printed_references(register)
     verify_collections(report)
