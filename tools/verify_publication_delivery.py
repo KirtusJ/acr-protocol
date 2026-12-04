@@ -38,6 +38,9 @@ def remote_digest(url, inspect_tags=False, contents=None):
             if inspect_tags:
                 structure.extend(chunk)
     if inspect_tags:
+        if re.search(r"/publications/(?:acr|scarlett/brand)/[^/]+\.pdf$",url):
+            from verify_overview_cover import verify_overview_cover
+            verify_overview_cover(bytes(structure), "/publications/acr/" in url)
         if "/publications/scarlett/brand/" in url:
             from verify_officers import verify_officers
             verify_officers(bytes(structure), url.rsplit("/", 1)[1])

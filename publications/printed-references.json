@@ -126,5 +126,21 @@
     "sha256": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
     "pages": 10,
     "pdf": "/scarlett/p/338327/reading-copy.pdf"
+  },
+  "815729": {
+    "path": "publications/acr/red-and-white.pdf",
+    "title": "ACR Protocol v1.0.0 overview",
+    "treatment": "Red and white",
+    "sha256": "b830268cf9322fa23bfa64fb2c337a2ff095744c0d9fd0397ed5777b475aef8f",
+    "pages": 10,
+    "pdf": "/scarlett/p/815729/reading-copy.pdf"
+  },
+  "610347": {
+    "path": "publications/acr/bas-relief.pdf",
+    "title": "ACR Protocol v1.0.0 overview",
+    "treatment": "Bas-relief",
+    "sha256": "721d3c063a8d1ef83ac8cf98256576bd0cd403d8171113763ebd9f69f8c51d7e",
+    "pages": 10,
+    "pdf": "/scarlett/p/610347/reading-copy.pdf"
   }
 }
