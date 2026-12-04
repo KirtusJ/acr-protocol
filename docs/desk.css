@@ -40,3 +40,9 @@
 @media print{.reader-study dl dt,.reader-study h2{break-after:avoid}.reader-study li,.reader-study dd{break-inside:avoid}}
 
 @media print{.worked .lead{font-size:12pt;line-height:1.28;margin:.6rem 0}.worked .case-reference ul{margin:.2rem 0;padding-left:1rem}.worked .case-reference{break-inside:avoid}.worked h2{margin:.65rem 0 .2rem}.worked dl{margin:.5rem 0}.worked .sheet-main footer{padding:.3rem 0}}
+
+.flagship.hero{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;gap:clamp(2rem,5vw,5rem)}
+.flagship .lead{margin:1.2rem 0 .9rem}.flagship .hero-copy>p{max-width:52ch}.flagship h1{font-size:clamp(3rem,6.2vw,5.9rem)}
+.desk-actions{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.25rem;margin-top:1.35rem}.desk-actions .primary{text-decoration:none}
+.relay-proof{border:1px solid var(--line);background:white}.relay-proof img{width:100%;height:auto;display:block}.relay-proof figcaption{padding:clamp(1rem,2.5vw,2rem)}.relay-proof h2{font:400 clamp(1.45rem,2.8vw,2.25rem)/1.2 Bodoni,Georgia,serif}.relay-proof dl{margin:1rem 0}.relay-proof dl div{padding:.4rem 0;border-top:1px solid var(--line)}.relay-proof dt{color:var(--muted)}.relay-proof dd{margin:0;font-weight:600}#west-hall .start{margin-top:1rem}
+@media(max-width:760px){.flagship.hero{grid-template-columns:1fr;gap:1.25rem}}

@@ -3,6 +3,7 @@
   const el = id => document.getElementById(id);
   const packets = window.WEST_HALL;
   const stages = ['evidence', 'assessment', 'handoff'];
+  const homeTitle = document.title;
   let active, state, stage;
   const drafts = new Map();
   const make = (tag, text) => { const node = document.createElement(tag); node.textContent = text; return node; };
@@ -89,11 +90,13 @@
   function route() {
     const id = new URL(location.href).searchParams.get('case');
     if (id && Object.hasOwn(packets, id)) {
+      document.title = 'West Hall ' + id + ' · ACR Review Desk';
       openCase(id);
     } else {
       el('desk').hidden = true;
       el('welcome').hidden = false;
-      if (active) el('welcome').querySelector('button').focus();
+      document.title = homeTitle;
+      if (active) el('choices').querySelector('[data-case="' + active.id + '"]').focus();
     }
   }
   function navigate(id) {

@@ -1,7 +1,7 @@
 {
-  "scope": "Scarlett product catalogue, tier pricing, Personal source distribution, Relay Newswire homepage feature and publication access.",
+  "scope": "Research publications, editorial and quotation enquiries, the ACR Review Desk and institutional identification on ACR overviews.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T05:00:39.648670+00:00",
+  "checked_utc": "2026-12-04T05:20:13.861897+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,8 +11,8 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 52845741,
-        "sha256": "9fa10dadc0a326e5ab9cb734185a369f27a81fdfd42c75f6867072a5ce8f55a2",
+        "bytes": 52846340,
+        "sha256": "2f4d294d87ddc0c89fb7386efb84689d9d68935b35239738a4dd3c5221124425",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -33,8 +33,8 @@
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 29926631,
-        "sha256": "df725a611bb0ed7d8d080396d1f813ae61a4d680a38c2ff00cc838651b6fff2e",
+        "bytes": 29926973,
+        "sha256": "f3c8d45c04d8a1875f9e2d6db5403f0ccaec4861a007dff44a13610bf8cf1c96",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -56,11 +56,11 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 22810531,
-      "sha256": "9672a3615c0ddb2dea95d61c185bb86939a6c51f0afac4a0a59118cf46b019fd",
+      "bytes": 22811574,
+      "sha256": "965e2f3bc7f90019c53a967b933c82b8133b215058be70b1a152f63d1e421c04",
       "pdfs": {
-        "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
-        "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
+        "acr-overview-red-and-white.pdf": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122",
+        "acr-overview-bas-relief.pdf": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
         "scarlett-brand-overview-colour.pdf": "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24",
         "scarlett-brand-overview-bas-relief.pdf": "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967"
       },
@@ -82,13 +82,13 @@
       },
       "entry_guide": {
         "file": "Start here.html",
-        "sha256": "13b43fe9d575822d91ffe223be531e5698dabf0a835748993fbbe8afbc5cf3cb"
+        "sha256": "b24a1e758036cd6466f19a1d33f63b5b180e862e4e9b6857140e580800a95fba"
       },
       "printed_copy_index": {
         "file": "Printed copy index.html",
-        "sha256": "f050fe207532509b7f86f2c01580ddb50533ebb35c373edaaabefe92bf80682d",
-        "source_register_sha256": "64745dd3b8dd663730a34bde9c42d301320b4b7699d7d37f70798ff3ab4bb7e8",
-        "source_register_url": "https://kirtusj.github.io/scarlett/verify/snapshots/64745dd3b8dd663730a34bde9c42d301320b4b7699d7d37f70798ff3ab4bb7e8.json"
+        "sha256": "c51e013a1ee7c3ba1567326f98d3574ae885c07a5f40d0243da8cee5b47793ea",
+        "source_register_sha256": "bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9",
+        "source_register_url": "https://kirtusj.github.io/scarlett/verify/snapshots/bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9.json"
       }
     }
   },
@@ -265,14 +265,14 @@
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
+      "sha256": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
+      "sha256": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
       "pages": 10
     },
     {
@@ -401,11 +401,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 472,
+    "registered_saved_copies": 474,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 595,
+    "html_pages_checked": 606,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -655,7 +655,7 @@
       "Statistics"
     ],
     "notice_census": {
-      "registered_file_identities": 472,
+      "registered_file_identities": 474,
       "current": 42,
       "files_with_one_or_more_indexed_notices": 272,
       "assignments_by_notice": {
@@ -1725,8 +1725,8 @@
       "problems": []
     },
     "printed_references": {
-      "records": 14,
-      "pages": 116,
+      "records": 16,
+      "pages": 136,
       "source_file_digests_checked": true
     },
     "institutional_introduction": {
@@ -1747,12 +1747,12 @@
     },
     "overview_contents": [
       {
-        "code": "682455",
+        "code": "598374",
         "pages": 10,
         "contents_destinations": 9
       },
       {
-        "code": "238512",
+        "code": "338327",
         "pages": 10,
         "contents_destinations": 9
       },
@@ -1769,8 +1769,8 @@
     ],
     "printed_status": {
       "current_records": 4,
-      "archived_records": 10,
-      "prior_fixed_copies_preserved": 10
+      "archived_records": 12,
+      "prior_fixed_copies_preserved": 12
     },
     "library_contents": {
       "pdfs": 42,
@@ -2792,10 +2792,10 @@
       "printed_codes": {
         "691069": "scarlett-brand-overview-colour.pdf",
         "533089": "scarlett-brand-overview-bas-relief.pdf",
-        "682455": "acr-overview-red-and-white.pdf",
-        "238512": "acr-overview-bas-relief.pdf"
+        "598374": "acr-overview-red-and-white.pdf",
+        "338327": "acr-overview-bas-relief.pdf"
       },
-      "source_register_sha256": "64745dd3b8dd663730a34bde9c42d301320b4b7699d7d37f70798ff3ab4bb7e8",
+      "source_register_sha256": "bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9",
       "pages_verified": 34
     },
     "relay": {
@@ -2957,6 +2957,150 @@
           442,
           442
         ]
+      }
+    },
+    "research_catalogue": {
+      "address": "https://kirtusj.github.io/scarlett/scarlett/publications/",
+      "research_programs": 1,
+      "program_papers": 40,
+      "additional_featured_manuscripts": 1,
+      "manuscript": "https://raw.githubusercontent.com/KirtusJ/Millennium-Prize-Problems/3d4cba22152881c96e4d458d914add7b85cbb580/yang-mills/papers/spectral-criteria/submission/jmp/manuscript.pdf",
+      "manuscript_sha256": "147a0d1c406b2cb7d151533b96dd35e23f0eca78f2b6ac8e032f4f1ccef62c3d"
+    },
+    "enquiries": {
+      "manuscripts": "https://kirtusj.github.io/scarlett/scarlett/publishing/submit/",
+      "quotes": "https://kirtusj.github.io/scarlett/scarlett/pricing/quote/",
+      "delivery": "The visitor reviews the message and sends it from their email app. Neither form has a website mail endpoint.",
+      "browser_checks": {
+        "layouts": [
+          [
+            "scarlett/publications/",
+            320
+          ],
+          [
+            "scarlett/publishing/",
+            320
+          ],
+          [
+            "scarlett/publishing/submit/",
+            320
+          ],
+          [
+            "scarlett/pricing/quote/",
+            320
+          ],
+          [
+            "publications/documents/",
+            320
+          ],
+          [
+            "review-desk/",
+            320
+          ],
+          [
+            "scarlett/publications/",
+            390
+          ],
+          [
+            "scarlett/publishing/",
+            390
+          ],
+          [
+            "scarlett/publishing/submit/",
+            390
+          ],
+          [
+            "scarlett/pricing/quote/",
+            390
+          ],
+          [
+            "publications/documents/",
+            390
+          ],
+          [
+            "review-desk/",
+            390
+          ],
+          [
+            "scarlett/publications/",
+            768
+          ],
+          [
+            "scarlett/publishing/",
+            768
+          ],
+          [
+            "scarlett/publishing/submit/",
+            768
+          ],
+          [
+            "scarlett/pricing/quote/",
+            768
+          ],
+          [
+            "publications/documents/",
+            768
+          ],
+          [
+            "review-desk/",
+            768
+          ],
+          [
+            "scarlett/publications/",
+            1280
+          ],
+          [
+            "scarlett/publishing/",
+            1280
+          ],
+          [
+            "scarlett/publishing/submit/",
+            1280
+          ],
+          [
+            "scarlett/pricing/quote/",
+            1280
+          ],
+          [
+            "publications/documents/",
+            1280
+          ],
+          [
+            "review-desk/",
+            1280
+          ],
+          [
+            "scarlett/publications/",
+            1600
+          ],
+          [
+            "scarlett/publishing/",
+            1600
+          ],
+          [
+            "scarlett/publishing/submit/",
+            1600
+          ],
+          [
+            "scarlett/pricing/quote/",
+            1600
+          ],
+          [
+            "publications/documents/",
+            1600
+          ],
+          [
+            "review-desk/",
+            1600
+          ]
+        ],
+        "mail": [
+          "manuscript",
+          "quote"
+        ],
+        "unexpected_requests_while_preparing_messages": 0,
+        "mail_sent": 0,
+        "js_errors": []
       }
     }
   }
