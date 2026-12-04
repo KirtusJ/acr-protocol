@@ -1,0 +1,32 @@
+WEST HALL READER SESSION
+Use one copy per session. Record only information agreed with the reader.
+Session code:
+Field or sector (optional):
+Device / assistive technology (optional):
+Prior exposure to West Hall or answer material: none / yes / unknown
+Assigned meeting-room form: A / B
+Started: yes / no
+Outcome: completed / stopped after starting / did not start
+Where the reader stopped, if applicable:
+ 
+WEST HALL
+First response in the reader's own words:
+Source consulted or reopened:
+Help given before or during this response (record the actual prompt):
+Evidence and finding — rating and supporting words:
+Limit of the evidence — rating and supporting words:
+Decision authority — rating and supporting words:
+
+MEETING ROOM
+First response in the reader's own words:
+Source consulted or reopened:
+Help given before or during this response (record the actual prompt):
+Evidence and finding — rating and supporting words:
+Limit of the evidence — rating and supporting words:
+Decision authority — rating and supporting words:
+
+AFTER BOTH FIRST RESPONSES
+Any subsequent prompt and response, kept separately:
+Assessor / date:
+Ratings: demonstrated / contradicted / unobserved. Rate first answers against the assigned form.
+Scoring guidance: https://kirtusj.github.io/acr-protocol/reader-study/

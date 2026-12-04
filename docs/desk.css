@@ -35,3 +35,8 @@
 .worked dl{margin:1rem 0}.worked dl div{display:grid;grid-template-columns:minmax(4.5rem,.27fr) 1fr;gap:1rem;padding:.65rem 0;border-top:1px solid var(--line)}
 .worked dt{font-weight:700}.worked dd{margin:0}.worked h2+p+p{margin-top:.65rem}
 @media print{.worked .sheet-links{display:none}.worked dl div{padding:.35rem 0}}
+
+.reader-study dl dt{font-weight:650;margin-top:1rem}.reader-study dl dd{margin:.2rem 0 .8rem}.reader-study p+p{margin-top:.7rem}.reader-study main footer p+p{margin-top:0}
+@media print{.reader-study dl dt,.reader-study h2{break-after:avoid}.reader-study li,.reader-study dd{break-inside:avoid}}
+
+@media print{.worked .lead{font-size:12pt;line-height:1.28;margin:.6rem 0}.worked .case-reference ul{margin:.2rem 0;padding-left:1rem}.worked .case-reference{break-inside:avoid}.worked h2{margin:.65rem 0 .2rem}.worked dl{margin:.5rem 0}.worked .sheet-main footer{padding:.3rem 0}}

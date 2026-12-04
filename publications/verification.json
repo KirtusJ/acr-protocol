@@ -1,7 +1,7 @@
 {
-  "scope": "Source fidelity and distribution of three West Hall packets, executive introduction to the worked case, public delivery of four overview PDFs and the publication library.",
+  "scope": "Executive comprehension study materials, cross-references to the full and partial West Hall records, and offline delivery of the four current overview PDFs. Materials and delivery were checked; no reader results were collected.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T02:22:42.157270+00:00",
+  "checked_utc": "2026-12-04T02:31:41.551805+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,13 +56,17 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 24319380,
-      "sha256": "91709f3802de73066f5ebe8a5dac5b72ca57402e414a5d0ee46c238fdced1be9",
+      "bytes": 24321515,
+      "sha256": "8aa21369a9697218ea548a82a40f28c8ad217760b0ad9c6830eb7610ac5a1faa",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
         "scarlett-brand-overview-colour.pdf": "be7a9c5e3b3ce139eedf5bd55e678f150b5530bc01a004ff1196da7bb0137483",
         "scarlett-brand-overview-bas-relief.pdf": "863ebf33ddd9adc67e4e9999b1e9eeaa348ed002e05bec8b6d15e756e0ff4713"
+      },
+      "worked_case": {
+        "file": "West Hall worked case.html",
+        "sha256": "62f3b25f173496e6cc731ce7e210bcee5a871d2441b6083b74ba518c5fd0f315"
       }
     }
   },
@@ -379,7 +383,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 553,
+    "html_pages_checked": 556,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -1931,6 +1935,34 @@
       "assessor": "Codex",
       "executive_reading": "The worked case defines the publishing terms, follows three source rows, distinguishes the reviewer from the editor and gives an example from purchasing. Executives have not been observed completing a comprehension or transfer task.",
       "print_limits": "One page per sheet in browser print output on A4 and US Letter with 12 mm margins. Physical reproduction remains unverified."
+    },
+    "executive_reader_study": {
+      "facilitator_guide": "https://kirtusj.github.io/acr-protocol/reader-study/",
+      "test": {
+        "forms": 2,
+        "modified_cells": 1,
+        "matching_log_entries": [
+          [
+            "R13"
+          ],
+          []
+        ],
+        "no_answer_links": true,
+        "scripts_disabled": true,
+        "viewports": [
+          320,
+          390,
+          768,
+          1280
+        ],
+        "overview_page_links": 4,
+        "observation_record": true
+      },
+      "offline_case_destination_checks": 4,
+      "pdf_overviews_republished": 4,
+      "browser_print": "Four participant prints across A4 and Letter and the US Letter executive walkthrough each occupied one page.",
+      "assessor": "Codex",
+      "study_status": "Materials available. No participant responses collected or comparative outcomes estimated in this publication review."
     }
   }
 }

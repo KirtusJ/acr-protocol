@@ -378,8 +378,11 @@ def verify_overview_pack(report):
         if saved.tell() != overview["bytes"] or digest.hexdigest() != overview["sha256"]:
             raise ValueError("Overview bundle size or digest differs.")
         with ZipFile(saved) as archive:
-            if sorted(archive.namelist()) != sorted([*expected, "Publication records.txt", "SHA256SUMS"]):
+            if sorted(archive.namelist()) != sorted([*expected, "Publication records.txt", "SHA256SUMS", "West Hall worked case.html"]):
                 raise ValueError("Overview bundle has unexpected contents.")
+            case = archive.read("West Hall worked case.html")
+            if sha256(case).hexdigest() != overview["worked_case"]["sha256"]:
+                raise ValueError("The offline worked case differs from the deposited record.")
             for name, checksum in expected.items():
                 if sha256(archive.read(name)).hexdigest() != checksum:
                     raise ValueError(f"Overview copy differs: {name}")
