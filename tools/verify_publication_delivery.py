@@ -107,6 +107,73 @@ def source_snapshot(report):
     return files
 
 
+CORE_SECTIONS = ("1.1", "2.1", "2.2")
+CORE_PATH = "MODULES/01_Core/SOURCE/Specification.md"
+
+
+class ClauseReader(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.clauses = {}
+        self.links = []
+        self.current = None
+        self.capture = None
+        self.words = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "a":
+            self.links.append(attrs.get("href", ""))
+        if tag == "h3" and attrs.get("id", "").startswith("core-"):
+            self.current = attrs["id"]
+            if self.current in self.clauses:
+                raise ValueError(f"Duplicate clause destination {self.current}")
+            self.clauses[self.current] = []
+            self.capture = tag
+            self.words = []
+        elif tag == "p" and "data-source-paragraph" in attrs:
+            if self.current is None:
+                raise ValueError("Source paragraph outside its clause")
+            self.capture = tag
+            self.words = []
+
+    def handle_data(self, data):
+        if self.capture:
+            self.words.append(data)
+
+    def handle_endtag(self, tag):
+        if self.capture == tag:
+            self.clauses[self.current].append("".join(self.words))
+            self.capture = None
+        if tag == "section":
+            self.current = None
+
+
+def verify_clauses(markup, sources, commit):
+    reader = ClauseReader()
+    reader.feed(markup)
+    reader.close()
+    lines = sources[CORE_PATH].decode("utf-8").splitlines()
+    expected_keys = {"core-" + number.replace(".", "-") for number in CORE_SECTIONS}
+    if reader.clauses.keys() != expected_keys:
+        raise ValueError("The Core clause directory has missing or unexpected passages.")
+    for number in CORE_SECTIONS:
+        key = "core-" + number.replace(".", "-")
+        start, = [i for i, line in enumerate(lines) if line.startswith("### " + number + " ")]
+        end = next(i for i in range(start + 1, len(lines)) if lines[i].startswith("#"))
+        while not lines[end - 1].strip():
+            end -= 1
+        expected = [lines[start][4:]]
+        paragraphs = "\n".join(lines[start+1:end]).strip().split("\n\n")
+        expected.extend(p.replace("**", "").replace(chr(96), "") for p in paragraphs)
+        if reader.clauses[key] != expected:
+            raise ValueError(f"Heading or paragraph differs from the Core source in {number}")
+        anchor = f"https://github.com/KirtusJ/acr-protocol/blob/{commit}/method/{CORE_PATH}?plain=1#L{start+1}-L{end}"
+        if anchor not in reader.links or "#" + key not in reader.links:
+            raise ValueError(f"Missing source citation or section navigation for {number}")
+
+
+
 def verify_source_files(archive, sources):
     sums = []
     for name, expected in sources.items():
@@ -121,6 +188,9 @@ def verify_source_files(archive, sources):
 
 def verify_collections(report):
     sources = source_snapshot(report)
+    commit = report["document_library"]["complete_collections"]["colour"]["method_sources"]["source_commit"]
+    with request(PORTAL + "/scarlett/publications/acr/core-clauses/") as response:
+        verify_clauses(response.read().decode("utf-8"), sources, commit)
     for treatment, entry in report["document_library"]["complete_collections"].items():
         url = entry["url"]
         name = treatment + "-collection.zip"
@@ -147,6 +217,7 @@ def verify_collections(report):
                 if set(members) != expected_members or len(members) != len(expected_members):
                     raise ValueError(f"Unexpected collection members in {name}")
                 verify_source_files(archive, sources)
+                verify_clauses(archive.read(entry["offline_index"]).decode("utf-8"), sources, commit)
                 listed = archive.read("SHA256SUMS").decode("utf-8").splitlines()
                 if sorted(listed) != sorted(f"{h}  {n}" for n, h in expected.items()):
                     raise ValueError(f"PDF checksum inventory differs for {name}")
