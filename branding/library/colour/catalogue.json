@@ -1,0 +1,134 @@
+{
+  "treatment": "Colour",
+  "assets": [
+    {
+      "id": "acr-profile-colour",
+      "name": "ACR · personal profile · colour",
+      "category": "LinkedIn banners",
+      "high": {
+        "file": "acr-profile-colour/high.png",
+        "bytes": 75127,
+        "sha256": "438edee88d2d6d24634ccdd4cde1053d324d401e568a2383b30d36976f64c34a",
+        "width": 3168,
+        "height": 792
+      },
+      "low": {
+        "file": "acr-profile-colour/preview.webp",
+        "bytes": 16938,
+        "sha256": "b5df2793a4966b6d74ecd0e949573aa4553ed1c9d441e4443940ccc21f4367da",
+        "width": 792,
+        "height": 198
+      },
+      "master": {
+        "file": "acr-profile-colour/master.svg",
+        "bytes": 7878,
+        "sha256": "913e0112270e143cb7fe8a2e4cbe082f8ae76454650009af84f61cec2ebdb00d"
+      },
+      "upload": {
+        "file": "acr-profile-colour/upload.png",
+        "bytes": 70667,
+        "sha256": "0e32f7963f7dde18751b4cc2cac59f830326fc2ba957b3f52015b4a5241b534f",
+        "width": 1584,
+        "height": 396
+      }
+    },
+    {
+      "id": "acr-page-colour",
+      "name": "ACR · organization Page · colour",
+      "category": "LinkedIn banners",
+      "high": {
+        "file": "acr-page-colour/high.png",
+        "bytes": 70190,
+        "sha256": "0ec12f337b91dd3446bf15b90cba89c1636ba525e652d6d188cc31583c074557",
+        "width": 3024,
+        "height": 512
+      },
+      "low": {
+        "file": "acr-page-colour/preview.webp",
+        "bytes": 16008,
+        "sha256": "9185d7b0f93e4c550eb0530d8462f86017d4be484142578a0400aa0cff0e8dff",
+        "width": 756,
+        "height": 128
+      },
+      "master": {
+        "file": "acr-page-colour/master.svg",
+        "bytes": 7787,
+        "sha256": "2bc28486f70a9f7941e712335d49556e1e5647cb5767f26674dc515455aae4f3"
+      },
+      "upload": {
+        "file": "acr-page-colour/upload.jpg",
+        "bytes": 94769,
+        "sha256": "98cafc55f89b097472be5dd99513f16af715bb12f768cbeb785dd32273175d63",
+        "width": 1512,
+        "height": 256
+      }
+    },
+    {
+      "id": "acr-splash",
+      "name": "ACR overview splash · colour",
+      "category": "Publication splash screens",
+      "high": {
+        "file": "acr-splash/high.png",
+        "bytes": 31134,
+        "sha256": "f5ce9e097863f420eef73e4635b6ea7e92fcce1312da57b625540996643d54eb",
+        "width": 2560,
+        "height": 3591
+      },
+      "low": {
+        "file": "acr-splash/preview.webp",
+        "bytes": 28508,
+        "sha256": "0f206b7fb57c05cf2a72df45982b595bf2eab4ebb456b972ae19daf405b734c5",
+        "width": 513,
+        "height": 720
+      },
+      "master": {
+        "file": "acr-splash/master.svg",
+        "bytes": 1292,
+        "sha256": "ffd625d30fba4d30467e9c59dbcef4e48027c3b13e1220ed33c737363ce7da11"
+      }
+    },
+    {
+      "id": "module-acr-colour",
+      "name": "ACR specification · colour",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-acr-colour/high.png",
+        "bytes": 16568,
+        "sha256": "054f62883e9bd69d35fd7defbfcfdecfbfbb1f8718d9b28a291e63671fba0410",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-acr-colour/preview.webp",
+        "bytes": 26882,
+        "sha256": "e0d8ee5c0e08fbd2969a789e9076b1f2f129a74f58c91d39fb6dd0abc78e924e",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-acr-colour/master.svg",
+        "bytes": 1284,
+        "sha256": "6845c30a7d500f595839b693256672b9036ed656616ce10af486af0f2ce3ea89"
+      }
+    },
+    {
+      "id": "acr-wordmark",
+      "name": "ACR mark · colour",
+      "category": "Logos and wordmarks",
+      "high": {
+        "file": "acr-wordmark/high.png",
+        "bytes": 25394,
+        "sha256": "4662fb2529d4fdaa2ffc26b45f4d75dc1174482b3d9921aa32fb76bb451282cc",
+        "width": 1680,
+        "height": 670
+      },
+      "low": {
+        "file": "acr-wordmark/preview.webp",
+        "bytes": 10096,
+        "sha256": "5942163a641e9c4e5a8e09870aeff811ad8ffb26316f9560209f7aa476f576f5",
+        "width": 840,
+        "height": 335
+      }
+    }
+  ]
+}

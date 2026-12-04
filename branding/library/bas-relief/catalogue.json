@@ -1,0 +1,134 @@
+{
+  "treatment": "Bas-relief",
+  "assets": [
+    {
+      "id": "acr-profile-relief",
+      "name": "ACR · personal profile · bas-relief",
+      "category": "LinkedIn banners",
+      "high": {
+        "file": "acr-profile-relief/high.png",
+        "bytes": 85552,
+        "sha256": "15c9b081c19d3318c6b9232d921f2fee2707d10814ac1322eeb9b7397c3c74e1",
+        "width": 3168,
+        "height": 792
+      },
+      "low": {
+        "file": "acr-profile-relief/preview.webp",
+        "bytes": 11106,
+        "sha256": "f45188615d4dc6758176f46721339ac110a1d9d9179777336f12e09d3ef675bc",
+        "width": 792,
+        "height": 198
+      },
+      "master": {
+        "file": "acr-profile-relief/master.svg",
+        "bytes": 10406,
+        "sha256": "e6eb84c841c4d9379e0e38f87ef12e3e7912ba5b9e76f6dac6191ce8a0f8b001"
+      },
+      "upload": {
+        "file": "acr-profile-relief/upload.png",
+        "bytes": 59807,
+        "sha256": "c63495a06d497ea54a1d0d1a02f59b48abff2f60d11d86d46eccaae75b2d672a",
+        "width": 1584,
+        "height": 396
+      }
+    },
+    {
+      "id": "acr-page-relief",
+      "name": "ACR · organization Page · bas-relief",
+      "category": "LinkedIn banners",
+      "high": {
+        "file": "acr-page-relief/high.png",
+        "bytes": 81974,
+        "sha256": "4bdee5f370811894e4251ed50a99ec1427b356beb4fd6871d35de957e11b2a2e",
+        "width": 3024,
+        "height": 512
+      },
+      "low": {
+        "file": "acr-page-relief/preview.webp",
+        "bytes": 9780,
+        "sha256": "a9de924325934f9b08668f39c11716580424b26b371efea16fed3818dd2ad419",
+        "width": 756,
+        "height": 128
+      },
+      "master": {
+        "file": "acr-page-relief/master.svg",
+        "bytes": 10315,
+        "sha256": "3f31200f8ab81cee01769e83bc717963e128c58027eba39ac47382be7da19653"
+      },
+      "upload": {
+        "file": "acr-page-relief/upload.jpg",
+        "bytes": 42690,
+        "sha256": "b0cc4ad3203f175b72294ae8567e2e1627b91915ff796740353db2c1b4ec55cb",
+        "width": 1512,
+        "height": 256
+      }
+    },
+    {
+      "id": "acr-cover-relief",
+      "name": "ACR overview splash · bas-relief",
+      "category": "Publication splash screens",
+      "high": {
+        "file": "acr-cover-relief/high.png",
+        "bytes": 123151,
+        "sha256": "454b488a1981479b764145ebf0288d3309d89186a96d343b3ed2762516507d38",
+        "width": 2560,
+        "height": 3591
+      },
+      "low": {
+        "file": "acr-cover-relief/preview.webp",
+        "bytes": 14062,
+        "sha256": "197ce158ab08aaab8a8ce8519e5b3b87964471a6d094aef13a8a15437dee2a4b",
+        "width": 513,
+        "height": 720
+      },
+      "master": {
+        "file": "acr-cover-relief/master.svg",
+        "bytes": 3998,
+        "sha256": "ef1b7cc2df7f9a286f43a710a5bdbbd6c92d8bbb0d6caa0c58ef0167b0722f3f"
+      }
+    },
+    {
+      "id": "module-acr-relief",
+      "name": "ACR specification · bas-relief",
+      "category": "Module and specification artwork",
+      "high": {
+        "file": "module-acr-relief/high.png",
+        "bytes": 82082,
+        "sha256": "086b46d815945ef76c0bff278e93460b014fd833042b4b5360b9e32d575709cc",
+        "width": 2480,
+        "height": 1594
+      },
+      "low": {
+        "file": "module-acr-relief/preview.webp",
+        "bytes": 17696,
+        "sha256": "dd7867e20e05b4e6248b20414fda85a823eeb5616368eac79cbaea5dc10df558",
+        "width": 800,
+        "height": 514
+      },
+      "master": {
+        "file": "module-acr-relief/master.svg",
+        "bytes": 3980,
+        "sha256": "584b9375c48ee46f2db9d1dd9a49a121acbf682d04e82dcfdd956efa60005ac6"
+      }
+    },
+    {
+      "id": "acr-relief",
+      "name": "ACR mark · bas-relief",
+      "category": "Logos and wordmarks",
+      "high": {
+        "file": "acr-relief/high.png",
+        "bytes": 32822,
+        "sha256": "30d066c9fc0c8d7e3f498b5ee57c948258d1e7b81c6ca3a235595f579dd6e5af",
+        "width": 1680,
+        "height": 670
+      },
+      "low": {
+        "file": "acr-relief/preview.webp",
+        "bytes": 8330,
+        "sha256": "b8d257477623b11e4b7bc0ac30a49c2805074a1d2294bb4353e191f83cd76acb",
+        "width": 840,
+        "height": 335
+      }
+    }
+  ]
+}

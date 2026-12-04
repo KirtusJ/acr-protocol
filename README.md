@@ -1,6 +1,6 @@
 # Adversarial Claim Review
 
-[![White directional lines cross the Rodrick-red ACR field](branding/library/acr-page-colour/high.png)](https://kirtusj.github.io/scarlett/acr/)
+[![White directional lines cross the Rodrick-red ACR field](branding/library/colour/acr-page-colour/high.png)](https://kirtusj.github.io/scarlett/acr/)
 
 Adversarial Claim Review (ACR) v1.0.0 defines how people and AI systems examine a claim under a commission. An assistant can develop an argument or test an objection. The assessor identifies the evidence actually checked, records the finding and its limits, and passes it to the designated decision owner. The protocol can be used independently of Scarlett. [ACR with AI reviewers](https://kirtusj.github.io/scarlett/acr/#ai)
 
@@ -14,7 +14,7 @@ A six-digit address on an overview page leads to its [printed-copy record](https
 
 The [West Hall packet desk](https://kirtusj.github.io/acr-protocol/#west-hall) lets a reader examine the catalogue proof, cite the source rows and download a finding for the release editor. Three practice packets vary the photograph or the evidence available. For a short explanation of the editor’s decision, [read the worked case](https://kirtusj.github.io/acr-protocol/worked-case/). For an unaided review, send the [partial-register evidence sheet](https://kirtusj.github.io/acr-protocol/cases/wh-02/). It contains the commission and its source rows. Feedback is available separately in the guided assessment. The [facilitator guide](https://kirtusj.github.io/acr-protocol/reader-study/) includes an unfamiliar transfer task for testing comprehension. The [standalone site files](docs/) include the original reviewer packets.
 
-The [printed overview copy index](https://kirtusj.github.io/scarlett/publications/documents/printed-copies/) identifies the PDF and page associated with a six-digit footer code. The [overview collection](https://kirtusj.github.io/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip) also includes this index for offline use.
+The [printed overview copy index](https://kirtusj.github.io/scarlett/publications/documents/printed-copies/) identifies the PDF and page associated with a six-digit footer code. The [Colour overview collection](https://kirtusj.github.io/scarlett/publications/documents/collections/colour-overviews.zip) and [Bas-relief overview collection](https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-overviews.zip) also include this index for offline use.
 
 In the [Relay Newswire incident review](https://kirtusj.github.io/acr-protocol/relay/), a human principal leads two directors through a React display defect using Scarlett Core alone. The [decision brief](https://kirtusj.github.io/acr-protocol/relay/briefing.html) explains what the boot receipts, browser replay and final handoff establish. The [offline workbench](https://kirtusj.github.io/acr-protocol/relay/relay-workbench.zip) includes the evidence and receipt validator.
 
@@ -60,10 +60,19 @@ The ACR printed references can be recovered from a loose sheet or from the index
 
 ## Repository copies and evaluation evidence
 
-The PDF files are available directly from this repository. The evaluation brief describes a proposed comparison of review outcomes and the limits of the published evidence. [Protocol overview in red and white](publications/acr/red-and-white.pdf) · [Overview in bas-relief](publications/acr/bas-relief.pdf) · [Specification in red and white](publications/acr/specification/red-and-white.pdf) · [Specification in bas-relief](publications/acr/specification/bas-relief.pdf) · [Evaluation brief](https://kirtusj.github.io/scarlett/publications/acr/evaluation/)
+The publication catalogues below provide the protocol overview and implementation specification for each print treatment. The [evaluation programme](https://kirtusj.github.io/scarlett/publications/acr/evaluation/) describes the proposed comparison and the limits of the available evidence.
 
 The governing text and conditional supplements carry the [ACR source notice](method/NOTICE.md). The Scarlett module library provides the complete associated method texts and the editorial applications for each discipline. [Module source correspondence](https://kirtusj.github.io/scarlett/publications/scarlett/method/)
 
 [ACR artwork and LinkedIn exports](branding/library/README.md) · [Shared visual library](https://kirtusj.github.io/scarlett/design-system/identity/)
 
 The [publication design system](https://kirtusj.github.io/scarlett/design-system/#saved-pdf-navigation) describes document titles, bookmarks and the identification of saved copies.
+
+## Publication and artwork catalogues
+
+- [Colour publications](publications/colour/README.md) · [Colour artwork](branding/library/colour/README.md)
+- [Bas-relief publications](publications/bas-relief/README.md) · [Bas-relief artwork](branding/library/bas-relief/README.md)
+
+## Licensing, terms and correspondence
+
+[Repository licence](LICENSE.md) · [Terms and conditions](legal/TERMS.md) · [Privacy and contact](legal/PRIVACY.md)

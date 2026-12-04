@@ -368,12 +368,21 @@ def verify_printed_references(register):
 
 
 def verify_overview_pack(report):
-    overview = report["document_library"]["overview_collection"]
+    collections = report["document_library"]["overview_collections"]
+    if set(collections) != {"colour", "bas-relief"}:
+        raise ValueError("Both overview treatments must have their own collection.")
+    for treatment, overview in collections.items():
+        verify_treatment_pack(report, treatment, overview)
+
+
+def verify_treatment_pack(report, treatment, overview):
     libraries = ("/scarlett/publications/acr/", "/scarlett/publications/scarlett/brand/")
     expected = {row["name"]: row["sha256"] for row in report["reading_copies"]
                 if row["path"].rsplit("/", 1)[0] + "/" in libraries}
-    if len(expected) != 4 or overview["pdfs"] != expected:
-        raise ValueError("Overview bundle disagrees with the four current overview copies.")
+    expected = {name: checksum for name, checksum in expected.items()
+                if ("bas-relief" in name) == (treatment == "bas-relief")}
+    if len(expected) != 2 or overview["pdfs"] != expected:
+        raise ValueError("Overview bundle disagrees with its two registered reading copies.")
     with request(PORTAL + overview["path"]) as response, TemporaryFile() as saved:
         digest = sha256()
         for block in iter(lambda: response.read(1024 * 1024), b""):

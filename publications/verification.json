@@ -1,7 +1,7 @@
 {
   "scope": "Research publications, editorial and quotation enquiries, the ACR Review Desk and institutional identification on ACR overviews.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T05:20:13.861897+00:00",
+  "checked_utc": "2026-12-04T05:43:15.461063+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -54,41 +54,76 @@
         }
       }
     },
-    "overview_collection": {
-      "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 22811574,
-      "sha256": "965e2f3bc7f90019c53a967b933c82b8133b215058be70b1a152f63d1e421c04",
-      "pdfs": {
-        "acr-overview-red-and-white.pdf": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122",
-        "acr-overview-bas-relief.pdf": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
-        "scarlett-brand-overview-colour.pdf": "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24",
-        "scarlett-brand-overview-bas-relief.pdf": "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967"
+    "overview_collections": {
+      "colour": {
+        "path": "/scarlett/publications/documents/collections/colour-overviews.zip",
+        "bytes": 15691657,
+        "sha256": "409138280402d8c2c06d0f245c1c5f4673a175e292d96e0c225ec554a33cf82e",
+        "pdfs": {
+          "acr-overview-red-and-white.pdf": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122",
+          "scarlett-brand-overview-colour.pdf": "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24"
+        },
+        "worked_case": {
+          "file": "West Hall worked case.html",
+          "sha256": "5a5164e9628fbdfc814f36f965742ef603a3725370fb6a2b310d67fb45878903"
+        },
+        "case_study_files": {
+          "Case study files/nq-01-reviewer.zip": "32a8e2a976742ddf0348a2994f9201b8f078e69ee091c085c08aa136c27a4236",
+          "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
+          "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
+          "Case study files/index.html": "b26b2fcfb505697e7b150acab46c3990a703b5777dff033d1a1531bb8200184d",
+          "Case study files/alder-span-workbench.zip": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
+          "Case study files/meridian-workbench.zip": "8751ca2353ffada0133720abfa50b6cc8b86ef435bb5139d2188c91503044064",
+          "Case study files/fenwick-workbench.zip": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
+          "Case study files/North Quay briefing.html": "2e8a37e8f55c415926d59a3f19f55bc405699f19e9fb7a6d7c62ee9afdb9738c",
+          "Case study files/linden-workbench.zip": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa",
+          "Case study files/relay-workbench.zip": "2d72f5331e7f5b73c265cee936d64c6cbbb82db3293a775715568909c97168c7"
+        },
+        "entry_guide": {
+          "file": "Start here.html",
+          "sha256": "05553053ecb363223c50b60de008b3aa42408597d4f67dc8dc811fb52ff6fc3a"
+        },
+        "printed_copy_index": {
+          "file": "Printed copy index.html",
+          "sha256": "5c1b0ecf2576a5c0e191076f1719ccf6ccbf0da897b4d0e9a992460df6f1f276",
+          "source_register_sha256": "bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9",
+          "source_register_url": "https://kirtusj.github.io/scarlett/verify/snapshots/bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9.json"
+        }
       },
-      "worked_case": {
-        "file": "West Hall worked case.html",
-        "sha256": "62f3b25f173496e6cc731ce7e210bcee5a871d2441b6083b74ba518c5fd0f315"
-      },
-      "case_study_files": {
-        "Case study files/nq-01-reviewer.zip": "32a8e2a976742ddf0348a2994f9201b8f078e69ee091c085c08aa136c27a4236",
-        "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
-        "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
-        "Case study files/index.html": "b26b2fcfb505697e7b150acab46c3990a703b5777dff033d1a1531bb8200184d",
-        "Case study files/alder-span-workbench.zip": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
-        "Case study files/meridian-workbench.zip": "8751ca2353ffada0133720abfa50b6cc8b86ef435bb5139d2188c91503044064",
-        "Case study files/fenwick-workbench.zip": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
-        "Case study files/North Quay briefing.html": "1f2204babb6999c3f5d1e363be3cc9edf5bc96a080311555ef874b948a776889",
-        "Case study files/linden-workbench.zip": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa",
-        "Case study files/relay-workbench.zip": "2d72f5331e7f5b73c265cee936d64c6cbbb82db3293a775715568909c97168c7"
-      },
-      "entry_guide": {
-        "file": "Start here.html",
-        "sha256": "b24a1e758036cd6466f19a1d33f63b5b180e862e4e9b6857140e580800a95fba"
-      },
-      "printed_copy_index": {
-        "file": "Printed copy index.html",
-        "sha256": "c51e013a1ee7c3ba1567326f98d3574ae885c07a5f40d0243da8cee5b47793ea",
-        "source_register_sha256": "bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9",
-        "source_register_url": "https://kirtusj.github.io/scarlett/verify/snapshots/bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9.json"
+      "bas-relief": {
+        "path": "/scarlett/publications/documents/collections/bas-relief-overviews.zip",
+        "bytes": 9179151,
+        "sha256": "517145a79e33814f37f7008021ed3299cba3f5b25096b794be5e57f26a0a5dd4",
+        "pdfs": {
+          "acr-overview-bas-relief.pdf": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
+          "scarlett-brand-overview-bas-relief.pdf": "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967"
+        },
+        "worked_case": {
+          "file": "West Hall worked case.html",
+          "sha256": "09ba3c01351409330cbe110778702c35f8ea915495b12f702f97a71cb3d2d75a"
+        },
+        "case_study_files": {
+          "Case study files/nq-01-reviewer.zip": "32a8e2a976742ddf0348a2994f9201b8f078e69ee091c085c08aa136c27a4236",
+          "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
+          "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
+          "Case study files/index.html": "b26b2fcfb505697e7b150acab46c3990a703b5777dff033d1a1531bb8200184d",
+          "Case study files/alder-span-workbench.zip": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
+          "Case study files/meridian-workbench.zip": "8751ca2353ffada0133720abfa50b6cc8b86ef435bb5139d2188c91503044064",
+          "Case study files/fenwick-workbench.zip": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
+          "Case study files/North Quay briefing.html": "0d9eddb32ee4afc35c9f77ca6d0737a47e1b0b17d74254a663203123d33415bb",
+          "Case study files/linden-workbench.zip": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa",
+          "Case study files/relay-workbench.zip": "2d72f5331e7f5b73c265cee936d64c6cbbb82db3293a775715568909c97168c7"
+        },
+        "entry_guide": {
+          "file": "Start here.html",
+          "sha256": "ab31c1f4042656a0f205dee88cea7c290203cdace0d5588f1499116393fed27e"
+        },
+        "printed_copy_index": {
+          "file": "Printed copy index.html",
+          "sha256": "d049f4678db6021c0090e681a77430d0efef2cc420f806e853b5e58f9aa6f71d",
+          "source_register_sha256": "bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9",
+          "source_register_url": "https://kirtusj.github.io/scarlett/verify/snapshots/bcb8b90f6b43c612ce7a54e82413d21ce430e4229dd9a559552f1d5b029677f9.json"
+        }
       }
     }
   },
@@ -405,7 +440,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 606,
+    "html_pages_checked": 615,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -2926,11 +2961,15 @@
     "personal_distribution": {
       "module_count": 7,
       "manuscripts": 14,
-      "licence": "GPL-3.0-only",
+      "licence": "LicenseRef-Scarlett-Personal",
       "source": "https://github.com/KirtusJ/scarlett/tree/main/distributions/personal",
       "terms": "https://github.com/KirtusJ/scarlett/blob/main/distributions/personal/LICENSE",
-      "zip_sha256": "4078ba882664f67d9c4914910f794ce2da83acd1dbef06b1e20e7364acfcb45a",
-      "checks": "Fourteen source texts compared with the deposited manuscripts, allowing the distribution notice and one copy of each opening paragraph. Two independent package builds produced identical bytes."
+      "zip_sha256": "f6e033dcf6a8a35e39e9ebbfb68cc9a795f86aad9149e5911bf919783db00d50",
+      "checks": "The extracted package contains all Core descriptor targets, the six specialist pins, local links and checksums. A clean rebuild matched the ZIP digest. The builder rejected a modified conditional contract.",
+      "files_in_zip": 33,
+      "governing_specifications": 7,
+      "conditional_contracts": 3,
+      "dependency_inventory_entries": 14
     },
     "website_catalogue": {
       "products": "https://kirtusj.github.io/scarlett/scarlett/products/",
@@ -3102,6 +3141,22 @@
         "mail_sent": 0,
         "js_errors": []
       }
+    },
+    "artwork_treatments": {
+      "catalogue_entries": {
+        "colour": 27,
+        "bas-relief": 25
+      },
+      "neutral_rasters_checked": 54,
+      "overview_archives": {
+        "colour": "409138280402d8c2c06d0f245c1c5f4673a175e292d96e0c225ec554a33cf82e",
+        "bas-relief": "517145a79e33814f37f7008021ed3299cba3f5b25096b794be5e57f26a0a5dd4"
+      }
+    },
+    "evaluation_status": {
+      "scope": "Published reader-study and method evaluation records",
+      "independent_reader_results": "No completed independent response set located.",
+      "method_effect": "No completed comparative study located."
     }
   }
 }
