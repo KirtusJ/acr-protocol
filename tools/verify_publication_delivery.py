@@ -11,6 +11,7 @@ import re
 import subprocess
 from urllib.request import Request, urlopen
 
+from verify_publication_study import verify_study
 from verify_reading_copies import verify_readers
 from pdf_contents import check_pdf_contents
 from verify_north_quay import verify_north_quay
@@ -563,6 +564,7 @@ def main():
         raise ValueError("The publication manifest and the deployed current register differ.")
 
     verify_readers(report, registered, refs, request, PORTAL)
+    verify_study(report, request, PORTAL)
 
     def verify(row):
         path = row["path"]

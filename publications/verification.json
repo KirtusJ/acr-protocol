@@ -1,7 +1,7 @@
 {
-  "scope": "Publication identity and portable HTML reading copies of the four current overviews.",
+  "scope": "Publication delivery and evaluation materials for observing readers across three entry routes.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T06:27:19.089177+00:00",
+  "checked_utc": "2026-12-04T06:39:38.636647+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -480,7 +480,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 623,
+    "html_pages_checked": 630,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -3563,6 +3563,93 @@
         }
       ],
       "limits": "Offline browser tests compare the distributed files and their sources. Physical printing and unaided comprehension require separate observation."
+    },
+    "publication_reader_exercise": {
+      "address": "https://kirtusj.github.io/scarlett/design-system/reader-evaluation/",
+      "source_file_sha256": "e96f6fcc62e83fa79ce58c2d014ddc8a65b858118ddce3fc14811f98c93552b0",
+      "printed_copy": "338327",
+      "printed_page": 4,
+      "direct_entry": "https://kirtusj.github.io/scarlett/p/691069/reader.html#printed-page-6",
+      "files": {
+        "design-system/reader-evaluation/index.html": "54db7786e7c02108da5a277415cf173c36e1276912ee9833a7fafe67c1d88925",
+        "design-system/reader-evaluation/file/index.html": "e67df771f94f09bd1c567501c0f84f3ef1de56be720feacb6c6f059f8051fc51",
+        "design-system/reader-evaluation/file/observation.html": "88fde097de8287454bf263bbd167cfd557a19e675bef84583bcb296acfd26524",
+        "design-system/reader-evaluation/sheet/index.html": "0614a658713c541f2a17d8d893bd4698c38f4d068c0a691a3cac2bc84261dd20",
+        "design-system/reader-evaluation/sheet/observation.html": "8a4591a7b0a310fdfeac75b712bc5b882aad0d55ad3b08e03fad4f17743bf940",
+        "design-system/reader-evaluation/web/index.html": "9f7609aca7cc36799ef98767950d92ca459f6c2fb15a90fdefa2fdfe33e5b75b",
+        "design-system/reader-evaluation/web/observation.html": "486ec8d58ef7c5fd32dad8d627651796452005e5ee8bb3a83647097f691e422e"
+      },
+      "observations_collected_in_this_release": 0,
+      "production_checks": {
+        "physical_sheets_inspected": 0,
+        "independent_reader_sessions": 0,
+        "submitted_study_records": 0,
+        "synthetic_browser_tasks": [
+          {
+            "width": 320,
+            "task": "web",
+            "offline": true,
+            "rejectedInvalidRecords": 3
+          },
+          {
+            "width": 320,
+            "task": "file",
+            "offline": true,
+            "rejectedInvalidRecords": 3
+          },
+          {
+            "width": 320,
+            "task": "sheet",
+            "offline": true,
+            "rejectedInvalidRecords": 3
+          },
+          {
+            "width": 1280,
+            "task": "web",
+            "offline": false,
+            "rejectedInvalidRecords": 3
+          },
+          {
+            "width": 1280,
+            "task": "file",
+            "offline": false,
+            "rejectedInvalidRecords": 3
+          },
+          {
+            "width": 1280,
+            "task": "sheet",
+            "offline": false,
+            "rejectedInvalidRecords": 3
+          }
+        ],
+        "overview_pdfs": {
+          "acr-overview-red-and-white.pdf": {
+            "pages": 10,
+            "sha256": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122"
+          },
+          "acr-overview-bas-relief.pdf": {
+            "pages": 10,
+            "sha256": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7"
+          },
+          "scarlett-brand-overview-colour.pdf": {
+            "pages": 7,
+            "sha256": "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24"
+          },
+          "scarlett-brand-overview-bas-relief.pdf": {
+            "pages": 7,
+            "sha256": "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967"
+          }
+        },
+        "neutral_pages": 17,
+        "html_pages": 630,
+        "broken_internal_links": 0,
+        "source_checks": [
+          "Archived Science file digest, duplicated bookmark and printed page two",
+          "Both notices for the Science deposit",
+          "Evidence rows on printed ACR page four and decision on page nine",
+          "Science palette and specification scope at the direct web entry"
+        ]
+      }
     }
   }
 }
