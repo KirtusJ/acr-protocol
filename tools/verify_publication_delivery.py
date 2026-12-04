@@ -11,6 +11,7 @@ import re
 import subprocess
 from urllib.request import Request, urlopen
 
+from verify_printed_discovery import check_record, check_sitemap, current_codes
 from verify_publication_study import verify_study
 from verify_reading_copies import verify_readers
 from pdf_contents import check_pdf_contents, pdfium_lock
@@ -433,6 +434,9 @@ def verify_printed_references(register):
     if set(lookup) != set(entries):
         raise ValueError("Printed-page search is missing a code or includes an unregistered copy.")
     registered = {row["sha256"]: row for group in register.values() if isinstance(group, list) for row in group}
+    current = current_codes(entries, registered)
+    with request(PORTAL + "/scarlett/sitemap.xml") as response:
+        check_sitemap(response.read(), PORTAL, current.values())
     for code, entry in entries.items():
         address = f"kirtusj.github.io/scarlett/p/{code}/"
         if not re.fullmatch("[0-9]{6}", code) or entry["pdf"] != f"/scarlett/p/{code}/reading-copy.pdf":
@@ -440,6 +444,7 @@ def verify_printed_references(register):
         digest = entry["sha256"]
         with request("https://" + address) as response:
             markup = response.read().decode("utf-8")
+            check_record(code, entry, current[entry["title"], entry["treatment"]], PORTAL, markup)
             check_printed_status(markup, registered[digest],
                                  register["noticeIndex"]["byDigest"][digest])
         with request(PORTAL + entry["pdf"]) as response:

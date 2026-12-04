@@ -1,7 +1,7 @@
 {
-  "scope": "Publication delivery, overview navigation and tagged PDF link associations.",
+  "scope": "Publication delivery and discovery of current and archived printed overviews.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T07:24:12.988547+00:00",
+  "checked_utc": "2026-12-04T07:33:15.491420+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -3835,6 +3835,17 @@
         }
       },
       "limit": "Structure and navigation checks. Independent screen-reader use and physical reproduction require observation."
+    },
+    "printed_record_discovery": {
+      "current_codes": [
+        "533089",
+        "610347",
+        "691069",
+        "815729"
+      ],
+      "records_checked": 18,
+      "former_indirect_or_superseded_destinations": 12,
+      "scope": "Printed-copy identification, archived-to-current navigation and canonical sitemap entries. Public search indexing and ranking are outside the delivery check."
     }
   }
 }
