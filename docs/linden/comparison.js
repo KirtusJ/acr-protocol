@@ -50,6 +50,21 @@
     byId('comparison-status').textContent=month+interpretation;
     byId('composition').textContent=hasUnknown?s.assumed_on_time_among_unknown+' of '+missing+' unknown complex requests assumed on time. The original record still leaves all '+missing+' outcomes unknown.':s.basis==='fixed'?'Both months use 60 routine and 40 complex requests per hundred.':'Each month uses its own observed proportion of routine and complex requests.';
   }
+  const tableRegion = document.querySelector('.table-scroll');
+  const scrollHint = document.createElement('p');
+  scrollHint.id = 'source-table-help';
+  scrollHint.hidden = true;
+  scrollHint.textContent = 'More source columns are available. Scroll the table horizontally to read every count.';
+  tableRegion.before(scrollHint);
+  function updateTableHint() {
+    scrollHint.hidden = tableRegion.scrollWidth <= tableRegion.clientWidth;
+    if (scrollHint.hidden) tableRegion.removeAttribute('aria-describedby');
+    else tableRegion.setAttribute('aria-describedby', scrollHint.id);
+  }
+  updateTableHint();
+  if (window.ResizeObserver) new ResizeObserver(updateTableHint).observe(tableRegion);
+  else window.addEventListener('resize', updateTableHint);
+  if (document.fonts) document.fonts.ready.then(updateTableHint);
   byId('explore').hidden=false;byId('review').hidden=false;
   document.querySelectorAll('[name=basis],[name=missing]').forEach(r=>r.addEventListener('change',()=>{
     if(hasUnknown && r.name==='missing' && r.value!=='custom')byId('unknown-count').value=r.value==='upper'?missing:0;
@@ -59,6 +74,16 @@
     document.querySelector('[name=missing][value=custom]').checked=true;show();
   });
   show();
+  function markUnsubmitted() {
+    if (!latest) return;
+    latest = null;
+    byId('save-review').hidden = true;
+    document.getElementById('feedback').textContent = 'Record the amended assessment to update the finding and its download.';
+  }
+  byId('review').addEventListener('input', markUnsubmitted);
+  byId('review').addEventListener('change', markUnsubmitted);
+  byId('explore').addEventListener('input', markUnsubmitted);
+  byId('explore').addEventListener('change', markUnsubmitted);
   byId('review').addEventListener('submit',event=>{
     event.preventDefault();const rows=[...document.querySelectorAll('[name=evidence]:checked')].map(x=>x.value),reason=byId('reason').value.trim(),s=selection();
     if(!s){byId('feedback').textContent='Correct the assumed count before recording this comparison.';return;}

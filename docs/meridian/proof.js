@@ -47,6 +47,14 @@
     'MR-03':['NOT_IDENTIFIED_IN_SCOPE','Excluding Cedar and Noor leaves three papers with only two people. Confirming them permits Jules for Atlas, Imani for Birch, Noor for Cedar and Ravi for Delta. Both completions agree with the original register.']
   }[q.case];
   let first=null,latest=null,attempts=0;
+  function markUnsubmitted() {
+    if (!latest) return;
+    latest = null;
+    get('download').hidden = true;
+    document.getElementById('feedback').textContent = 'Record the amended assessment to update the finding and its download.';
+  }
+  get('interactive').addEventListener('input', markUnsubmitted);
+  get('interactive').addEventListener('change', markUnsubmitted);
   get('review').addEventListener('submit',event=>{
     event.preventDefault();const reason=get('reason').value.trim();if(!reason){get('feedback').textContent='Enter the evidence behind the finding.';return;}
     latest={finding:get('verdict').value,reason,exploration:state(),recorded_utc:new Date().toISOString()};
@@ -55,6 +63,7 @@
     get('download').hidden=false;
   });
   get('download').addEventListener('click',()=>{
+    if (!latest) return;
     const rec={glossary:q.glossary,case:q.case,protocol:'ACR Protocol v1.0.0',modules:q.modules,claim:q.claim,source_register:q,first_submission:first,latest_submission:latest,attempts,reference_finding:reference[0],reference_reason:reference[1],decision_owner:q.owner,appointments_authorized:null};
     const url=URL.createObjectURL(new Blob([JSON.stringify(rec,null,2)+'\n'],{type:'application/json'}));
     const a=document.createElement('a');a.href=url;a.download=q.case.toLowerCase()+'-handoff.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);

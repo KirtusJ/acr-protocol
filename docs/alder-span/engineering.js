@@ -53,6 +53,14 @@
     if(answer.finding==='REFUTED_IN_SCOPE')return r.row_id+' spans '+lo+'–'+hi+' mm. Even the upper endpoint is below 20.0 mm, so this one station refutes the all-stations claim. The other stations do not cancel that result.';
     return r.row_id+' spans '+lo+'–'+hi+' mm. Its reading alone is above 20.0 mm, but the interval also includes values below it. The owner needs a resolved midlength comparison before accepting the all-stations claim.';
   }
+  function markUnsubmitted() {
+    if (!latest) return;
+    latest = null;
+    byId('feedback').hidden = true;
+    document.getElementById('error').textContent = 'Record the amended assessment to update the finding and its download.';
+  }
+  form.addEventListener('input', markUnsubmitted);
+  form.addEventListener('change', markUnsubmitted);
   form.addEventListener('submit',e=>{
     e.preventDefault();const data=new FormData(form),cited=data.getAll('cite');
     if(!cited.length||!byId('reason').value.trim()){

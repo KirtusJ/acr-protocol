@@ -40,6 +40,7 @@
     return box;
   }
   function selectRoute(id){
+    if (selected !== id) markUnsubmitted();
     selected=id;
     const route=q.required_routes.find(r=>routeKey(r)===id);
     const data=q.observations.filter(o=>o.desk===route.desk && o.mode===route.mode);
@@ -61,6 +62,14 @@
     'FD-03':'FD-03-E04 establishes the correct address on a manual reprint. The register leaves the South fallback first print unobserved. Recover the original inspection record, or define the scope of a new trial.',
     'FD-04':'FD-04-E03 and FD-04-E04 both refer to the same South connected first specimen. Four observation rows therefore cover three distinct routes. The missing South fallback observation leaves the claim unresolved.'
   };
+  function markUnsubmitted() {
+    if (!latest) return;
+    latest = null;
+    get('receipt').hidden = true;
+    document.getElementById('feedback').textContent = 'Record the amended assessment to update the finding and its download.';
+  }
+  get('form').addEventListener('input', markUnsubmitted);
+  get('form').addEventListener('change', markUnsubmitted);
   get('form').addEventListener('submit',event=>{
     event.preventDefault();
     const evidence=[...document.querySelectorAll('[name=evidence]:checked')].map(box=>box.value);

@@ -64,6 +64,17 @@
       button.disabled = false;
     }
   });
+  const pending = document.createElement('p');
+  pending.setAttribute('role', 'status');
+  form.after(pending);
+  function markUnsubmitted() {
+    if (!latest) return;
+    latest = null;
+    byId('handoff').hidden = true;
+    pending.textContent = 'Record the amended assessment to update the finding and its download.';
+  }
+  form.addEventListener('input', markUnsubmitted);
+  form.addEventListener('change', markUnsubmitted);
   const rationale = byId('reason');
   rationale.addEventListener('input',()=>rationale.setCustomValidity(''));
   form.addEventListener('submit', event => {
@@ -77,6 +88,7 @@
     const finding = new FormData(form).get('finding');
     const referenceFinding = expectedRecord === 'NOTE-17' ? 'UNRESOLVED' :
       measurement.values_agree ? 'SUPPORTED_IN_SCOPE' : 'REFUTED_IN_SCOPE';
+    pending.textContent = '';
     latest = {finding, reason:rationale.value.trim(),submitted_utc:new Date().toISOString()};
     if (!first) first = {...latest};
     attempts++;

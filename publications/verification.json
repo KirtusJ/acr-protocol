@@ -1,7 +1,7 @@
 {
-  "scope": "Publication delivery and discovery of current and archived printed overviews.",
+  "scope": "Scarlett access tiers, shared module documentation and the seven interactive case studies.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T07:33:15.491420+00:00",
+  "checked_utc": "2026-12-04T12:58:11.540588+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -97,8 +97,8 @@
     "overview_collections": {
       "colour": {
         "path": "/scarlett/publications/documents/collections/colour-overviews.zip",
-        "bytes": 15693501,
-        "sha256": "c691d21e72c8a59ecbff3f7f086e6934a165d80cd41cce80cd0198701e8f9e26",
+        "bytes": 15694205,
+        "sha256": "9eb9a925a004a0c4cda5c692265e43ec246b3df9b3c4bf9126dad24d8a3f8320",
         "pdfs": {
           "acr-overview-red-and-white.pdf": "b830268cf9322fa23bfa64fb2c337a2ff095744c0d9fd0397ed5777b475aef8f",
           "scarlett-brand-overview-colour.pdf": "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24"
@@ -112,11 +112,11 @@
           "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
           "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
           "Case study files/index.html": "b26b2fcfb505697e7b150acab46c3990a703b5777dff033d1a1531bb8200184d",
-          "Case study files/alder-span-workbench.zip": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
-          "Case study files/meridian-workbench.zip": "8751ca2353ffada0133720abfa50b6cc8b86ef435bb5139d2188c91503044064",
-          "Case study files/fenwick-workbench.zip": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
+          "Case study files/alder-span-workbench.zip": "6498ac927f107bc121d6011d2c33f5dcef57bdcb104560c480dc362edb5e1935",
+          "Case study files/meridian-workbench.zip": "af22a5851665ab097f355f1ac814ce18bc15cc63c730273faebe85b6a6bec7f5",
+          "Case study files/fenwick-workbench.zip": "e55128d9ec2877fa4965596f0d91847c9b087409d78f8c11f1f5dead8423e822",
           "Case study files/North Quay briefing.html": "2e8a37e8f55c415926d59a3f19f55bc405699f19e9fb7a6d7c62ee9afdb9738c",
-          "Case study files/linden-workbench.zip": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa",
+          "Case study files/linden-workbench.zip": "2d98ff1fffd68f0705e556b04fe7ae0d4036d27f8dc5659c9d77d214d3b8edef",
           "Case study files/relay-workbench.zip": "2d72f5331e7f5b73c265cee936d64c6cbbb82db3293a775715568909c97168c7"
         },
         "entry_guide": {
@@ -132,8 +132,8 @@
       },
       "bas-relief": {
         "path": "/scarlett/publications/documents/collections/bas-relief-overviews.zip",
-        "bytes": 9180893,
-        "sha256": "5003e1bce6d97514d7783a86926af63576ac32871c854e45bbd34276b6ac0757",
+        "bytes": 9181601,
+        "sha256": "b5cc723238c37f7b5d050060d012d3b0f9e843e1578434b05b5fa26dbe6613a7",
         "pdfs": {
           "acr-overview-bas-relief.pdf": "721d3c063a8d1ef83ac8cf98256576bd0cd403d8171113763ebd9f69f8c51d7e",
           "scarlett-brand-overview-bas-relief.pdf": "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967"
@@ -147,11 +147,11 @@
           "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
           "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
           "Case study files/index.html": "b26b2fcfb505697e7b150acab46c3990a703b5777dff033d1a1531bb8200184d",
-          "Case study files/alder-span-workbench.zip": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
-          "Case study files/meridian-workbench.zip": "8751ca2353ffada0133720abfa50b6cc8b86ef435bb5139d2188c91503044064",
-          "Case study files/fenwick-workbench.zip": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
+          "Case study files/alder-span-workbench.zip": "6498ac927f107bc121d6011d2c33f5dcef57bdcb104560c480dc362edb5e1935",
+          "Case study files/meridian-workbench.zip": "af22a5851665ab097f355f1ac814ce18bc15cc63c730273faebe85b6a6bec7f5",
+          "Case study files/fenwick-workbench.zip": "e55128d9ec2877fa4965596f0d91847c9b087409d78f8c11f1f5dead8423e822",
           "Case study files/North Quay briefing.html": "0d9eddb32ee4afc35c9f77ca6d0737a47e1b0b17d74254a663203123d33415bb",
-          "Case study files/linden-workbench.zip": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa",
+          "Case study files/linden-workbench.zip": "2d98ff1fffd68f0705e556b04fe7ae0d4036d27f8dc5659c9d77d214d3b8edef",
           "Case study files/relay-workbench.zip": "2d72f5331e7f5b73c265cee936d64c6cbbb82db3293a775715568909c97168c7"
         },
         "entry_guide": {
@@ -2262,7 +2262,7 @@
         "AS-04": "unresolved"
       },
       "art_receipt": "https://kirtusj.github.io/acr-protocol/alder-span/art/render-receipt.json",
-      "offline_workbench_sha256": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
+      "offline_workbench_sha256": "6498ac927f107bc121d6011d2c33f5dcef57bdcb104560c480dc362edb5e1935",
       "limits": "Four selected synthetic records. No field assessment, human comprehension study or effectiveness estimate.",
       "offline_browser": {
         "results": [
@@ -2534,7 +2534,7 @@
           "reviewer_packet_sha256": "ad91689ac792d4cb6cfd5b4ccbf8f3277c34360451b156f6d60d537f76822a9e"
         }
       ],
-      "offline_workbench_sha256": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
+      "offline_workbench_sha256": "e55128d9ec2877fa4965596f0d91847c9b087409d78f8c11f1f5dead8423e822",
       "qualification": "The signed records and named specimens are stipulated for this fictional case. The acceptance check establishes only the four prescribed first-print results. Pending decisions include exception closure, containment retirement and shipment release.",
       "control_results": "All 256 combinations of route-level evidence states tested. Changed configuration, cutoff, specimen identity and original vs reprint controls checked.",
       "browser": {
@@ -2804,7 +2804,7 @@
       "ls03_missing_on_time_needed": 10,
       "unknown_may_complex_outcomes": 15,
       "limits": "Fictional finite cohorts with aggregate source counts only. No case-level timestamp audit, causal estimate, forecast or independent reader study.",
-      "offline_workbench_sha256": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa",
+      "offline_workbench_sha256": "2d98ff1fffd68f0705e556b04fe7ae0d4036d27f8dc5659c9d77d214d3b8edef",
       "browser": {
         "records": [
           {
@@ -3846,6 +3846,27 @@
       "records_checked": 18,
       "former_indirect_or_superseded_destinations": 12,
       "scope": "Printed-copy identification, archived-to-current navigation and canonical sitemap entries. Public search indexing and ranking are outside the delivery check."
+    },
+    "tier_navigation_and_case_review": {
+      "tier_section": "https://kirtusj.github.io/scarlett/scarlett/#current",
+      "product_tiers": "https://kirtusj.github.io/scarlett/scarlett/products/#tiers",
+      "case_pages": 40,
+      "case_widths_css_pixels": [
+        320,
+        390,
+        1366
+      ],
+      "tier_navigation_widths_css_pixels": [
+        320,
+        390,
+        1366,
+        2248
+      ],
+      "cases_exercised": 7,
+      "recorded_scenarios": 22,
+      "stale_export_before": 18,
+      "stale_export_after": 0,
+      "scope": "Browser checks with synthetic inputs. Recorded findings and release authority are distinct. The seven cases are instructional examples."
     }
   }
 }
