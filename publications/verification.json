@@ -1,7 +1,7 @@
 {
-  "scope": "Publication delivery and evaluation materials for observing readers across three entry routes.",
+  "scope": "Publication delivery, evidence links across print treatments and offline recovery of the fictional West Hall source records.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T06:39:38.636647+00:00",
+  "checked_utc": "2026-12-04T06:47:02.001581+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -3428,43 +3428,47 @@
     "overview_html": {
       "691069": {
         "path": "/scarlett/p/691069/reader.html",
-        "sha256": "c25ff61e75c32dcfb9e335fbee19b76c7d3ddf139adfd74fa5481b4e0a885d34",
+        "sha256": "d7d66127992fef739dab7cf0afd3a187d2b38d08bbc7ca386c9e8e8a43454541",
         "pdf_sha256": "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24",
         "pages": 7,
         "images": 9,
-        "table_rows": 8,
-        "bytes": 19625503,
-        "source_sha256": "a231ba36ea73df4b8eff734e360722bc6edbc72e160e4db9d445f415cc8a1399"
+        "table_rows": 12,
+        "bytes": 19628951,
+        "source_sha256": "a231ba36ea73df4b8eff734e360722bc6edbc72e160e4db9d445f415cc8a1399",
+        "source_table_rows": 8
       },
       "533089": {
         "path": "/scarlett/p/533089/reader.html",
-        "sha256": "8b01943c7ef4bfeb91b61c0225630650f2d29274b2a5b645ae28015dfda7aa14",
+        "sha256": "9f3ad39ee43dd9e66ef6d403250a058609ce1ce6759d3eda8dacf6051e788fc9",
         "pdf_sha256": "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967",
         "pages": 7,
         "images": 9,
-        "table_rows": 8,
-        "bytes": 6679065,
-        "source_sha256": "203dd2f0d224c7b3c8ad0dd02a8001de26059577b5ae3fe70b0e6264abf41eb4"
+        "table_rows": 12,
+        "bytes": 6682513,
+        "source_sha256": "203dd2f0d224c7b3c8ad0dd02a8001de26059577b5ae3fe70b0e6264abf41eb4",
+        "source_table_rows": 8
       },
       "598374": {
         "path": "/scarlett/p/598374/reader.html",
-        "sha256": "4e81ed174fde0963a8f106196d3ff8a2ce7c5b08456911feab6af97dc53a92f5",
+        "sha256": "1fe968d1394c7c7f18d23ffddd9384855baaffb37f9c789437dc0cf3501fb0e0",
         "pdf_sha256": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122",
         "pages": 10,
         "images": 1,
         "table_rows": 24,
-        "bytes": 77315,
-        "source_sha256": "48d2beeae3fd7e29360dd3686ffcd721e766e2ccc1a27faf927a9ce52e16cc70"
+        "bytes": 80871,
+        "source_sha256": "48d2beeae3fd7e29360dd3686ffcd721e766e2ccc1a27faf927a9ce52e16cc70",
+        "source_table_rows": 24
       },
       "338327": {
         "path": "/scarlett/p/338327/reader.html",
-        "sha256": "17bbdc1c9eff7e4c52b7509de4ff68487d70b0aed1f2613888a6bb2e3056926f",
+        "sha256": "3fbf8a3e48d0609cff8a5a736fbde76d5616d44c26e944fa7e64e94f1aad77d4",
         "pdf_sha256": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
         "pages": 10,
         "images": 1,
         "table_rows": 24,
-        "bytes": 199989,
-        "source_sha256": "37060fea464d75437cbaf03387703193e417726b05ddbc12a04b2d82bceb34b4"
+        "bytes": 203545,
+        "source_sha256": "37060fea464d75437cbaf03387703193e417726b05ddbc12a04b2d82bceb34b4",
+        "source_table_rows": 24
       }
     },
     "portable_reading_tests": {
@@ -3650,6 +3654,89 @@
           "Science palette and specification scope at the direct web entry"
         ]
       }
+    },
+    "offline_west_hall_evidence": {
+      "published_registers": {
+        "ir-7-checks.csv": "0aa96e260708c38bb66313407fbe6dc4345b3275e5ed755abe9a8ae5f344ab9f",
+        "pm-2-placements.csv": "37337f660509a42c0bd1ed2cee6336e5b7fd9a5fea439d113862d8dce0eb9780"
+      },
+      "cited_rows": [
+        "R2",
+        "D1"
+      ],
+      "readers": [
+        "691069",
+        "533089",
+        "598374",
+        "338327"
+      ],
+      "pdf_annotations_checked": {
+        "portal": 118,
+        "internal_pdf": 50,
+        "external_address_compared": 24
+      },
+      "normalized_page_pairs": 17,
+      "rendered_neutral_pages": 17,
+      "negative_controls_rejected": 16,
+      "browser_tasks": [
+        {
+          "width": 320,
+          "code": "338327",
+          "checkedLocalRows": 2,
+          "registerDownloads": 4,
+          "externalRequests": 0
+        },
+        {
+          "width": 320,
+          "code": "533089",
+          "checkedLocalRows": 2,
+          "registerDownloads": 2,
+          "externalRequests": 0
+        },
+        {
+          "width": 320,
+          "code": "598374",
+          "checkedLocalRows": 2,
+          "registerDownloads": 4,
+          "externalRequests": 0
+        },
+        {
+          "width": 320,
+          "code": "691069",
+          "checkedLocalRows": 2,
+          "registerDownloads": 2,
+          "externalRequests": 0
+        },
+        {
+          "width": 1280,
+          "code": "338327",
+          "checkedLocalRows": 2,
+          "registerDownloads": 4,
+          "externalRequests": 0
+        },
+        {
+          "width": 1280,
+          "code": "533089",
+          "checkedLocalRows": 2,
+          "registerDownloads": 2,
+          "externalRequests": 0
+        },
+        {
+          "width": 1280,
+          "code": "598374",
+          "checkedLocalRows": 2,
+          "registerDownloads": 4,
+          "externalRequests": 0
+        },
+        {
+          "width": 1280,
+          "code": "691069",
+          "checkedLocalRows": 2,
+          "registerDownloads": 2,
+          "externalRequests": 0
+        }
+      ],
+      "limits": "File identity, available fragments and offline browser actions were tested. External PDF links were compared across treatments. Physical print reproduction and independent reader results require separate observations."
     }
   }
 }
