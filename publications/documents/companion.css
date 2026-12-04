@@ -61,3 +61,18 @@ footer{margin-top:2rem;padding-top:1rem;border-top:1px solid #aaa}
  th,td{border-bottom:1px solid #aaa;padding:.39em .45em}
  li{margin:.23em 0}
 }
+
+/* Keep each publication name intact as the directory wraps. */
+.publication-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
+  padding: 0;
+  margin: .75rem 0;
+  list-style: none;
+}
+.publication-topics a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}

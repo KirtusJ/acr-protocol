@@ -36,6 +36,14 @@ def remote_digest(url, inspect_tags=False):
         check = subprocess.run(["pdfinfo", "-struct", "-"], input=structure, capture_output=True, timeout=60)
         if check.returncode or check.stderr.strip() or b"Document" not in check.stdout:
             raise ValueError(f"Could not read the tagged structure at {url}: {check.stderr.decode(errors='replace')}")
+        directory = url.rsplit("/", 1)[0] + "/"
+        expected = PORTAL + "/scarlett/records/acr/" if directory == PORTAL + "/scarlett/publications/acr/" else directory
+        links = subprocess.run(["pdfinfo", "-f", "1", "-l", "1", "-url", "-"], input=structure,
+                               capture_output=True, timeout=60, check=True)
+        cover_targets = [line.split()[-1] for line in links.stdout.decode("utf-8").splitlines()
+                         if line.split()[:2] == ["1", "Annotation"]]
+        if cover_targets.count(expected) != 1:
+            raise ValueError(f"Expected one cover link to {expected} in {url}")
     return result.hexdigest()
 
 def verify_case_material(records, expected_paths):
