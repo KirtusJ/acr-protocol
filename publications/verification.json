@@ -1,7 +1,7 @@
 {
-  "scope": "Officers’ portrait on the Scarlett Brand covers, preserved printed deposits and synchronized publication collections.",
+  "scope": "Scarlett product catalogue, tier pricing, Personal source distribution, Relay Newswire homepage feature and publication access.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T04:43:01.908898+00:00",
+  "checked_utc": "2026-12-04T05:00:39.648670+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,8 +56,8 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 22810475,
-      "sha256": "a26a11daef6ccd337c033f294b5d3458bbb1b4d1bd1573bf5f35fa1302ef6617",
+      "bytes": 22810531,
+      "sha256": "9672a3615c0ddb2dea95d61c185bb86939a6c51f0afac4a0a59118cf46b019fd",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
@@ -82,7 +82,7 @@
       },
       "entry_guide": {
         "file": "Start here.html",
-        "sha256": "3edf50cefc74168aa49174e1ed297678bc8a29a8d3f0cc0d436acc0a70d5c776"
+        "sha256": "13b43fe9d575822d91ffe223be531e5698dabf0a835748993fbbe8afbc5cf3cb"
       },
       "printed_copy_index": {
         "file": "Printed copy index.html",
@@ -2922,6 +2922,42 @@
         "https://helpx.adobe.com/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html",
         "https://www.ibm.com/annualreport/assets/past-reports/2022-ibm-annual-report.pdf#page=1"
       ]
+    },
+    "personal_distribution": {
+      "module_count": 7,
+      "manuscripts": 14,
+      "licence": "GPL-3.0-only",
+      "source": "https://github.com/KirtusJ/scarlett/tree/main/distributions/personal",
+      "terms": "https://github.com/KirtusJ/scarlett/blob/main/distributions/personal/LICENSE",
+      "zip_sha256": "4078ba882664f67d9c4914910f794ce2da83acd1dbef06b1e20e7364acfcb45a",
+      "checks": "Fourteen source texts compared with the deposited manuscripts, allowing the distribution notice and one copy of each opening paragraph. Two independent package builds produced identical bytes."
+    },
+    "website_catalogue": {
+      "products": "https://kirtusj.github.io/scarlett/scarlett/products/",
+      "pricing": "https://kirtusj.github.io/scarlett/scarlett/pricing/",
+      "flagship_case": "https://kirtusj.github.io/acr-protocol/relay/",
+      "scope": "Fictional incident and recorded decision. The example supplies no comparative timing measurement.",
+      "prepublication_checks": {
+        "page_viewport_combinations": 30,
+        "viewport_widths_css_pixels": [
+          320,
+          390,
+          768,
+          1151,
+          1440,
+          4080
+        ],
+        "keyboard_navigation_without_javascript": "Products to Pricing via mobile menu",
+        "portal_html_pages_checked": 597,
+        "unique_internal_targets": 4578,
+        "internal_link_errors": 0,
+        "portal_pdf_link_bottoms_at_320x568_css_pixels": [
+          294,
+          294,
+          442,
+          442
+        ]
+      }
     }
   }
 }

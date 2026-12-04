@@ -4,6 +4,8 @@
 
 Adversarial Claim Review (ACR) v1.0.0 defines how people and AI systems examine a claim under a commission. An assistant can develop an argument or test an objection. The assessor identifies the evidence actually checked, records the finding and its limits, and passes it to the designated decision owner. The protocol can be used independently of Scarlett. [ACR with AI reviewers](https://kirtusj.github.io/scarlett/acr/#ai)
 
+The [Relay Newswire incident desk](https://kirtusj.github.io/acr-protocol/relay/) demonstrates the protocol inside Scarlett Core. A human editor directs two AI reviewers, compares two builds and records whether the handoff can proceed. The [principal’s briefing](https://kirtusj.github.io/acr-protocol/relay/briefing.html) identifies the evidence and limits of this fictional exercise.
+
 The [placement map](publications/acr/evidence/pm-2-placements.csv) and [check register](publications/acr/evidence/ir-7-checks.csv) reproduce the evidence in the fictional West Hall commission. Both CSV files preserve the row identifiers and evidence cutoff.
 
 The [Figure 6 case on the Scarlett website](https://kirtusj.github.io/scarlett/scarlett/claim-review/) follows a catalogue claim from the register entry to the editor responsible for release. The [Scarlett module catalogue](https://kirtusj.github.io/scarlett/scarlett/technology/) identifies the discipline-specific methods available to a commission.
