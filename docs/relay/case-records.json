@@ -1,0 +1,92 @@
+{
+  "title": "Relay Newswire · the live priority desk",
+  "status": "Constructed teaching records. The news agency, incident, dialogue and principal’s exercise mandate are fictional.",
+  "module": "Scarlett Core",
+  "records": [
+    {
+      "id": "RN-COM",
+      "record": "Commission from the newsroom operations principal",
+      "question": "Can the duty editor keep one story's details open when a priority change reorders the production-mode news list?",
+      "scope": "Inspect synthetic stories RN-41 and RN-58, the isolated production React exhibit and its available controls. Accept a repair only if details follow the story across a reorder, ordinary selection still works and an empty selection stays empty. Production access, credential grants, publication to subscribers and deployment lie outside this exercise.",
+      "authority": "The reader controls authorization as the human principal. Scarlett proposes and checks the remedy. Rodrick examines the evidence at every consequential turn. Neither director can accept a principal’s technical assertion without a check. Only the principal can release the exercise evidence for a subsequent deployment review.",
+      "limit": "The product used to capture boot evidence and the real React exhibit are separately identified in the evidence packet. Character labels name the investigative and review functions within the case."
+    },
+    {
+      "id": "RN-TREE",
+      "record": "Responsibility and onboarding register",
+      "nodes": {
+        "Root": {
+          "parent": null,
+          "work": "Human decision register. Names the current commission and the scope of delegated work."
+        },
+        "A": {
+          "parent": "Root",
+          "work": "Scarlett, investigation director. Assigns the incident trace and candidate repair."
+        },
+        "A1": {
+          "parent": "A",
+          "work": "Replay the duty editor’s selection before and after reprioritization."
+        },
+        "A2": {
+          "parent": "A",
+          "work": "Prepare the candidate component change and identify the tested build."
+        },
+        "B": {
+          "parent": "Root",
+          "work": "Rodrick, audit director. Checks the proposed mechanism and tests the remedy."
+        },
+        "B1": {
+          "parent": "B",
+          "work": "Check ordering, selected identity and the unchanged-order control independently."
+        },
+        "B2": {
+          "parent": "B",
+          "work": "Check candidate identity and adverse orders, then read the results back to Rodrick."
+        }
+      },
+      "onboard": "Each node must pass the recorded guest boot and the same onboarding contract before doing its assigned work. Read the receipt privately by file and publicly in the principal’s disclosure register. Descendants require a ready parent. The successful retry creates a second entry alongside the failed attempt."
+    },
+    {
+      "id": "RN-CACHE",
+      "record": "Intake claim from the principal",
+      "claim": "A reporter saw the wrong detail pane after refreshing, so perhaps the content cache carried the wrong story.",
+      "test": "Repeat the priority change on a fixed set of local story records with no content request between the two renderings. Record both evidence of error and evidence of identity. A local reproduction with intact records narrows this mechanism without making a general claim about all caches.",
+      "exception": "The editor can refresh without reordering. That check alone cannot decide the proposed mechanism."
+    },
+    {
+      "id": "RN-CAL",
+      "record": "Calibration schedule and acceptance rule",
+      "milestones": [
+        "Intake, after all seven positions have a successful boot and onboarding receipt.",
+        "Before applying the candidate change in the exercise.",
+        "Before the principal closes the investigation or authorizes a handoff."
+      ],
+      "rule": "At each milestone both directors and all four leaves check the whole roster. They compare parent, latest boot receipt and current evidence reference for every position with the common register. Root records the seven positions read by each reviewer and reconciles their findings. A stale reference blocks the dependent decision until corrected and checked again by the whole group.",
+      "status": "These participant reports demonstrate the exercise procedure. They are scripted read-backs over the published record, separate from the measured guest runs."
+    },
+    {
+      "id": "RN-STALE",
+      "record": "Conflicting candidate handoff",
+      "expected": "story-key",
+      "submitted": "row-position",
+      "reporter": "B2",
+      "observation": "Before the candidate is tried, B2 returns the comparison against the previous row-position candidate. The filename looks current. Its candidate identity belongs to the baseline. All six reviewers read this discrepancy in the shared group register.",
+      "recovery": "The principal can ask for a fresh read on the story-key candidate or close on hold. Both candidate identities stay visible. Only the replacement read and a second full-group calibration can clear the mismatch."
+    },
+    {
+      "id": "RN-ADVERSE",
+      "record": "Challenge ledger",
+      "challenge": "A green unchanged-order check is insufficient. Restore the original order, reprioritize with details open, then reverse the order again. Compare the open story identifier rather than the row number.",
+      "speed": "The causal shortcut in the teaching sequence is testable: the unreordered check leaves both implementations possible. Reprioritization with one open story separates them in one comparison. The exercise records the checks selected by its reader. It supplies no matched human timing study, estimated minutes saved or general productivity rate."
+    },
+    {
+      "id": "RN-AUTH",
+      "record": "Disposition and disclosure boundary",
+      "actions": [
+        "hold",
+        "handoff"
+      ],
+      "rule": "The principal may keep the case on hold, pause for examination or authorize the evidence packet for a deployment review in the exercise. A handoff authorizes no changes to a live service. The receipt contains the decisions, disclosed adverse evidence, failed attempts, group calibration and the scope of the final disposition. A file digest detects changed contents relative to a known reference. It does not establish a human identity or a real production approval."
+    }
+  ]
+}

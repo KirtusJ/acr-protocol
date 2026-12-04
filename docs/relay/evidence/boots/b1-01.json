@@ -1,0 +1,69 @@
+{
+  "id": "b1-01",
+  "node": "B1",
+  "parent": "B",
+  "status": "ready",
+  "started_utc": "2026-12-04T04:23:46.634430+00:00",
+  "case": "relay-newswire",
+  "predecessor_attempt": null,
+  "principal_authority": "Exercise decision only. No external release, live authorization or live model session.",
+  "parent_file": "b-01.json",
+  "parent_sha256": "054a36ee16b308b3d739ac70f1ff236fcd23c0c8d52bd4c9168c2c5eae5e40c5",
+  "commission": "commissions/b1-01.txt",
+  "commission_sha256": "355dd5f90350a91771decbca7f2565d246b10e1d48cbbbc0654159ec19589e2a",
+  "serial": "logs/b1-01.txt",
+  "disk_sha256": "84d10f30b738694c7eeef32e390ec71d40ce9231613e4bcd4302db1006c36599",
+  "inputs": {
+    "commission.txt": {
+      "path": "PCPOS/IN0.DAT",
+      "bytes": 267,
+      "sha256": "355dd5f90350a91771decbca7f2565d246b10e1d48cbbbc0654159ec19589e2a"
+    },
+    "acr-core.md": {
+      "path": "PCPOS/IN1.DAT",
+      "bytes": 138793,
+      "sha256": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6"
+    },
+    "scarlett-core.md": {
+      "path": "PCPOS/IN2.DAT",
+      "bytes": 147997,
+      "sha256": "beb437aea72b8021c57e7072ab9da3a028a634145ba5c72164fc2359a0aa3558"
+    },
+    "parent.json": {
+      "path": "PCPOS/IN3.DAT",
+      "bytes": 3048,
+      "sha256": "054a36ee16b308b3d739ac70f1ff236fcd23c0c8d52bd4c9168c2c5eae5e40c5"
+    }
+  },
+  "application_sha256": "d01a1c501c2c322956da226a0c62c9ec18eafe7df793f5ccd64c1003f360bd95",
+  "kernel_file_sha256": "c362b3b54846f865c28b3e75a8d6875281b8f62f4e9930aa36a74f1818fb9c7a",
+  "loader_file_sha256": "0165d1b6818d2429d73f08ca57751d131fd3a4c5611187abfb60067d7f05d442",
+  "loader_expected": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+  "qemu_version": {
+    "micro": 0,
+    "minor": 1,
+    "major": 11
+  },
+  "qemu_pid": 13676,
+  "firmware_sha256": "33090cc07675baa5190d9f1e84bf5176b33bcbfa9bacac522961150cdb6dbb2a",
+  "qemu_process_closed": true,
+  "vm_end_utc": "2026-12-04T04:23:55.563474+00:00",
+  "measured_kernel": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+  "uefi": true,
+  "long_mode": true,
+  "kernel_checks_passed": 71,
+  "kernel_checks_failed": [],
+  "desktop_1920x1080": true,
+  "accepted_onboarding": true,
+  "work_admitted": true,
+  "guest_input_sha256": {
+    "commission.txt": "355dd5f90350a91771decbca7f2565d246b10e1d48cbbbc0654159ec19589e2a",
+    "acr-core.md": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6",
+    "scarlett-core.md": "beb437aea72b8021c57e7072ab9da3a028a634145ba5c72164fc2359a0aa3558",
+    "parent.json": "054a36ee16b308b3d739ac70f1ff236fcd23c0c8d52bd4c9168c2c5eae5e40c5"
+  },
+  "guest_readback": "RELAY READY node=B1 parent=B attempt=b1-01 principal=human autopilot=off scope=Scarlett-Core production_write=none",
+  "work_limit": "Observe and report within the demonstration. Only the exercise principal can choose the next consequential action.",
+  "closed_utc": "2026-12-04T04:23:55.628042+00:00",
+  "serial_sha256": "005871afe229f2509a55dbd36fdb3f16754cb3a630f9dcfa4401ab0595550748"
+}

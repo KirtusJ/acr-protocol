@@ -381,11 +381,13 @@ def verify_overview_pack(report):
         with ZipFile(saved) as archive:
             extra = overview["case_study_files"]
             folder = "Case study files/"
-            if set(extra) != {folder + f for f in ("index.html", "nq-01-reviewer.zip", "nq-02-reviewer.zip", "nq-03-reviewer.zip", "alder-span-workbench.zip", "meridian-workbench.zip", "fenwick-workbench.zip", "North Quay briefing.html", "linden-workbench.zip")}:
+            if set(extra) != {folder + f for f in ("index.html", "nq-01-reviewer.zip", "nq-02-reviewer.zip", "nq-03-reviewer.zip", "alder-span-workbench.zip", "meridian-workbench.zip", "fenwick-workbench.zip", "North Quay briefing.html", "linden-workbench.zip", "relay-workbench.zip")}:
                 raise ValueError("The case study directory is incomplete.")
             for name, checksum in extra.items():
                 if sha256(archive.read(name)).hexdigest() != checksum:
                     raise ValueError(f"The archived case material differs: {name}")
+                if name.endswith("relay-workbench.zip") and archive.read(name) != (ROOT / "docs/relay/relay-workbench.zip").read_bytes():
+                    raise ValueError("Offline Core workbench differs from its deposit.")
                 if name.endswith("linden-workbench.zip") and archive.read(name) != (ROOT / "docs/linden/linden-workbench.zip").read_bytes():
                     raise ValueError("Offline Statistics workbench differs from its deposit.")
                 if name.endswith("fenwick-workbench.zip") and archive.read(name) != (ROOT / "docs/fenwick/fenwick-workbench.zip").read_bytes():
@@ -485,6 +487,7 @@ def main():
     from verify_linden_delivery import verify as verify_linden
     verify_linden(ROOT / "docs/linden")
     subprocess.run(["python3", "-B", str(ROOT / "docs/linden/test_linden.py")], check=True)
+    subprocess.run(["node", str(ROOT / "docs/relay/check-delivery.cjs")], check=True)
     verify_overview_pack(report)
     verify_north_quay(ROOT / "docs/north-quay")
     verify_review_desk()

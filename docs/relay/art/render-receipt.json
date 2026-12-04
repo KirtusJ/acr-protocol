@@ -1,0 +1,32 @@
+{
+  "title": "Relay Newswire masthead",
+  "source": "relay-signal.svg",
+  "source_sha256": "d67356c6e3afad8107335218c47c95cab964335b03de3851399d42caa8698856",
+  "native_application": "Native Studio SVGProof",
+  "native_elf_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+  "measured_kernel": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+  "firmware_sha256": "33090cc07675baa5190d9f1e84bf5176b33bcbfa9bacac522961150cdb6dbb2a",
+  "resolution_dpi": 192,
+  "master": {
+    "path": "relay-signal-high.png",
+    "sha256": "ec8c43d3ab88a8df96bbeab5fcf7e9ad68321d62b9611510ff469dd18b60efbe",
+    "size": [
+      1920,
+      640
+    ],
+    "rgb_sha256": "8f6704ce173d2aa3c1b9f751e6c257f94c27fc76c800d6aea8d7ee3999aef5de",
+    "provenance": "Unmodified guest PNG received on the serial export channel."
+  },
+  "preview": {
+    "path": "relay-signal-low.png",
+    "sha256": "c083fba7ea7f6b060dc28b619361ad4b4a9560a69cf8c0cae805a95becc383a7",
+    "size": [
+      720,
+      240
+    ],
+    "provenance": "Lanczos downsampling of the master on the host."
+  },
+  "export_utc": "2026-12-04T04:21:52.005111+00:00",
+  "serial_sha256": "43dc1c0476d425a686320c299e575bf4ae1b62b973138da7fa9242964825b1c7",
+  "source_identity": "https://github.com/KirtusJ/pcp-os/tree/fd42b4f0397e70f0843c48524ac9488fded702f2/store/apps/pcp-native-studio"
+}

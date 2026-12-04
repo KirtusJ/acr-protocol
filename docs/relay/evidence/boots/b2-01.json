@@ -1,0 +1,65 @@
+{
+  "id": "b2-01",
+  "node": "B2",
+  "parent": "B",
+  "status": "failed",
+  "started_utc": "2026-12-04T04:23:55.629593+00:00",
+  "case": "relay-newswire",
+  "predecessor_attempt": null,
+  "principal_authority": "Exercise decision only. No external release, live authorization or live model session.",
+  "parent_file": "b-01.json",
+  "parent_sha256": "054a36ee16b308b3d739ac70f1ff236fcd23c0c8d52bd4c9168c2c5eae5e40c5",
+  "commission": "commissions/b2-01.txt",
+  "commission_sha256": "3f6d86ea5b696381e79658881b889fcd5dea7448634589af75eb898c4dfbd403",
+  "serial": "logs/b2-01.txt",
+  "disk_sha256": "9fcaf4ed73de5384e75899b35d0d9388c49ae54cd28038377928e2318104a9b4",
+  "inputs": {
+    "commission.txt": {
+      "path": "PCPOS/IN0.DAT",
+      "bytes": 267,
+      "sha256": "3f6d86ea5b696381e79658881b889fcd5dea7448634589af75eb898c4dfbd403"
+    },
+    "acr-core.md": {
+      "path": "PCPOS/IN1.DAT",
+      "bytes": 138793,
+      "sha256": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6"
+    },
+    "scarlett-core.md": {
+      "path": "PCPOS/IN2.DAT",
+      "bytes": 147997,
+      "sha256": "beb437aea72b8021c57e7072ab9da3a028a634145ba5c72164fc2359a0aa3558"
+    },
+    "parent.json": {
+      "path": "PCPOS/IN3.DAT",
+      "bytes": 3048,
+      "sha256": "054a36ee16b308b3d739ac70f1ff236fcd23c0c8d52bd4c9168c2c5eae5e40c5"
+    }
+  },
+  "application_sha256": "d01a1c501c2c322956da226a0c62c9ec18eafe7df793f5ccd64c1003f360bd95",
+  "kernel_file_sha256": "c362b3b54846f865c28b3e75a8d6875281b8f62f4e9930aa36a74f1818fb9c7a",
+  "loader_file_sha256": "0165d1b6818d2429d73f08ca57751d131fd3a4c5611187abfb60067d7f05d442",
+  "loader_expected": "0000000000000000000000000000000000000000000000000000000000000000",
+  "fault": "Operator injected all-zero expected kernel measurement on this isolated boot disk.",
+  "qemu_version": {
+    "micro": 0,
+    "minor": 1,
+    "major": 11
+  },
+  "qemu_pid": 3000,
+  "firmware_sha256": "33090cc07675baa5190d9f1e84bf5176b33bcbfa9bacac522961150cdb6dbb2a",
+  "qemu_process_closed": true,
+  "vm_end_utc": "2026-12-04T04:24:02.676249+00:00",
+  "measured_kernel": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+  "uefi": true,
+  "long_mode": true,
+  "kernel_checks_passed": 39,
+  "kernel_checks_failed": [
+    "the running image measures as the value the loader named"
+  ],
+  "desktop_1920x1080": true,
+  "accepted_onboarding": false,
+  "failure": "Kernel measurement disagreed with the loader. The guest entered SAFE before starting the onboarding program.",
+  "work_admitted": false,
+  "closed_utc": "2026-12-04T04:24:02.720576+00:00",
+  "serial_sha256": "b3094160aa07a888e6301841d932eb122d437917f61eda716823d08a7f7a767e"
+}

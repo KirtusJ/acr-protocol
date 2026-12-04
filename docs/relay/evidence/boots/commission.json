@@ -1,0 +1,13 @@
+{
+  "kind": "fixture-commission",
+  "case": "Relay Newswire",
+  "goal": "Identify the cause of the story-detail mismatch after reprioritization. Demonstrate a candidate repair and evidence for a human decision.",
+  "principal": "Human reader",
+  "autopilot": false,
+  "production_write": false,
+  "case_modules": [
+    "Scarlett Core"
+  ],
+  "authority": "Constructed commission for the published exercise.",
+  "retry_policy": "The interactive principal can hold, or authorize a new attempt using the pinned loader measurement. The published retry captures the authorized branch of the exercise."
+}

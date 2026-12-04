@@ -1,0 +1,12 @@
+case=relay-newswire
+node=A1
+parent=A
+attempt=a1-01
+parent_sha256=e8ac8cf8a221c85ce77c79953fe10ca568dbbfede62ecd501ad549cc9dc234a6
+principal=human
+autopilot=off
+modules=Scarlett-Core
+method=acr.core-1.0
+authority=observe-and-report
+production_write=none
+end=confirmed

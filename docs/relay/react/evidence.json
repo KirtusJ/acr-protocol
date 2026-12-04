@@ -1,0 +1,472 @@
+{
+  "exhibit": "Relay Newswire production-mode React exhibit",
+  "versions": {
+    "react": "18.3.1",
+    "react_dom": "18.3.1"
+  },
+  "runner": {
+    "engine": "Chromium",
+    "browser_version": "158.0.4370.45",
+    "platform": "win32",
+    "node": "v24.22.3",
+    "transport": "extracted files with network disabled"
+  },
+  "source_sha256": {
+    "index.html": "a8752ddfc1bc55d1796fba895c3afdbef2086256fba11bd5bc45227f3129afcf",
+    "desk.js": "adcffd547e7870949768997d1b60cf5bd2fe90e92454b9f48d629ab623b9f7cf",
+    "exhibit.css": "dbf31eef5133f53196a50bb83e737aab2e632dc91fcbe526527c767b3bb92f5b",
+    "runtime/react.production.min.js": "d949f1c3687aedadcedac85261865f29b17cd273997e7f6b2bfc53b2f9d4c4dd",
+    "runtime/react-dom.production.min.js": "35f4f974f4b2bcd44da73963347f8952e341f83909e4498227d4e26b98f66f0d",
+    "runtime/provenance.json": "2b91551fefc197557f1d86f4ffcd0551a1fea39521c389c905185aa6d9048c7f"
+  },
+  "probes": {
+    "original": {
+      "no_move": {
+        "label": "Editor opens the note, with no update",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-41",
+          "RN-58",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "open_after_move": {
+        "label": "Editor opens the note after the priority update",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "move": {
+        "label": "Open note across a priority update",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-58"
+        ],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": false
+      },
+      "duplicate": {
+        "label": "The same priority update arrives twice",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-58"
+        ],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": false
+      },
+      "tied": {
+        "label": "Tied priorities restore the ferry to first place",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-41",
+          "RN-58",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "repeat": {
+        "label": "A second reorder after the tied update",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-58"
+        ],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": false
+      },
+      "restored": {
+        "label": "Restore the original order after the mismatch",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-41",
+          "RN-58",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "no_selection": {
+        "label": "Receive an update before any note is selected",
+        "expected_open": [],
+        "displayed_open": [],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": true
+      }
+    },
+    "candidate": {
+      "no_move": {
+        "label": "Editor opens the note, with no update",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-41",
+          "RN-58",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "open_after_move": {
+        "label": "Editor opens the note after the priority update",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "move": {
+        "label": "Open note across a priority update",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "duplicate": {
+        "label": "The same priority update arrives twice",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "tied": {
+        "label": "Tied priorities restore the ferry to first place",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-41",
+          "RN-58",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "repeat": {
+        "label": "A second reorder after the tied update",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "restored": {
+        "label": "Restore the original order after the mismatch",
+        "expected_open": [
+          "RN-41"
+        ],
+        "displayed_open": [
+          "RN-41"
+        ],
+        "feed_order": [
+          "RN-41",
+          "RN-58",
+          "RN-73"
+        ],
+        "matches": true
+      },
+      "no_selection": {
+        "label": "Receive an update before any note is selected",
+        "expected_open": [],
+        "displayed_open": [],
+        "feed_order": [
+          "RN-58",
+          "RN-41",
+          "RN-73"
+        ],
+        "matches": true
+      }
+    }
+  },
+  "comparison": {
+    "unit": "One captured check of requested and displayed open story IDs in the browser.",
+    "question": "How many checks does each prescribed path take to expose this fixture and pass the same candidate controls?",
+    "smoke_first": {
+      "through_first_mismatch": 3,
+      "through_acceptance": 7,
+      "observations": [
+        {
+          "label": "No feed update",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-41",
+            "RN-58",
+            "RN-73"
+          ],
+          "matches": true
+        },
+        {
+          "label": "Open after feed update",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-58",
+            "RN-41",
+            "RN-73"
+          ],
+          "matches": true
+        },
+        {
+          "label": "Open across reorder",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-58"
+          ],
+          "feed_order": [
+            "RN-58",
+            "RN-41",
+            "RN-73"
+          ],
+          "matches": false
+        }
+      ],
+      "acceptance": [
+        {
+          "label": "Open across reorder",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-58",
+            "RN-41",
+            "RN-73"
+          ],
+          "matches": true
+        },
+        {
+          "label": "Repeated feed",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-58",
+            "RN-41",
+            "RN-73"
+          ],
+          "matches": true
+        },
+        {
+          "label": "Tied priority",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-41",
+            "RN-58",
+            "RN-73"
+          ],
+          "matches": true
+        },
+        {
+          "label": "Subsequent reorder",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-58",
+            "RN-41",
+            "RN-73"
+          ],
+          "matches": true
+        }
+      ]
+    },
+    "incident_sequence_first": {
+      "through_first_mismatch": 1,
+      "through_acceptance": 5,
+      "observations": [
+        {
+          "label": "Open across reorder",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-58"
+          ],
+          "feed_order": [
+            "RN-58",
+            "RN-41",
+            "RN-73"
+          ],
+          "matches": false
+        }
+      ],
+      "acceptance": [
+        {
+          "label": "Open across reorder",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-58",
+            "RN-41",
+            "RN-73"
+          ],
+          "matches": true
+        },
+        {
+          "label": "Repeated feed",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-58",
+            "RN-41",
+            "RN-73"
+          ],
+          "matches": true
+        },
+        {
+          "label": "Tied priority",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-41",
+            "RN-58",
+            "RN-73"
+          ],
+          "matches": true
+        },
+        {
+          "label": "Subsequent reorder",
+          "expected_open": [
+            "RN-41"
+          ],
+          "displayed_open": [
+            "RN-41"
+          ],
+          "feed_order": [
+            "RN-58",
+            "RN-41",
+            "RN-73"
+          ],
+          "matches": true
+        }
+      ]
+    },
+    "limits": "Constructed paths differ only in probe order and the two preliminary smoke checks. Counts exclude boot, review, authoring and deployment. No elapsed-time or single-agent performance comparison was measured."
+  },
+  "checks": {
+    "controls_per_build": 8,
+    "viewport_widths": [
+      320,
+      390,
+      768,
+      1280
+    ],
+    "browser_errors": [],
+    "external_requests": []
+  }
+}

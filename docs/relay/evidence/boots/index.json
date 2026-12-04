@@ -1,0 +1,97 @@
+{
+  "case": "Relay Newswire",
+  "format": "Scarlett Core boot evidence",
+  "mode": "Observed reference runs in isolated QEMU guests. Interactive principal decisions replay these captured branches.",
+  "os_source": "https://github.com/KirtusJ/pcp-os/tree/fd42b4f0397e70f0843c48524ac9488fded702f2/store/apps/pcp-native-studio/",
+  "scarlett_core": "https://github.com/KirtusJ/scarlett/blob/a5b6159ef7073fe8c3216bfd26ee649df784a95a/publications/scarlett/enterprise/specification/source.md",
+  "acr_core": "https://github.com/KirtusJ/scarlett/blob/a5b6159ef7073fe8c3216bfd26ee649df784a95a/publications/scarlett/method/MODULES/01_Core/SOURCE/Specification.md",
+  "module_scope": [
+    "Scarlett Core"
+  ],
+  "attempts": [
+    {
+      "id": "root-01",
+      "node": "Root",
+      "parent": null,
+      "status": "ready",
+      "receipt": "root-01.json",
+      "receipt_sha256": "1cc48ae8970604eda1a292058d32d20d9f47be5572a916513ccaacd0cab55858",
+      "serial": "logs/root-01.txt",
+      "serial_sha256": "a12258b47b9cf4fc80f87c85703e0c1b4adad3ffcbcecc53f8714fc55c255bf9"
+    },
+    {
+      "id": "a-01",
+      "node": "A",
+      "parent": "Root",
+      "status": "ready",
+      "receipt": "a-01.json",
+      "receipt_sha256": "e8ac8cf8a221c85ce77c79953fe10ca568dbbfede62ecd501ad549cc9dc234a6",
+      "serial": "logs/a-01.txt",
+      "serial_sha256": "b04bb165c2764f1b1418cacb0589ee3139ae0531b11a5eb49383ad6268315d85"
+    },
+    {
+      "id": "a1-01",
+      "node": "A1",
+      "parent": "A",
+      "status": "ready",
+      "receipt": "a1-01.json",
+      "receipt_sha256": "e685499eb1b3b42822875ab8cebf01c2c7e4feadede9fc0931ea20d03aeb7641",
+      "serial": "logs/a1-01.txt",
+      "serial_sha256": "7616d44fc01b6cc4baf90cd7cf29049de27622631f44fb4eb82dbf446655ef44"
+    },
+    {
+      "id": "a2-01",
+      "node": "A2",
+      "parent": "A",
+      "status": "ready",
+      "receipt": "a2-01.json",
+      "receipt_sha256": "471d96b9486ad30bfa5c585bc6af1d9e3156cbec4186012d16752f30a755825b",
+      "serial": "logs/a2-01.txt",
+      "serial_sha256": "a55f256a3a7ff1ba6e78c54d6bd9c06f5437e9e3cfb9410e116b657dd0da1e97"
+    },
+    {
+      "id": "b-01",
+      "node": "B",
+      "parent": "Root",
+      "status": "ready",
+      "receipt": "b-01.json",
+      "receipt_sha256": "054a36ee16b308b3d739ac70f1ff236fcd23c0c8d52bd4c9168c2c5eae5e40c5",
+      "serial": "logs/b-01.txt",
+      "serial_sha256": "4d6644240543d8d4c9870479c4c36e999537c15b4772418b289d527c381e6c5a"
+    },
+    {
+      "id": "b1-01",
+      "node": "B1",
+      "parent": "B",
+      "status": "ready",
+      "receipt": "b1-01.json",
+      "receipt_sha256": "c8c656c39a38c68c58bab206ff940208828b8d194f61dd3c730c84619d10d811",
+      "serial": "logs/b1-01.txt",
+      "serial_sha256": "005871afe229f2509a55dbd36fdb3f16754cb3a630f9dcfa4401ab0595550748"
+    },
+    {
+      "id": "b2-01",
+      "node": "B2",
+      "parent": "B",
+      "status": "failed",
+      "receipt": "b2-01.json",
+      "receipt_sha256": "5eb3d6d54ba4ad0df0ec2e0543791b2427461c909890f6df841d132920875f76",
+      "serial": "logs/b2-01.txt",
+      "serial_sha256": "b3094160aa07a888e6301841d932eb122d437917f61eda716823d08a7f7a767e"
+    },
+    {
+      "id": "b2-02",
+      "node": "B2",
+      "parent": "B",
+      "status": "ready",
+      "receipt": "b2-02.json",
+      "receipt_sha256": "6d8cf633afe15ed68993cd0c86c1e608577b1a945632c084d01c350943037d70",
+      "serial": "logs/b2-02.txt",
+      "serial_sha256": "dc02acdca79e3cdd61a9dce70245c2130862ff3db3cf04fac51460dcc17b3e55"
+    }
+  ],
+  "verifier": "verify.py",
+  "guest_source": "source/onboard.c",
+  "guest_binary": "source/relay-onboard.elf",
+  "guest_binary_sha256": "d01a1c501c2c322956da226a0c62c9ec18eafe7df793f5ccd64c1003f360bd95"
+}

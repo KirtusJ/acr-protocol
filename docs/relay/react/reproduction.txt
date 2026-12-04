@@ -1,0 +1,32 @@
+Relay Newswire · React queue reproduction
+Scarlett Core case study
+
+Open index.html in a browser from the extracted case folder. Both copies of React come from the production UMD distributions of React 18.3.1. The file runtime/provenance.json identifies the release packages and the two accompanying licence files.
+
+The editor opens RN-41 before a priority update. RN-58 then replaces RN-41 at the head of the queue. The reported failure concerns which story is open after that move. Each note still displays text belonging to its own row. The fixture contains no unpublished newsroom material.
+
+Manual reproduction
+
+1. Select Incident build and choose Restart current build.
+2. Open the note for RN-41. Apply the priority update.
+3. Record an observation. The editor requested RN-41. The displayed note belongs to RN-58.
+4. Select Candidate repair and repeat steps 2 and 3. Both identifiers are RN-41.
+5. Apply the same update again. Record the result. Apply tied priorities, record, then apply the priority update and record again. The repaired row keeps its note through all three changes.
+
+The controls also admit a misleading result. Starting with a fresh queue, accept the priority update before you open RN-41. Both builds then show RN-41. The decisive condition is that the note was already open when its story changed position. Returning the queue to its original order before inspecting it can conceal the original mismatch.
+
+Automated reproduction
+
+Use Node.js and the Playwright package with an installed Chromium browser. Install them in your own test environment. From this directory, run:
+
+  node check.cjs
+
+For a Playwright installation using Microsoft Edge, set the CHROMIUM_CHANNEL environment variable to msedge before running the command. With the default Playwright configuration, install its Chromium browser. The checker opens the exhibit from local files with the browser network disabled. To capture a fresh evidence file in a working copy, run node check.cjs --record. The default command checks the new observations against the deposit without changing it.
+
+The checker reads rendered notes independently from the operation log. It covers the order before and after a move, both negative controls, duplicate feed, tied priorities, repeated moves, restoration, and an empty selection. The JSON records the browser version, file fingerprints, order received and story identifiers displayed.
+
+Two diagnostic paths
+
+Both paths start with the same incident build and end with the same four candidate acceptance checks. One path opens a note in a stationary queue, then opens one after the update on a fresh queue. Its third check performs the reported sequence and reveals the defect. The other starts with the editor’s requested sequence and exposes the mismatch on its first check. The two paths take seven and five observations respectively through candidate acceptance. An observation is one recorded comparison of requested and displayed story identifiers.
+
+These are prescribed routes through this fixture. Counts exclude boot, onboarding, calibration, review and deployment. There was no timed comparison, historical incident, or study of solo versus paired directors. The service owner retains release authority.

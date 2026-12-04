@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News queue reproduction · Relay Newswire</title>
+  <link rel="stylesheet" href="exhibit.css">
+  <script defer src="runtime/react.production.min.js"></script>
+  <script defer src="runtime/react-dom.production.min.js"></script>
+  <script defer src="desk.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the reproduction</a>
+<header><div class="frame"><a href="../index.html">Return to the incident desk</a><span>Relay Newswire</span></div></header>
+<main id="main" class="frame">
+  <h1>Which story did the editor open?</h1>
+  <p class="intro">An editor opens the production note for the ferry timetable. While the note is open, the library story moves into the lead position. The open note should still belong to the ferry story.</p>
+  <div id="exhibit"></div>
+  <noscript><p>The interactive queue requires JavaScript. The recorded run and source are available below. On the original build, the library note opened after the reorder. The repaired build kept the ferry note open.</p></noscript>
+  <section class="reference" aria-labelledby="evidence-title"><h2 id="evidence-title">Evidence for the principal’s decision</h2>
+    <p>Open the ferry note, apply the priority update, then record the observation. Repeat with the candidate repair. Both builds receive the same three stories and the same updates. Selecting a build starts a fresh run. Recording reads the story identifiers from the displayed notes and compares them with the editor’s recorded choices.</p>
+    <p>The production distributions of React and React DOM run locally. The news items, queue events and newsroom are fictional. These events do not reach a live newsroom.</p>
+    <ul><li><a href="evidence.json">Browser observations and source fingerprints</a></li><li><a href="desk.js">Source for the running queue</a></li><li><a href="reproduction.txt">Instructions for repeating the controls</a></li></ul>
+    <details><summary>Technical basis for the repair</summary><p>A row stores whether its note is open. The original list gives each row its position as its React key. After a reorder, the first component keeps its state while receiving a different story. The candidate uses the stable story identifier as the key. Changing the priority then moves the component and its open state together. Both builds read identical story data and use the same sort.</p>
+    <p>React explains how a key lets a list item retain its identity across a move, and how identity determines which component keeps its state. <a href="https://react.dev/learn/rendering-lists#keeping-list-items-in-order-with-key">Rendering lists</a> · <a href="https://react.dev/learn/preserving-and-resetting-state">Preserving component state</a>.</p></details>
+  </section>
+</main><footer class="frame">© 2026 Scarlett. All rights reserved. <a href="runtime/provenance.json">React distributions and licences</a></footer>
+</body></html>

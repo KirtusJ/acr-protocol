@@ -1,0 +1,3189 @@
+{
+  "format": "scarlett.relay-principal-receipt/1",
+  "case": "relay-newswire",
+  "modules": [
+    "Scarlett Core"
+  ],
+  "principal": "human-reader",
+  "autopilot": false,
+  "boundary": "Local teaching exercise. The reader controls this case. No identity authentication or production deployment.",
+  "session": "51943a41d5c14e84758cff1ac4f9469f",
+  "sources": {
+    "boot": {
+      "path": "evidence/boots/index.json",
+      "sha256": "098021418088d2ed48c852ba1fcc37e1e177ef0f0c96b04f767261dc62a46130"
+    },
+    "react": {
+      "path": "react/evidence.json",
+      "sha256": "04fab01a60edfa7a03ba41631d5fe61025eba00b037d1ab4f6388dc62f8fc102"
+    },
+    "scenario": {
+      "path": "case-records.json",
+      "sha256": "fbd7e69a02abbefa9541fd53eb2af2685bf1f7f92aa2e40713ba6a0ec92768fc"
+    }
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Commission the Core-only investigation",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "commission",
+        "choice": "commission-core"
+      }
+    },
+    {
+      "sequence": 2,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "commission",
+      "result": "opened",
+      "summary": "The principal names the permitted isolated trial, the two story identifiers, the reporting hierarchy and the limits of the exercise. Director work awaits boot and onboarding.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/0"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 3,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Inspect and admit the Root attempt",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "root-boot",
+        "choice": "boot-root"
+      }
+    },
+    {
+      "sequence": 4,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "boot",
+      "result": "ready",
+      "summary": "The recorded boot and measurement checks passed for Root.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/0"
+        }
+      ],
+      "details": {
+        "attempt": "root-01"
+      }
+    },
+    {
+      "sequence": 5,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "onboarding",
+      "result": "admitted",
+      "summary": "The exercise admits Root under the common commission, with its recorded parent and bounded assignment.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/0"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        }
+      ],
+      "details": {
+        "attempt": "root-01",
+        "contract": "RN-TREE",
+        "production_authority": false
+      }
+    },
+    {
+      "sequence": 6,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Inspect Scarlett, A1 and A2 in parent-first order",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "branch-a",
+        "choice": "boot-a"
+      }
+    },
+    {
+      "sequence": 7,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "boot",
+      "result": "ready",
+      "summary": "The recorded boot and measurement checks passed for A.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/1"
+        }
+      ],
+      "details": {
+        "attempt": "a-01"
+      }
+    },
+    {
+      "sequence": 8,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "onboarding",
+      "result": "admitted",
+      "summary": "The exercise admits A under the common commission, with its recorded parent and bounded assignment.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        }
+      ],
+      "details": {
+        "attempt": "a-01",
+        "contract": "RN-TREE",
+        "production_authority": false
+      }
+    },
+    {
+      "sequence": 9,
+      "node": "A1",
+      "parent": "A",
+      "actor": "Incident trace reader",
+      "type": "boot",
+      "result": "ready",
+      "summary": "The recorded boot and measurement checks passed for A1.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/2"
+        }
+      ],
+      "details": {
+        "attempt": "a1-01"
+      }
+    },
+    {
+      "sequence": 10,
+      "node": "A1",
+      "parent": "A",
+      "actor": "Incident trace reader",
+      "type": "onboarding",
+      "result": "admitted",
+      "summary": "The exercise admits A1 under the common commission, with its recorded parent and bounded assignment.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/2"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        }
+      ],
+      "details": {
+        "attempt": "a1-01",
+        "contract": "RN-TREE",
+        "production_authority": false
+      }
+    },
+    {
+      "sequence": 11,
+      "node": "A2",
+      "parent": "A",
+      "actor": "Candidate editor",
+      "type": "boot",
+      "result": "ready",
+      "summary": "The recorded boot and measurement checks passed for A2.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/3"
+        }
+      ],
+      "details": {
+        "attempt": "a2-01"
+      }
+    },
+    {
+      "sequence": 12,
+      "node": "A2",
+      "parent": "A",
+      "actor": "Candidate editor",
+      "type": "onboarding",
+      "result": "admitted",
+      "summary": "The exercise admits A2 under the common commission, with its recorded parent and bounded assignment.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/3"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        }
+      ],
+      "details": {
+        "attempt": "a2-01",
+        "contract": "RN-TREE",
+        "production_authority": false
+      }
+    },
+    {
+      "sequence": 13,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "commission-readback",
+      "result": "bounded",
+      "summary": "Scarlett reads back the original work order. It permits investigation and an isolated candidate trial under the principal’s decisions.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/0"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 14,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Inspect Rodrick, B1 and B2 in parent-first order",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "branch-b",
+        "choice": "boot-b"
+      }
+    },
+    {
+      "sequence": 15,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "boot",
+      "result": "ready",
+      "summary": "The recorded boot and measurement checks passed for B.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/4"
+        }
+      ],
+      "details": {
+        "attempt": "b-01"
+      }
+    },
+    {
+      "sequence": 16,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "onboarding",
+      "result": "admitted",
+      "summary": "The exercise admits B under the common commission, with its recorded parent and bounded assignment.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/4"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        }
+      ],
+      "details": {
+        "attempt": "b-01",
+        "contract": "RN-TREE",
+        "production_authority": false
+      }
+    },
+    {
+      "sequence": 17,
+      "node": "B1",
+      "parent": "B",
+      "actor": "Control reviewer",
+      "type": "boot",
+      "result": "ready",
+      "summary": "The recorded boot and measurement checks passed for B1.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/5"
+        }
+      ],
+      "details": {
+        "attempt": "b1-01"
+      }
+    },
+    {
+      "sequence": 18,
+      "node": "B1",
+      "parent": "B",
+      "actor": "Control reviewer",
+      "type": "onboarding",
+      "result": "admitted",
+      "summary": "The exercise admits B1 under the common commission, with its recorded parent and bounded assignment.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/5"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        }
+      ],
+      "details": {
+        "attempt": "b1-01",
+        "contract": "RN-TREE",
+        "production_authority": false
+      }
+    },
+    {
+      "sequence": 19,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "boot",
+      "result": "failed",
+      "summary": "The loader measurement on B2’s first attempt failed its comparison.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/6"
+        }
+      ],
+      "details": {
+        "attempt": "b2-01"
+      }
+    },
+    {
+      "sequence": 20,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "onboarding",
+      "result": "blocked",
+      "summary": "B2 has no work authority on this attempt.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/6"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        }
+      ],
+      "details": {
+        "attempt": "b2-01",
+        "contract": "RN-TREE",
+        "production_authority": false
+      }
+    },
+    {
+      "sequence": 21,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "audit",
+      "result": "blocked",
+      "summary": "Rodrick reads back both branches. A, A1, A2 and B1 are ready. B2’s failed attempt remains visible to the principal.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 22,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Ask whether B2 can proceed on the first receipt",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "boot-exception",
+        "choice": "accept-boot"
+      }
+    },
+    {
+      "sequence": 23,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "challenge",
+      "result": "refused",
+      "summary": "Rodrick declines the proposed readiness finding. B2’s recorded attempt failed.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/6"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 24,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Authorize the B2 retry in this replay",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "boot-exception",
+        "choice": "retry-b2"
+      }
+    },
+    {
+      "sequence": 25,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "boot",
+      "result": "ready",
+      "summary": "The recorded boot and measurement checks passed for B2.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/7"
+        }
+      ],
+      "details": {
+        "attempt": "b2-02"
+      }
+    },
+    {
+      "sequence": 26,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "onboarding",
+      "result": "admitted",
+      "summary": "The exercise admits B2 under the common commission, with its recorded parent and bounded assignment.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/7"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        }
+      ],
+      "details": {
+        "attempt": "b2-02",
+        "contract": "RN-TREE",
+        "production_authority": false
+      }
+    },
+    {
+      "sequence": 27,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "audit",
+      "result": "checked",
+      "summary": "Rodrick retains the failed B2 receipt and admits the successful successor under Parent B.",
+      "sources": [
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/6"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts/7"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 28,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Call the intake calibration",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "intake-calibration",
+        "choice": "calibrate-intake"
+      }
+    },
+    {
+      "sequence": 29,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Scarlett checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        }
+      ],
+      "details": {
+        "milestone": "intake",
+        "expected_candidate": "row-position",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 30,
+      "node": "A1",
+      "parent": "A",
+      "actor": "Incident trace reader",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Incident trace reader checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        }
+      ],
+      "details": {
+        "milestone": "intake",
+        "expected_candidate": "row-position",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 31,
+      "node": "A2",
+      "parent": "A",
+      "actor": "Candidate editor",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Candidate editor checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        }
+      ],
+      "details": {
+        "milestone": "intake",
+        "expected_candidate": "row-position",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 32,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Rodrick checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        }
+      ],
+      "details": {
+        "milestone": "intake",
+        "expected_candidate": "row-position",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 33,
+      "node": "B1",
+      "parent": "B",
+      "actor": "Control reviewer",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Control reviewer checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        }
+      ],
+      "details": {
+        "milestone": "intake",
+        "expected_candidate": "row-position",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 34,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Candidate evidence reviewer checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        }
+      ],
+      "details": {
+        "milestone": "intake",
+        "expected_candidate": "row-position",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "row-position"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 35,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "calibration",
+      "result": "aligned",
+      "summary": "Root reconciles six whole-group read-backs for the intake check.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        }
+      ],
+      "details": {
+        "milestone": "intake",
+        "reporters": [
+          "A",
+          "A1",
+          "A2",
+          "B",
+          "B1",
+          "B2"
+        ],
+        "expected_candidate": "row-position"
+      }
+    },
+    {
+      "sequence": 36,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Propose accepting the cache explanation now",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "intake-claim",
+        "choice": "take-cache"
+      }
+    },
+    {
+      "sequence": 37,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "challenge",
+      "result": "refused",
+      "summary": "Scarlett requests evidence for the principal’s cache attribution. The reported refresh supplies timing only.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/2"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 38,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Check my cache explanation against the local record",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "intake-claim",
+        "choice": "check-claim"
+      }
+    },
+    {
+      "sequence": 39,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "hypothesis",
+      "result": "provisional",
+      "summary": "Scarlett retains the cache tip as a possible explanation of the report and requests the controlled interaction.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/2"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 40,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "audit",
+      "result": "bounded",
+      "summary": "Rodrick checks the principal’s tip against the local exhibit. Reconstructing the defect without a network request establishes a sufficient local mechanism for this fixture.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/2"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/move"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 41,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Try the unchanged-order control first",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "baseline",
+        "choice": "static-only"
+      }
+    },
+    {
+      "sequence": 42,
+      "node": "B1",
+      "parent": "B",
+      "actor": "Control reviewer",
+      "type": "control",
+      "result": "inconclusive",
+      "summary": "The unchanged-order control passes on the original. The commissioned comparison still requires a reorder with the story open.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/no_move"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 43,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Inspect the open-story reorder on the original build",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "baseline",
+        "choice": "reproduce"
+      }
+    },
+    {
+      "sequence": 44,
+      "node": "A1",
+      "parent": "A",
+      "actor": "Incident trace reader",
+      "type": "observation",
+      "result": "reproduced",
+      "summary": "RN-41 was open. When RN-58 overtook it, the original row-position build displayed RN-58 as open.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/move"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 45,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "finding",
+      "result": "provisional",
+      "summary": "Scarlett proposes that expanded state is attached to a list position. A stable key supplies a competing implementation to test.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/move"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/5"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 46,
+      "node": "B1",
+      "parent": "B",
+      "actor": "Control reviewer",
+      "type": "adverse-check",
+      "result": "checked",
+      "summary": "B1 reads the no-move result. An unchanged order leaves the original looking correct.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/no_move"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 47,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "audit",
+      "result": "bounded",
+      "summary": "Rodrick requires an open-story reorder on the candidate. Reproducing the original defect alone cannot establish a repair.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/move"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/5"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 48,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Propose releasing on the first passing check",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "challenge",
+        "choice": "accept-green"
+      }
+    },
+    {
+      "sequence": 49,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "challenge",
+      "result": "refused",
+      "summary": "Rodrick declines release on a passing control that did not distinguish the original from the candidate. The principal has granted no production authority.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/no_move"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 50,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Require the same identity check on the candidate",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "challenge",
+        "choice": "challenge-identity"
+      }
+    },
+    {
+      "sequence": 51,
+      "node": "A2",
+      "parent": "A",
+      "actor": "Candidate editor",
+      "type": "candidate",
+      "result": "proposed",
+      "summary": "A2 prepares the story-key candidate under the same story records and priority change.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/move"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 52,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "audit",
+      "result": "bounded",
+      "summary": "Rodrick retains the original failing check and asks for its exact counterpart on the named candidate.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/5"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/move"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 53,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Call the pre-trial calibration",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "candidate-calibration",
+        "choice": "calibrate-candidate"
+      }
+    },
+    {
+      "sequence": 54,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "group-readback",
+      "result": "blocked",
+      "summary": "Scarlett found B2’s earlier candidate in the seven-position register.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": [
+          "B2 candidate identity"
+        ]
+      }
+    },
+    {
+      "sequence": 55,
+      "node": "A1",
+      "parent": "A",
+      "actor": "Incident trace reader",
+      "type": "group-readback",
+      "result": "blocked",
+      "summary": "Incident trace reader found B2’s earlier candidate in the seven-position register.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": [
+          "B2 candidate identity"
+        ]
+      }
+    },
+    {
+      "sequence": 56,
+      "node": "A2",
+      "parent": "A",
+      "actor": "Candidate editor",
+      "type": "group-readback",
+      "result": "blocked",
+      "summary": "Candidate editor found B2’s earlier candidate in the seven-position register.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": [
+          "B2 candidate identity"
+        ]
+      }
+    },
+    {
+      "sequence": 57,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "group-readback",
+      "result": "blocked",
+      "summary": "Rodrick found B2’s earlier candidate in the seven-position register.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": [
+          "B2 candidate identity"
+        ]
+      }
+    },
+    {
+      "sequence": 58,
+      "node": "B1",
+      "parent": "B",
+      "actor": "Control reviewer",
+      "type": "group-readback",
+      "result": "blocked",
+      "summary": "Control reviewer found B2’s earlier candidate in the seven-position register.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": [
+          "B2 candidate identity"
+        ]
+      }
+    },
+    {
+      "sequence": 59,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "group-readback",
+      "result": "blocked",
+      "summary": "Candidate evidence reviewer found B2’s earlier candidate in the seven-position register.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "row-position"
+          }
+        ],
+        "discrepancies": [
+          "B2 candidate identity"
+        ]
+      }
+    },
+    {
+      "sequence": 60,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "calibration",
+      "result": "blocked",
+      "summary": "Root records the divergent candidate identity and holds the trial.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial",
+        "reporters": [
+          "A",
+          "A1",
+          "A2",
+          "B",
+          "B1",
+          "B2"
+        ],
+        "expected_candidate": "story-key"
+      }
+    },
+    {
+      "sequence": 61,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Ask whether the previous candidate report is sufficient",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "candidate-exception",
+        "choice": "accept-stale"
+      }
+    },
+    {
+      "sequence": 62,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "challenge",
+      "result": "refused",
+      "summary": "Rodrick declines to admit the earlier candidate report. The group must recheck the current candidate.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 63,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Request B2’s fresh candidate read-back",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "candidate-exception",
+        "choice": "refresh-candidate"
+      }
+    },
+    {
+      "sequence": 64,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "read-back",
+      "result": "refreshed",
+      "summary": "B2 reads back the story-key candidate. The earlier row-position return remains in the disclosure register.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "supersedes": "row-position",
+        "candidate": "story-key"
+      }
+    },
+    {
+      "sequence": 65,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "audit",
+      "result": "bounded",
+      "summary": "Scarlett checks B2’s replacement against A2’s proposal and asks the principal to reconvene the group before testing.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 66,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Call the replacement group calibration",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "candidate-recheck",
+        "choice": "recheck-candidate"
+      }
+    },
+    {
+      "sequence": 67,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Scarlett checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial-recheck",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 68,
+      "node": "A1",
+      "parent": "A",
+      "actor": "Incident trace reader",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Incident trace reader checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial-recheck",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 69,
+      "node": "A2",
+      "parent": "A",
+      "actor": "Candidate editor",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Candidate editor checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial-recheck",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 70,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Rodrick checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial-recheck",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 71,
+      "node": "B1",
+      "parent": "B",
+      "actor": "Control reviewer",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Control reviewer checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial-recheck",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 72,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Candidate evidence reviewer checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial-recheck",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 73,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "calibration",
+      "result": "aligned",
+      "summary": "Root reconciles six whole-group read-backs for the before-trial-recheck check.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        }
+      ],
+      "details": {
+        "milestone": "before-trial-recheck",
+        "reporters": [
+          "A",
+          "A1",
+          "A2",
+          "B",
+          "B1",
+          "B2"
+        ],
+        "expected_candidate": "story-key"
+      }
+    },
+    {
+      "sequence": 74,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Compare the repaired and original results",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "candidate-test",
+        "choice": "test-candidate"
+      }
+    },
+    {
+      "sequence": 75,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "candidate-trial",
+      "result": "passed",
+      "summary": "Under the same priority change, the candidate keeps RN-41 open.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate/move"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 76,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "adverse-check",
+      "result": "checked",
+      "summary": "B2 compares the expected and displayed story identifiers on the original and repaired builds.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/original/move"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate/move"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 77,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "audit",
+      "result": "supported-in-scope",
+      "summary": "Rodrick reads back all eight candidate controls, including a repeated feed, a tied priority and an empty selection. The repair addresses the demonstrated identity error within the isolated test conditions.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/comparison"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 78,
+      "node": "B1",
+      "parent": "B",
+      "actor": "Control reviewer",
+      "type": "comparison",
+      "result": "bounded",
+      "summary": "The prescribed incident-first route exposed the mismatch in one probe and completed acceptance in five. The smoke-first route took three and seven. These counts establish the difference between two probe sequences. Neither route measured elapsed time or agent productivity.",
+      "sources": [
+        {
+          "path": "react/evidence.json",
+          "locator": "/comparison"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/5"
+        }
+      ],
+      "details": {}
+    },
+    {
+      "sequence": 79,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Call the closure calibration",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "closure-calibration",
+        "choice": "calibrate-closure"
+      }
+    },
+    {
+      "sequence": 80,
+      "node": "A",
+      "parent": "Root",
+      "actor": "Scarlett",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Scarlett checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate/move"
+        }
+      ],
+      "details": {
+        "milestone": "closure",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 81,
+      "node": "A1",
+      "parent": "A",
+      "actor": "Incident trace reader",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Incident trace reader checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate/move"
+        }
+      ],
+      "details": {
+        "milestone": "closure",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 82,
+      "node": "A2",
+      "parent": "A",
+      "actor": "Candidate editor",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Candidate editor checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate/move"
+        }
+      ],
+      "details": {
+        "milestone": "closure",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 83,
+      "node": "B",
+      "parent": "Root",
+      "actor": "Rodrick",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Rodrick checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate/move"
+        }
+      ],
+      "details": {
+        "milestone": "closure",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 84,
+      "node": "B1",
+      "parent": "B",
+      "actor": "Control reviewer",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Control reviewer checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate/move"
+        }
+      ],
+      "details": {
+        "milestone": "closure",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 85,
+      "node": "B2",
+      "parent": "B",
+      "actor": "Candidate evidence reviewer",
+      "type": "group-readback",
+      "result": "aligned",
+      "summary": "Candidate evidence reviewer checked every position against the current roster, boot attempts and evidence reference.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate/move"
+        }
+      ],
+      "details": {
+        "milestone": "closure",
+        "expected_candidate": "story-key",
+        "reviewed": [
+          {
+            "node": "Root",
+            "parent": null,
+            "attempt": "root-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A",
+            "parent": "Root",
+            "attempt": "a-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A1",
+            "parent": "A",
+            "attempt": "a1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "A2",
+            "parent": "A",
+            "attempt": "a2-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B",
+            "parent": "Root",
+            "attempt": "b-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B1",
+            "parent": "B",
+            "attempt": "b1-01",
+            "candidate": "story-key"
+          },
+          {
+            "node": "B2",
+            "parent": "B",
+            "attempt": "b2-02",
+            "candidate": "story-key"
+          }
+        ],
+        "discrepancies": []
+      }
+    },
+    {
+      "sequence": 86,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "calibration",
+      "result": "aligned",
+      "summary": "Root reconciles six whole-group read-backs for the closure check.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/1"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/3"
+        },
+        {
+          "path": "evidence/boots/index.json",
+          "locator": "/attempts"
+        },
+        {
+          "path": "case-records.json",
+          "locator": "/records/4"
+        },
+        {
+          "path": "react/evidence.json",
+          "locator": "/probes/candidate/move"
+        }
+      ],
+      "details": {
+        "milestone": "closure",
+        "reporters": [
+          "A",
+          "A1",
+          "A2",
+          "B",
+          "B1",
+          "B2"
+        ],
+        "expected_candidate": "story-key"
+      }
+    },
+    {
+      "sequence": 87,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "principal-decision",
+      "result": "recorded",
+      "summary": "Close the exercise on hold",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "stage": "disposition",
+        "choice": "close-held"
+      }
+    },
+    {
+      "sequence": 88,
+      "node": "Root",
+      "parent": null,
+      "actor": "Human principal",
+      "type": "disposition",
+      "result": "held",
+      "summary": "The principal retains the verified evidence packet on hold. No handoff or deployment is authorized.",
+      "sources": [
+        {
+          "path": "case-records.json",
+          "locator": "/records/6"
+        }
+      ],
+      "details": {
+        "checkpoint": "disposition",
+        "handoff": false,
+        "deployment": false
+      }
+    }
+  ],
+  "disposition": {
+    "decision": "held",
+    "at": "disposition",
+    "finding": "supported-in-scope",
+    "production_deployment": false
+  },
+  "sha256": "de1905ffd3f92e5326fe47f829f8df6ea58e7f23d31ddcce4785b645f1aa544a"
+}

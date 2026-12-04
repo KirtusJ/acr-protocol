@@ -1,7 +1,7 @@
 {
-  "scope": "Offline identification of the four overview PDFs, their page references and file-specific notices.",
+  "scope": "Core-only Relay Newswire review, seven-case catalogue and verified overview collection.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T04:08:22.049784+00:00",
+  "checked_utc": "2026-12-04T04:28:19.291029+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,8 +56,8 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 25977550,
-      "sha256": "c0568926e7ed076b889071159db8cbd793119205a07e1e2fc304c9f5c0c227e5",
+      "bytes": 26378383,
+      "sha256": "ea95312646b577265e6abdbcbf2013ab6d9b247860d70b5c5b9b9ccccbfad257",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
@@ -72,16 +72,17 @@
         "Case study files/nq-01-reviewer.zip": "32a8e2a976742ddf0348a2994f9201b8f078e69ee091c085c08aa136c27a4236",
         "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
         "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
-        "Case study files/index.html": "90b991a1417255835951aa6e2dd07bd02ab0f1ecfd62188b868bad8953776709",
+        "Case study files/index.html": "b26b2fcfb505697e7b150acab46c3990a703b5777dff033d1a1531bb8200184d",
         "Case study files/alder-span-workbench.zip": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
         "Case study files/meridian-workbench.zip": "8751ca2353ffada0133720abfa50b6cc8b86ef435bb5139d2188c91503044064",
         "Case study files/fenwick-workbench.zip": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
         "Case study files/North Quay briefing.html": "1f2204babb6999c3f5d1e363be3cc9edf5bc96a080311555ef874b948a776889",
-        "Case study files/linden-workbench.zip": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa"
+        "Case study files/linden-workbench.zip": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa",
+        "Case study files/relay-workbench.zip": "68b5adbf1f040d3127880b2e6d5c854a4014df00e0ec77885f6dccd815b9aed9"
       },
       "entry_guide": {
         "file": "Start here.html",
-        "sha256": "26f2d3be2931f992333f1257080be525fb6ebf109ee5746266253fe0291e5710"
+        "sha256": "3edf50cefc74168aa49174e1ed297678bc8a29a8d3f0cc0d436acc0a70d5c776"
       },
       "printed_copy_index": {
         "file": "Printed copy index.html",
@@ -403,7 +404,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 585,
+    "html_pages_checked": 589,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -2823,6 +2824,76 @@
       "negative_control": "An index with a substituted page destination and a recomputed index digest was rejected.",
       "statistical_reproduction": "Six unit-test groups passed from the included Linden Statistics workbench.",
       "scope": "The dated register supplies file-specific notices. A current notice check requires a connection. Physical print and independent reader testing remain open."
+    },
+    "relay": {
+      "site": "https://kirtusj.github.io/acr-protocol/relay/",
+      "modules": [
+        "Scarlett Core"
+      ],
+      "commission": "Human principal, two directors and four leaves. Autopilot off.",
+      "grounding": [
+        "https://react.dev/learn/rendering-lists#keeping-list-items-in-order-with-key",
+        "https://sre.google/workbook/incident-response/",
+        "https://www.anthropic.com/research/building-effective-agents"
+      ],
+      "sources": {
+        "boot": {
+          "path": "evidence/boots/index.json",
+          "sha256": "098021418088d2ed48c852ba1fcc37e1e177ef0f0c96b04f767261dc62a46130"
+        },
+        "react": {
+          "path": "react/evidence.json",
+          "sha256": "04fab01a60edfa7a03ba41631d5fe61025eba00b037d1ab4f6388dc62f8fc102"
+        },
+        "scenario": {
+          "path": "case-records.json",
+          "sha256": "fbd7e69a02abbefa9541fd53eb2af2685bf1f7f92aa2e40713ba6a0ec92768fc"
+        }
+      },
+      "boot": {
+        "attempts": 8,
+        "ready_nodes": 7,
+        "failed": "b2-01",
+        "retry": "b2-02",
+        "captured": "UEFI QEMU guests"
+      },
+      "react": {
+        "observed_original_open": "RN-58",
+        "expected": "RN-41",
+        "observed_candidate_open": "RN-41",
+        "controls_per_build": 8,
+        "comparisons_to_first_mismatch": [
+          3,
+          1
+        ],
+        "comparisons_through_acceptance": [
+          7,
+          5
+        ]
+      },
+      "calibrations": [
+        "intake",
+        "before-trial (stale)",
+        "before-trial-recheck",
+        "closure"
+      ],
+      "browser": {
+        "tests": 3,
+        "widths": [
+          320,
+          390,
+          1280
+        ],
+        "saved_checkpoint_restored": true
+      },
+      "reference_receipts": {
+        "accepted": "71e07f9e6bf9ae3dffda1b3847d2c7f156d59cff7bd1ad3cd584ecad161f1965",
+        "held": "4d881909b6f5700da7c98fd61de9ffbf8476c9715016cbb9446a1981cc23a27a",
+        "failed-boot-hold": "6ca60c077a0dad332999a87bed3b6fecc0d8dbbbc042c9ef687b29a01cbfe100"
+      },
+      "receipt_controls": 23,
+      "native_studio_art": "ec8c43d3ab88a8df96bbeab5fcf7e9ad68321d62b9611510ff469dd18b60efbe",
+      "limits": "Observed OS and React records, authored director exchanges and group calibration scenarios. Human choices control only this browser exercise. Reader comprehension, actual production deployment and comparative incident duration untested."
     }
   }
 }
