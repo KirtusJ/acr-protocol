@@ -242,16 +242,67 @@ def verify_collections(report):
 
 
 
+class PrintedStatus(HTMLParser):
+    """Read the visible heading and links inside the printed record's status section."""
+    def __init__(self):
+        super().__init__()
+        self.sections = []
+        self.depth = 0
+        self.in_heading = False
+        self.heading = []
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "section" and (self.depth or attrs.get("id") == "publication-status"):
+            if self.depth == 0:
+                self.sections.append((attrs.get("data-sha256"), attrs.get("data-status")))
+            self.depth += 1
+        if self.depth and tag == "h2":
+            self.in_heading = True
+        if self.depth and tag == "a":
+            self.links.append(attrs.get("href"))
+
+    def handle_endtag(self, tag):
+        if tag == "section" and self.depth:
+            self.depth -= 1
+        if tag == "h2":
+            self.in_heading = False
+
+    def handle_data(self, text):
+        if self.in_heading:
+            self.heading.append(text)
+
+
+def check_printed_status(markup, row, notices):
+    status = PrintedStatus()
+    status.feed(markup)
+    status.close()
+    state = "current" if row["current"] else "archived"
+    expected_links = ["/scarlett/corrections/#" + notice for notice in notices]
+    if not row["current"]:
+        deposit = row["record"].split("#")[0] + "#file-" + row["sha256"]
+        expected_links.insert(0, deposit)
+    if (status.sections != [(row["sha256"], state)]
+            or "".join(status.heading).strip() != state.capitalize() + " reading copy"
+            or status.links != expected_links):
+        raise ValueError(f"Printed status or notices differ for {row['sha256']}")
+
+
 def verify_printed_references(register):
     entries = json.loads((ROOT / "publications/printed-references.json").read_text(encoding="utf-8"))
     with request(PORTAL + "/scarlett/p/index.json") as response:
         if json.load(response) != entries:
             raise ValueError("The online printed directory differs from the deposited catalogue.")
-    registered = {row["sha256"] for group in register.values() if isinstance(group, list) for row in group}
+    registered = {row["sha256"]: row for group in register.values() if isinstance(group, list) for row in group}
     for code, entry in entries.items():
         address = f"kirtusj.github.io/scarlett/p/{code}/"
         if not re.fullmatch("[0-9]{6}", code) or entry["pdf"] != f"/scarlett/p/{code}/reading-copy.pdf":
             raise ValueError(f"Invalid printed reference {code}")
+        digest = entry["sha256"]
+        with request("https://" + address) as response:
+            check_printed_status(response.read().decode("utf-8"), registered[digest],
+                                 register["noticeIndex"]["byDigest"][digest])
         with request(PORTAL + entry["pdf"]) as response:
             data = response.read()
         digest = sha256(data).hexdigest()

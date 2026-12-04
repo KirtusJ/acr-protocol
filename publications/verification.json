@@ -1,7 +1,7 @@
 {
-  "scope": "Scarlett’s institutional introduction, the role of AI and the recovery of a cited PDF from a detached overview page. Physical print reproduction remains untested.",
+  "scope": "Overview introductions, table-of-contents destinations and static publication status for current and archived printed records. Physical reproduction remains unverified.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T01:14:51.496950+00:00",
+  "checked_utc": "2026-12-04T01:35:23.833290+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,8 +11,8 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 55391808,
-        "sha256": "b34ade5b00c45aadbfc9b082197b7d9ff6454fbfd385fb8a09e95afe4ddbb373",
+        "bytes": 55393369,
+        "sha256": "35ddcb54065b12050e44175e8fad59a358c1bce789d6f63fc11075c8dd46bdb4",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -33,8 +33,8 @@
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 30921935,
-        "sha256": "3100c169c980aaefc5c1bae70a1d6514474d45c08d9ff70b34ab62b0ee5022ca",
+        "bytes": 30923227,
+        "sha256": "379e0cb603f84868f456e4068ec021a7fefcf96eb2995c876ea6c8e65f4caf66",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -228,14 +228,14 @@
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "06b7b9d68d36a7d54c37637acb37211058bdd9681139856ecb8a99cbc195a15d",
+      "sha256": "4f0c4b56519cc886d93aec0c9cb336461d23c52c31e44ea512ccedeb86245c8b",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "4ef069fae5d5282446c8972ec56ca48d6acac456266cbb2db28647bf1de04782",
+      "sha256": "ab29e11a100cd8dbe3512281bdfcb18ab2d3f3101673f65d0b14937a18d2ee8f",
       "pages": 10
     },
     {
@@ -340,14 +340,14 @@
       "path": "/scarlett/publications/scarlett/brand/colour.pdf",
       "name": "scarlett-brand-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "ff23f6402dc827a71866478d2521fd1aafd1077bf68d5dd14b050da4c47649a2",
+      "sha256": "531ebf6700191343e8bf0af7d41a2e82ad4558769f257495cc07e9ce3120be63",
       "pages": 7
     },
     {
       "path": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "name": "scarlett-brand-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "3a810ea4835357cef5aa76df4710c66d7a58e1fdef728a5d08385d67dc971ee0",
+      "sha256": "0c4ab495b596a59deb00e4018bb1a0f8bd767c6168465bde8a7d4afb03984f8f",
       "pages": 7
     }
   ],
@@ -364,11 +364,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 462,
+    "registered_saved_copies": 466,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 519,
+    "html_pages_checked": 527,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -618,7 +618,7 @@
       "Statistics"
     ],
     "notice_census": {
-      "registered_file_identities": 462,
+      "registered_file_identities": 466,
       "current": 42,
       "files_with_one_or_more_indexed_notices": 272,
       "assignments_by_notice": {
@@ -697,10 +697,10 @@
     ],
     "other_current_pdfs_preserved_by_digest": 38,
     "prior_overview_records": [
-      "records/deposit/80467345c8d64eb0e8dddb806a0f8eba08ea7323e6e24b0655db4c9a1c290b8c/",
-      "records/deposit/bdf60338f698f969596cece95ab798cf1d31302d3ccb9619743e6f986377e008/",
-      "records/deposit/e29f4511c798bdb56e8dc23ef9f741763137391fb189de86ac25723340cd8a0e/",
-      "records/deposit/7ecf272e969d703f6e47efee152d2f01a3253385d6e70360a3e3808ac959ae29/"
+      "records/deposit/06b7b9d68d36a7d54c37637acb37211058bdd9681139856ecb8a99cbc195a15d/",
+      "records/deposit/4ef069fae5d5282446c8972ec56ca48d6acac456266cbb2db28647bf1de04782/",
+      "records/deposit/ff23f6402dc827a71866478d2521fd1aafd1077bf68d5dd14b050da4c47649a2/",
+      "records/deposit/3a810ea4835357cef5aa76df4710c66d7a58e1fdef728a5d08385d67dc971ee0/"
     ],
     "website": {
       "address": "https://kirtusj.github.io/scarlett/scarlett/",
@@ -1135,10 +1135,10 @@
       }
     },
     "prior_publication_records": [
-      "/scarlett/records/deposit/80467345c8d64eb0e8dddb806a0f8eba08ea7323e6e24b0655db4c9a1c290b8c/",
-      "/scarlett/records/deposit/bdf60338f698f969596cece95ab798cf1d31302d3ccb9619743e6f986377e008/",
-      "/scarlett/records/deposit/e29f4511c798bdb56e8dc23ef9f741763137391fb189de86ac25723340cd8a0e/",
-      "/scarlett/records/deposit/7ecf272e969d703f6e47efee152d2f01a3253385d6e70360a3e3808ac959ae29/"
+      "/scarlett/records/deposit/06b7b9d68d36a7d54c37637acb37211058bdd9681139856ecb8a99cbc195a15d/",
+      "/scarlett/records/deposit/4ef069fae5d5282446c8972ec56ca48d6acac456266cbb2db28647bf1de04782/",
+      "/scarlett/records/deposit/ff23f6402dc827a71866478d2521fd1aafd1077bf68d5dd14b050da4c47649a2/",
+      "/scarlett/records/deposit/3a810ea4835357cef5aa76df4710c66d7a58e1fdef728a5d08385d67dc971ee0/"
     ],
     "west_hall_exercise": {
       "downloads": [
@@ -1362,15 +1362,15 @@
       }
     },
     "archive_record_notices": {
-      "permanent_pages": 358,
-      "files": 420,
+      "permanent_pages": 362,
+      "files": 424,
       "shared_pages": 22,
       "file_notice_links": 320
     },
     "download_collection_checks": {
       "colour": {
         "pdf_count": 21,
-        "zip_sha256": "b34ade5b00c45aadbfc9b082197b7d9ff6454fbfd385fb8a09e95afe4ddbb373",
+        "zip_sha256": "35ddcb54065b12050e44175e8fad59a358c1bce789d6f63fc11075c8dd46bdb4",
         "printed_page_links": 542,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip.sha256",
         "gnu_checks": 21,
@@ -1378,7 +1378,7 @@
       },
       "bas-relief": {
         "pdf_count": 21,
-        "zip_sha256": "3100c169c980aaefc5c1bae70a1d6514474d45c08d9ff70b34ab62b0ee5022ca",
+        "zip_sha256": "379e0cb603f84868f456e4068ec021a7fefcf96eb2995c876ea6c8e65f4caf66",
         "printed_page_links": 542,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip.sha256",
         "gnu_checks": 21,
@@ -1688,8 +1688,10 @@
       "problems": []
     },
     "printed_references": {
-      "records": 4,
-      "pages": 34,
+      "records": 8,
+      "pages": 68,
+      "current_records": 4,
+      "archived_records": 4,
       "viewport_widths": [
         320,
         1280
@@ -1713,6 +1715,35 @@
       ],
       "source": "https://www.sri.com/about-us/",
       "applicability": "The organizational profile is an editorial precedent. It supplies no evidence about Scarlett’s capacity or affiliations."
+    },
+    "overview_contents": [
+      {
+        "code": "881411",
+        "pages": 7,
+        "contents_destinations": 5
+      },
+      {
+        "code": "946863",
+        "pages": 7,
+        "contents_destinations": 5
+      },
+      {
+        "code": "999618",
+        "pages": 10,
+        "contents_destinations": 9
+      },
+      {
+        "code": "648093",
+        "pages": 10,
+        "contents_destinations": 9
+      }
+    ],
+    "printed_status": {
+      "current_records": 4,
+      "archived_records": 4,
+      "wrong_record_controls_rejected": 4,
+      "prior_files_preserved": 4,
+      "notice_example": "A separate archived register entry with multiple notices exercised the notice-list check."
     }
   }
 }
