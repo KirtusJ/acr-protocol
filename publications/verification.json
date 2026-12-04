@@ -1,7 +1,7 @@
 {
   "scope": "Core-only Relay Newswire review, seven-case catalogue and verified overview collection.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T04:28:19.291029+00:00",
+  "checked_utc": "2026-12-04T04:34:40.875427+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,8 +56,8 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 26378383,
-      "sha256": "ea95312646b577265e6abdbcbf2013ab6d9b247860d70b5c5b9b9ccccbfad257",
+      "bytes": 26378368,
+      "sha256": "1edea360b8bdb427d0c14c0f40fbed2ef07d0806e834bcc3fe572672d021b202",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
@@ -78,7 +78,7 @@
         "Case study files/fenwick-workbench.zip": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
         "Case study files/North Quay briefing.html": "1f2204babb6999c3f5d1e363be3cc9edf5bc96a080311555ef874b948a776889",
         "Case study files/linden-workbench.zip": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa",
-        "Case study files/relay-workbench.zip": "68b5adbf1f040d3127880b2e6d5c854a4014df00e0ec77885f6dccd815b9aed9"
+        "Case study files/relay-workbench.zip": "2d72f5331e7f5b73c265cee936d64c6cbbb82db3293a775715568909c97168c7"
       },
       "entry_guide": {
         "file": "Start here.html",
@@ -2893,7 +2893,14 @@
       },
       "receipt_controls": 23,
       "native_studio_art": "ec8c43d3ab88a8df96bbeab5fcf7e9ad68321d62b9611510ff469dd18b60efbe",
-      "limits": "Observed OS and React records, authored director exchanges and group calibration scenarios. Human choices control only this browser exercise. Reader comprehension, actual production deployment and comparative incident duration untested."
+      "limits": "Observed OS and React records, authored director exchanges and group calibration scenarios. Human choices control only this browser exercise. Reader comprehension, actual production deployment and comparative incident duration untested.",
+      "source_inspection": {
+        "observation": "The initial incident log linked to the complete file but did not display the cited passage inline.",
+        "correction": "The entry now exposes the cited record and its complete source. A 320-pixel keyboard inspection found RN-COM and retained the decision when returning from a source.",
+        "original_workbench_sha256": "68b5adbf1f040d3127880b2e6d5c854a4014df00e0ec77885f6dccd815b9aed9",
+        "original_overview_collection_sha256": "ea95312646b577265e6abdbcbf2013ab6d9b247860d70b5c5b9b9ccccbfad257",
+        "current_workbench_sha256": "2d72f5331e7f5b73c265cee936d64c6cbbb82db3293a775715568909c97168c7"
+      }
     }
   }
 }

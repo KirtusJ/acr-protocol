@@ -65,10 +65,10 @@
     get('older-count').textContent='Read all '+Math.max(0,events.length-4)+' earlier entries';
     for (const event of Array.from(events).reverse()) {
       const li=make('li');
-      li.append(make('strong',event.actor+' Â· '+event.type),make('p',event.summary));
+      li.append(make('strong',event.actor+' · '+event.type),make('small','Node '+event.node+' · '+event.result),make('p',event.summary));
       for (const s of event.sources || []) {
         if(!evidencePaths.has(s.path)) continue;
-        const p=make('p');p.append(evidenceLink(s.path,s.path),document.createTextNode(' Â· '),make('code',s.locator));li.append(p);
+        li.append(recordExcerpt(s));
       }
       (entries.children.length<4?entries:get('earlier')).append(li);
     }
@@ -111,7 +111,7 @@
         try {
           const sealed=await RelayCase.seal(receipt,catalog);
           const result=await RelayVerify.verify(sealed,catalog);
-          if(!result.ok) throw Error(result.errors.join(' Â· '));
+          if(!result.ok) throw Error(result.errors.join(' · '));
           finalReceipt=sealed;storeCheckpoint();show();
         } catch(e) {errorMessage(e)} finally {busy=false}
       },true));
@@ -149,7 +149,7 @@
       const data=JSON.parse(await file.text());
       const result=await RelayVerify.verify(data,catalog);
       if(token!==importSequence)return;
-      checked.textContent=result.ok?'Verified. The recorded choices and evidence references replay successfully.':'Receipt rejected. '+result.errors.join(' Â· ');
+      checked.textContent=result.ok?'Verified. The recorded choices and evidence references replay successfully.':'Receipt rejected. '+result.errors.join(' · ');
     }catch(err){if(token===importSequence)checked.textContent='Receipt could not be validated. '+err.message;}
   });
 })();
