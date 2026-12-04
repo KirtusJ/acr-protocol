@@ -1,0 +1,4 @@
+row_id,joint,station,configuration,inspection_utc,air_temperature_C,gauge,opening_mm,allowance_mm
+AS-04-W,J-04,West end,B,2026-12-03T09:00:00Z,12,GG-07,22.4,0.5
+AS-04-M,J-04,Joint midlength,A,2026-12-03T09:00:00Z,12,GG-07,21.8,0.5
+AS-04-E,J-04,East end,B,2026-12-03T09:00:00Z,12,GG-07,21.8,0.5

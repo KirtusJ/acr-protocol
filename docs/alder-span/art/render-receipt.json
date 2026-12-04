@@ -1,0 +1,131 @@
+{
+  "case": "Alder Span / J-04",
+  "plate_source": "Native Studio SVGProof guest serial PNG export",
+  "dpi": 192,
+  "views": {
+    "alder-axon": {
+      "source_sha256": "e50dee63334d2f91001439e5571e4ed700b11525be55160d972cdff669449b29",
+      "boot": {
+        "measured": true,
+        "long_mode": true,
+        "passed_lines": 71,
+        "framebuffer": [
+          1920,
+          1080
+        ]
+      },
+      "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+      "native_app_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+      "firmware_sha256": "33090cc07675baa5190d9f1e84bf5176b33bcbfa9bacac522961150cdb6dbb2a",
+      "serial_sha256": "8422fd52db445ef35d7d238242f17ba70ae2dfbb100eff25976f779e8d2cd0f8",
+      "guest_input": "SVGPROOF INPUT file=drawing.svg bytes=89899 sha256=e50dee63334d2f91001439e5571e4ed700b11525be55160d972cdff669449b29",
+      "guest_raster": "SVGPROOF RASTER width=2400 height=1350 rgb_sha256=4b621398a3b2f0d61052a8d30fd84a9d1854aee8e017a06e6dd55b3985b8037e",
+      "native_export": {
+        "file": "render-01.png",
+        "bytes": 500439,
+        "sha256": "2059ba9e2cc23fcdea022d8062e73a8e8abfd3eec73ffb304c89f4ba50cafa59",
+        "guest_sha256_checked": true
+      },
+      "outputs": {
+        "alder-axon-high.png": {
+          "size": [
+            2400,
+            1350
+          ],
+          "bytes": 500439,
+          "sha256": "2059ba9e2cc23fcdea022d8062e73a8e8abfd3eec73ffb304c89f4ba50cafa59",
+          "rgb_sha256": "4b621398a3b2f0d61052a8d30fd84a9d1854aee8e017a06e6dd55b3985b8037e"
+        },
+        "alder-axon-high.webp": {
+          "size": [
+            2400,
+            1350
+          ],
+          "bytes": 195480,
+          "sha256": "7b7cccea7707ea6d86360067e64f309775fc67bc323d590a0df515c5ca01cd24",
+          "rgb_sha256": "4b621398a3b2f0d61052a8d30fd84a9d1854aee8e017a06e6dd55b3985b8037e"
+        },
+        "alder-axon-low.png": {
+          "size": [
+            720,
+            405
+          ],
+          "bytes": 113653,
+          "sha256": "c975b192429ea4da90b4de7460e72896c649b2f22157aeabe5fe5bf6b5482de4",
+          "rgb_sha256": "8d2038ab300b9f34f954b5dc4dad6b467d7f9a7251a218ed13478f2d06c0c505"
+        },
+        "alder-axon-low.webp": {
+          "size": [
+            720,
+            405
+          ],
+          "bytes": 75832,
+          "sha256": "5815e9c27891d68ee561dc9b52bf893136dd15a9c7177c6f260f82c64b456c38",
+          "rgb_sha256": "8d2038ab300b9f34f954b5dc4dad6b467d7f9a7251a218ed13478f2d06c0c505"
+        }
+      }
+    },
+    "alder-detail": {
+      "source_sha256": "0874e36160d5e29b9a1822a939c2628650ac3fb74001151192188f9d7f47d93b",
+      "boot": {
+        "measured": true,
+        "long_mode": true,
+        "passed_lines": 71,
+        "framebuffer": [
+          1920,
+          1080
+        ]
+      },
+      "kernel_measurement": "52f8ab52fbb216fc765c845988a827635b3a1e351de36345b2e39ef0df485550",
+      "native_app_sha256": "40019ddaac54bb66f46615f2845b96135157ae4ab3fc2836d74b48d13243c9b3",
+      "firmware_sha256": "33090cc07675baa5190d9f1e84bf5176b33bcbfa9bacac522961150cdb6dbb2a",
+      "serial_sha256": "3dec5bb9a79d0d8af3d5e32d72c3a9ff418a10f7aadae8217241f4c3d304d5dd",
+      "guest_input": "SVGPROOF INPUT file=drawing.svg bytes=64269 sha256=0874e36160d5e29b9a1822a939c2628650ac3fb74001151192188f9d7f47d93b",
+      "guest_raster": "SVGPROOF RASTER width=2400 height=1350 rgb_sha256=2218e8ba63e38a043188505352fbaee2e377c84d5997a71da5092c9613ea4d22",
+      "native_export": {
+        "file": "render-01.png",
+        "bytes": 368563,
+        "sha256": "9139b1eeecc99548579302b83fefe82daccdedf0a6a31f610a0e61408504704c",
+        "guest_sha256_checked": true
+      },
+      "outputs": {
+        "alder-detail-high.png": {
+          "size": [
+            2400,
+            1350
+          ],
+          "bytes": 368563,
+          "sha256": "9139b1eeecc99548579302b83fefe82daccdedf0a6a31f610a0e61408504704c",
+          "rgb_sha256": "2218e8ba63e38a043188505352fbaee2e377c84d5997a71da5092c9613ea4d22"
+        },
+        "alder-detail-high.webp": {
+          "size": [
+            2400,
+            1350
+          ],
+          "bytes": 141048,
+          "sha256": "7403238b05f5017d78a6eeae9cf8341a40a2e8153580e771d0b09134f3931a6c",
+          "rgb_sha256": "2218e8ba63e38a043188505352fbaee2e377c84d5997a71da5092c9613ea4d22"
+        },
+        "alder-detail-low.png": {
+          "size": [
+            720,
+            405
+          ],
+          "bytes": 78078,
+          "sha256": "e32fdd2d212fc2347e4e0cd4b902421d56451c416c139fc146231fae550897f8",
+          "rgb_sha256": "bf11c3db86331207c141d134f94af427937377afcfe3250c1370f315ade399cf"
+        },
+        "alder-detail-low.webp": {
+          "size": [
+            720,
+            405
+          ],
+          "bytes": 56526,
+          "sha256": "a030a49d468656199e6b255bb5582a268d6df155906d6fb86f4c0b166732969b",
+          "rgb_sha256": "bf11c3db86331207c141d134f94af427937377afcfe3250c1370f315ade399cf"
+        }
+      }
+    }
+  }
+}

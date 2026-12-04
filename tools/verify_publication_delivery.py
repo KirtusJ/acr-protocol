@@ -381,11 +381,13 @@ def verify_overview_pack(report):
         with ZipFile(saved) as archive:
             extra = overview["case_study_files"]
             folder = "Case study files/"
-            if set(extra) != {folder + f for f in ("index.html", "nq-01-reviewer.zip", "nq-02-reviewer.zip", "nq-03-reviewer.zip")}:
+            if set(extra) != {folder + f for f in ("index.html", "nq-01-reviewer.zip", "nq-02-reviewer.zip", "nq-03-reviewer.zip", "alder-span-workbench.zip")}:
                 raise ValueError("The case study directory is incomplete.")
             for name, checksum in extra.items():
                 if sha256(archive.read(name)).hexdigest() != checksum:
                     raise ValueError(f"The archived case material differs: {name}")
+                if name.endswith("alder-span-workbench.zip") and archive.read(name) != (ROOT / "docs/alder-span/alder-span-workbench.zip").read_bytes():
+                    raise ValueError("Offline engineering workbench differs from its deposit.")
                 if name.endswith("-reviewer.zip"):
                     case = name.rsplit("/", 1)[1][:5]
                     if archive.read(name) != (ROOT / "docs/north-quay" / case / "reviewer-packet.zip").read_bytes():
@@ -460,6 +462,8 @@ def main():
     print(f"Verified {len(records)} PDFs against the public register and both repository snapshots. Poppler read each published tag tree.")
 
     subprocess.run(["python3", str(ROOT / "tools/build_review_sheets.py"), "--check"], check=True)
+    from verify_alder_span import verify as verify_alder_span
+    verify_alder_span(ROOT / "docs/alder-span")
     verify_overview_pack(report)
     verify_north_quay(ROOT / "docs/north-quay")
     verify_review_desk()

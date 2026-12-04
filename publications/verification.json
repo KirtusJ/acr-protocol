@@ -1,7 +1,7 @@
 {
-  "scope": "Discipline-specific ACR demonstrations, West Hall assessor controls, release of the North Quay byte-comparison cases and direct library access to the four overview PDFs.",
+  "scope": "Alder Span engineering inspection, North Quay offline worksheets and public delivery of the four overview reading copies.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T02:55:41.635263+00:00",
+  "checked_utc": "2026-12-04T03:18:51.227673+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,8 +56,8 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 24326589,
-      "sha256": "e5cb1f5863be9ece2a7772a08a0f3098be9abb4ca598e4d7de72f76d1a2236f5",
+      "bytes": 25831223,
+      "sha256": "fe3a5e34855434a1b171b3a8a4f7304325aee86aff9975349f9f9784863c0cad",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
@@ -69,10 +69,11 @@
         "sha256": "62f3b25f173496e6cc731ce7e210bcee5a871d2441b6083b74ba518c5fd0f315"
       },
       "case_study_files": {
-        "Case study files/nq-01-reviewer.zip": "1abf42406b71a222ebb8a1d2890769a37a7c4a2cbc1c06722f183624f34d197a",
-        "Case study files/nq-02-reviewer.zip": "904dcb06109a934a18708ce6524b13aea741aac72316de5034bee1483d2a0d4b",
-        "Case study files/nq-03-reviewer.zip": "ea6d6c223c1f44b31dc93c6353e93afd61bb7760d53c0c51782a591888196ad9",
-        "Case study files/index.html": "b0ef39dfb52b4f3eca3aafc5c39f0a14ad75f5fa3cc2860111e0e5d550f2deee"
+        "Case study files/nq-01-reviewer.zip": "32a8e2a976742ddf0348a2994f9201b8f078e69ee091c085c08aa136c27a4236",
+        "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
+        "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
+        "Case study files/index.html": "26650b6df0e4bd7c5d0b0daa3ca714db68aa557d7bcf339f06146b49f4fda3bf",
+        "Case study files/alder-span-workbench.zip": "522f715ecb9d1d95810e730267d8c2a470e696847b0d1fdb931aad6ed3c242e5"
       }
     }
   },
@@ -389,7 +390,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 560,
+    "html_pages_checked": 569,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -2037,7 +2038,7 @@
             "reference": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
             "controlled": true,
             "record": "DR-17",
-            "packet_sha256": "1abf42406b71a222ebb8a1d2890769a37a7c4a2cbc1c06722f183624f34d197a"
+            "packet_sha256": "32a8e2a976742ddf0348a2994f9201b8f078e69ee091c085c08aa136c27a4236"
           },
           {
             "case": "NQ-02",
@@ -2046,7 +2047,7 @@
             "reference": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
             "controlled": true,
             "record": "DR-17",
-            "packet_sha256": "904dcb06109a934a18708ce6524b13aea741aac72316de5034bee1483d2a0d4b"
+            "packet_sha256": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74"
           },
           {
             "case": "NQ-03",
@@ -2055,7 +2056,7 @@
             "reference": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
             "controlled": false,
             "record": "NOTE-17",
-            "packet_sha256": "ea6d6c223c1f44b31dc93c6353e93afd61bb7760d53c0c51782a591888196ad9"
+            "packet_sha256": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382"
           }
         ],
         "scope": "SHA-256 comparisons over issued enclosures, verified with a known input and one trailing-line-feed control. Publication authority and authenticity of a real-world custodian are outside the example."
@@ -2155,6 +2156,68 @@
       ],
       "assessor": "Codex",
       "empirical_status": "Related variants of two public fictional cases. No independent reader trials or protocol effectiveness estimate."
+    },
+    "alder_span": {
+      "discipline": "Engineering",
+      "modules": [
+        "Scarlett Core",
+        "Scarlett Engineering"
+      ],
+      "site": "https://kirtusj.github.io/acr-protocol/alder-span/",
+      "decision_rule": "JR-04. Stipulated 20.0 mm inclusive minimum and 0.5 mm allowance in configuration B.",
+      "midlength_station_comparisons": {
+        "AS-01": "meets",
+        "AS-02": "unresolved",
+        "AS-03": "below",
+        "AS-04": "unresolved"
+      },
+      "art_receipt": "https://kirtusj.github.io/acr-protocol/alder-span/art/render-receipt.json",
+      "offline_workbench_sha256": "522f715ecb9d1d95810e730267d8c2a470e696847b0d1fdb931aad6ed3c242e5",
+      "limits": "Four selected synthetic records. No field assessment, human comprehension study or effectiveness estimate.",
+      "offline_browser": {
+        "results": [
+          {
+            "code": "AS-01",
+            "verdict": "SUPPORTED_IN_SCOPE",
+            "decisive": [
+              "AS-01-W",
+              "AS-01-M",
+              "AS-01-E"
+            ]
+          },
+          {
+            "code": "AS-02",
+            "verdict": "UNRESOLVED",
+            "decisive": [
+              "AS-02-M"
+            ]
+          },
+          {
+            "code": "AS-03",
+            "verdict": "REFUTED_IN_SCOPE",
+            "decisive": [
+              "AS-03-M"
+            ]
+          },
+          {
+            "code": "AS-04",
+            "verdict": "UNRESOLVED",
+            "decisive": [
+              "AS-04-M"
+            ]
+          }
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1280
+        ],
+        "adverse_controls": 6,
+        "page_errors": [],
+        "script_free_briefing": true
+      },
+      "print_layout": "The recorded AS-02 workbench rendered to two A4 pages in Edge. Physical reproduction untested."
     }
   }
 }

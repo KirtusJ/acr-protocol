@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NQ-03 · North Quay local comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#201b29;background:#fff;font:1rem/1.5 system-ui,sans-serif}header,main,footer{max-width:51rem;margin:auto;padding:1rem clamp(1rem,4vw,2.6rem)}header{border-top:.43rem solid #34214f;border-bottom:1px solid #c9c1d1}header p,footer p{margin:.35rem 0}h1,h2{line-height:1.14}h1{font:normal clamp(2rem,5vw,3.5rem)/1.03 Georgia,serif;margin:.3rem 0 .7rem}h2{font-size:1.25rem;margin:1.6rem 0 .45rem}p{margin:.5rem 0 .8rem}dl{margin:.7rem 0}dt,label{font-weight:650}dd{margin:0 0 .7rem}code,output{overflow-wrap:anywhere}a{color:#4b286c}label,input,textarea,select{display:block}input,textarea,select,button{font:inherit}input,textarea,select{max-width:100%;width:100%;margin:.25rem 0 .65rem;padding:.35rem}button{cursor:pointer;padding:.55rem .85rem;border:1px solid #34214f;color:white;background:#34214f}button:disabled{background:#e7e3eb;color:#443b4e;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #126274;outline-offset:2px}.notice{border-left:.22rem solid #68429b;padding-left:.75rem}.measurement{background:#f5f3f7;padding:.8rem 1rem}.measurement dt{font-size:.9rem}.measurement dd{overflow-wrap:anywhere}.measurement .hex{font-family:monospace;letter-spacing:.02em}footer{border-top:1px solid #c9c1d1}.printonly{display:none}[hidden]{display:none!important}
+@media print{body{font:10pt/1.28 Arial,sans-serif}header,main,footer{padding:.35rem 0}header{border-top:1px solid #222}h1{font-size:18pt}h2{font-size:12pt;margin:.65rem 0 .25rem}p,dd{margin:.25rem 0}.controls,button,.screenonly{display:none!important}.printonly{display:block;white-space:pre-wrap;overflow-wrap:anywhere}.handhash{margin:.45rem 0}.handhash div{height:1.2rem;border-bottom:1px solid #888}#paper-reason{min-height:3rem}.fieldspace{min-height:1.4rem;border-bottom:1px solid #888}.measurement{background:white;padding:0}.measurement dd{font:9pt/1.2 monospace}.measurement dt{font-size:9pt}a{color:#111}.notice{border-left:0;padding-left:0}}
+</style></head>
+<body><header><p>ACR Protocol v1.0.0 · Scarlett Core and Scarlett Cryptography</p><h1>North Quay file comparison</h1><p>Reviewer packet NQ-03 · Deposit NQ-17 · Evidence cutoff 3 December 2026 at 09:00 UTC</p></header>
+<main><h2>The editor’s question</h2><p>Does the received enclosure match the SHA-256 value recorded by the publisher for deposit NQ-17 at the cutoff? The reviewer records a finding and its limits. The deposit editor decides whether to release the file.</p>
+<h2>Files supplied for this comparison</h2><p>Extract the entire reviewer packet. Open this worksheet from the extracted folder. Select the original enclosure and the supplied reference record below. The calculation runs on this device.</p>
+<section class="controls" id="controls" hidden><label for="enclosure">Received enclosure · received-copy.bin</label><input id="enclosure" type="file"><label for="reference">Assigned reference · reference.json</label><input id="reference" type="file"><button type="button" id="calculate" disabled>Calculate and compare</button></section>
+<p id="status" role="status" aria-live="polite"></p><div id="result" class="measurement" hidden><dl id="values"></dl></div>
+<noscript><p>Use the independent calculation below and record your findings on a printed worksheet.</p></noscript>
+<div class="printonly" id="manual"><p class="fieldspace">Selected file and byte count</p><div class="handhash">Observed SHA-256 (64 hexadecimal digits)<div></div><div></div></div><div class="handhash">Reference SHA-256 (64 hexadecimal digits)<div></div><div></div></div><p class="fieldspace">Reference identifier and source</p></div>
+<section><h2>Recording the finding</h2><p>Consider both the comparison and who supplied the reference. Explain what a reader may infer from those facts.</p>
+<div class="controls" id="assessment" hidden><label for="finding">Finding within the commission</label><select id="finding"><option value="">Choose a finding</option><option value="SUPPORTED_IN_SCOPE">Supported within scope</option><option value="REFUTED_IN_SCOPE">Refuted within scope</option><option value="UNRESOLVED">Unresolved</option></select>
+<label for="reason">Reasoning and limits</label><textarea id="reason" rows="3" maxlength="4000"></textarea><button id="save" type="button" disabled>Download my assessment</button><p>Save the record before closing this page or changing a file. Each download captures the response as it stands at that moment.</p></div>
+<p class="printonly fieldspace" id="paper-finding">Reviewer’s finding</p><p class="printonly fieldspace" id="paper-reason">Reasoning and limits</p></section>
+<section><h2>Independent calculation in PowerShell</h2><p>From the extracted folder, run <code>(Get-Item -LiteralPath './received-copy.bin').Length</code> for the byte count and <code>Get-FileHash -Algorithm SHA256 -LiteralPath './received-copy.bin'</code> for the digest. Compare all 64 hexadecimal digits with <code>expected_sha256</code> in the supplied <code>reference.json</code>. Letter case does not change a hexadecimal value. Use the source and custody statement in that record to interpret the comparison.</p></section></main>
+<footer><p>Fictional training deposit · NQ-03</p><p>Case record · <a href="https://kirtusj.github.io/acr-protocol/north-quay/nq-03/">kirtusj.github.io/acr-protocol/north-quay/nq-03/</a></p></footer>
+<script>'use strict';
+(() => {
+  const $ = id => document.getElementById(id);
+  const assignment = 'NQ-03';
+  const admittedReference = '52417e43bbe1a6a9a63dbdf353474556802f0b0013d152c367c5e2fa5b22d3bb';
+  let sequence = 0;
+  let observed = null;
+  const status = $('status');
+
+  function readyToSave() {
+    $('save').disabled = !(observed && $('finding').value && $('reason').value.trim());
+    $('paper-finding').textContent = 'Reviewer’s finding: ' + ($('finding').selectedIndex > 0 ? $('finding').selectedOptions[0].text : '');
+    $('paper-reason').textContent = 'Reasoning and limits: ' + $('reason').value;
+  }
+  function reset() {
+    sequence++;
+    observed = null;
+    $('values').replaceChildren();
+    $('result').hidden = $('assessment').hidden = true;
+    $('manual').hidden = false;
+    $('finding').value = $('reason').value = '';
+    status.textContent = '';
+    readyToSave();
+    $('calculate').disabled = !($('enclosure').files.length && $('reference').files.length);
+  }
+  async function digest(bytes) {
+    const hash = await crypto.subtle.digest('SHA-256', bytes);
+    return Array.from(new Uint8Array(hash), n => n.toString(16).padStart(2,'0')).join('');
+  }
+  function field(name, value, hex = false) {
+    const term = document.createElement('dt'), detail = document.createElement('dd');
+    term.textContent = name; detail.textContent = value;
+    if (hex) detail.className = 'hex';
+    $('values').append(term,detail);
+  }
+  if (!window.crypto?.subtle || !window.File?.prototype.arrayBuffer) {
+    status.textContent = 'The local calculation is unavailable in this browser. Use the PowerShell procedure below and the printable fields.';
+    return;
+  }
+  $('controls').hidden = false;
+  $('enclosure').addEventListener('change',reset);
+  $('reference').addEventListener('change',reset);
+  $('finding').addEventListener('change',readyToSave);
+  $('reason').addEventListener('input',readyToSave);
+
+  $('calculate').addEventListener('click', async () => {
+    const token = ++sequence;
+    const enclosure = $('enclosure').files[0], reference = $('reference').files[0];
+    if (!enclosure || !reference) return;
+    $('calculate').disabled = true;
+    status.textContent = 'Reading the two selected files…';
+    try {
+      const referenceBytes = await reference.arrayBuffer();
+      const fingerprint = await digest(referenceBytes);
+      if (fingerprint !== admittedReference) throw new Error('The selected reference bytes differ from the record supplied for this packet. Select its reference.json and compare again.');
+      const record = JSON.parse(new TextDecoder().decode(referenceBytes));
+      const selected = await enclosure.arrayBuffer();
+      const calculated = await digest(selected);
+      if (token !== sequence) return;
+      observed = {enclosure_name:enclosure.name, enclosure_bytes:selected.byteLength, algorithm:record.algorithm,
+        observed_sha256:calculated, reference_filename:reference.name, reference_file_sha256:fingerprint,
+        expected_sha256:record.expected_sha256, reference_id:record.record_id, source:record.source,
+        provenance:record.provenance, values_agree:calculated===record.expected_sha256, evidence_cutoff:record.evidence_cutoff};
+      field('Selected enclosure',enclosure.name+' · '+selected.byteLength+' bytes');
+      field('Observed SHA-256',calculated,true);field('Reference SHA-256',record.expected_sha256,true);
+      field('Selected reference',reference.name+' · '+record.record_id+' · '+record.source);
+      field('Custody stated in the packet',record.provenance);
+      field('Comparison of the full values',observed.values_agree ? 'Agree' : 'Differ');
+      $('result').hidden = $('assessment').hidden = false;
+      $('manual').hidden = true;
+      status.textContent = 'Comparison recorded for the selected files.';
+    } catch (error) {
+      if (token !== sequence) return;
+      status.textContent = error.message;
+      $('calculate').disabled = false;
+    }
+  });
+  $('save').addEventListener('click', () => {
+    if (!observed || !$('finding').value || !$('reason').value.trim()) return;
+    const result = {protocol:'ACR Protocol v1.0.0',case:assignment,deposit:'NQ-17',
+      measurement:observed,finding:$('finding').value,reasoning_and_limits:$('reason').value.trim(),
+      recorded_utc:new Date().toISOString(),decision_owner:'Deposit editor',release_decision:null,
+      conditions:'Offline practice worksheet. The enclosure is the file selected by the reader. The reference bytes match the record specified for this worksheet. Custody is stipulated by the exercise. The response is unscored and this export does not establish first exposure or original delivery.'};
+    const url=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)+'\n'],{type:'application/json'}));
+    const anchor=document.createElement('a');anchor.href=url;anchor.download=assignment.toLowerCase()+'-local-assessment.json';
+    document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
+  });
+})();
+</script></body></html>

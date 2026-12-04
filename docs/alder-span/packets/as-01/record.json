@@ -1,0 +1,50 @@
+{
+  "case": "AS-01",
+  "discipline": "Engineering",
+  "modules": [
+    "Scarlett Core",
+    "Scarlett Engineering"
+  ],
+  "joint": "J-04",
+  "required_configuration": "B",
+  "requirement": "JR-04",
+  "minimum_tenths_mm": 200,
+  "units": "mm",
+  "required_stations": [
+    "W",
+    "M",
+    "E"
+  ],
+  "ambient_c": 12,
+  "inspection_utc": "2026-12-03T09:00:00Z",
+  "instrument": "GG-07",
+  "instrument_record": "MC-14",
+  "claim": "At the recorded inspection, all three required stations on joint J-04 in configuration B met the project’s 20.0 mm minimum opening under rule JR-04.",
+  "report_decision_owner": "Bridge owner’s engineering representative",
+  "rows": [
+    {
+      "station": "W",
+      "location": "West end",
+      "row_id": "AS-01-W",
+      "configuration": "B",
+      "opening_tenths_mm": 224,
+      "allowance_tenths_mm": 5
+    },
+    {
+      "station": "M",
+      "location": "Joint midlength",
+      "row_id": "AS-01-M",
+      "configuration": "B",
+      "opening_tenths_mm": 205,
+      "allowance_tenths_mm": 5
+    },
+    {
+      "station": "E",
+      "location": "East end",
+      "row_id": "AS-01-E",
+      "configuration": "B",
+      "opening_tenths_mm": 218,
+      "allowance_tenths_mm": 5
+    }
+  ]
+}

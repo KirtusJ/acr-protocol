@@ -3,8 +3,10 @@ from hashlib import sha256
 import json
 from pathlib import Path
 from zipfile import ZipFile
+from build_north_quay_worksheets import generate
 
 def verify_north_quay(root):
+    generate(check=True)
     control = bytes.fromhex("61 62 63")
     reference = "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
     if sha256(control).hexdigest() != reference:
@@ -24,7 +26,7 @@ def verify_north_quay(root):
         if ref["deposit"] != "NQ-17" or ref["evidence_cutoff"] != "2026-12-03T09:00:00Z":
             raise ValueError(f"{code}: deposit or cutoff differs.")
         with ZipFile(folder / "reviewer-packet.zip") as archive:
-            names = ["packet.txt", "received-copy.bin", "reference.json"]
+            names = ["packet.txt", "received-copy.bin", "reference.json", "worksheet.html"]
             if sorted(archive.namelist()) != names:
                 raise ValueError(f"{code}: reviewer archive has unexpected contents.")
             for name in names:

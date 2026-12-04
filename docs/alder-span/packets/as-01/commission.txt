@@ -1,0 +1,16 @@
+Alder Span | AS-01 | Fictional engineering inspection
+ACR Protocol v1.0.0 | Scarlett Core and Scarlett Engineering
+
+Decision requested
+The inspection team asks the owner's engineering representative to accept the dimensional finding in a report. The reviewer examines the claim. The representative decides the report disposition. No assessment in this case authorizes opening the bridge or carrying out field work.
+
+Claim: At the recorded inspection, all three required stations on joint J-04 in configuration B met the project’s 20.0 mm minimum opening under rule JR-04.
+Cutoff: 3 December 2026, 09:00 UTC. Object: joint J-04, configuration B.
+Evidence: the three rows in readings.csv; record.json contains the same inputs, with dimensions represented in integer tenths of a millimetre.
+Gauge GG-07; metrology record MC-14 is stipulated current for this exercise. Air temperature: 12 degrees Celsius at the recorded observation. The applicable range under this fictional requirement is limited to this observation. No temperature adjustment is specified.
+
+Project decision rule JR-04 (fictional)
+The lower limit is inclusive. Use the recorded opening plus and minus the stipulated 0.5 mm allowance. A station meets the rule when its lower endpoint is at least 20.0 mm. It falls below the rule when its upper endpoint is strictly below 20.0 mm. An interval spanning the boundary leaves that station unresolved. No probability or universal bridge tolerance is assigned to this allowance.
+Only configuration B is admitted for this claim. No equivalence between A and B is established. One admissible station definitively below the requirement refutes an all-stations claim. Support requires qualifying evidence from all three stations. Otherwise the claim remains unresolved.
+
+Return the finding, the decisive row or rows, a calculation or configuration comparison, the limit on any wider inference and the person authorized to decide what happens to the report. Preserve your first response before viewing feedback. These are alternative training records, not a physical time series.
