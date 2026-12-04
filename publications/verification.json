@@ -1,7 +1,7 @@
 {
-  "scope": "Identification of the ACR overview from its cover in either treatment and recovery of previously issued PDFs and evidence.",
+  "scope": "Publication delivery, offline reading and local reporting of reader observations.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T06:58:46.834266+00:00",
+  "checked_utc": "2026-12-04T07:16:50.889870+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -480,7 +480,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 638,
+    "html_pages_checked": 639,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -3575,7 +3575,8 @@
       "printed_page": 4,
       "direct_entry": "https://kirtusj.github.io/scarlett/p/691069/reader.html#printed-page-6",
       "files": {
-        "design-system/reader-evaluation/index.html": "54db7786e7c02108da5a277415cf173c36e1276912ee9833a7fafe67c1d88925",
+        "design-system/reader-evaluation/index.html": "8e2090c5410fc130a6dbb1a0b2a87284b58a60bce1d6812a8abf3e777e9f558f",
+        "design-system/reader-evaluation/report.html": "15381759e439391b786f6405be496bd7d55895b2f69766664e0d4356f1e33447",
         "design-system/reader-evaluation/file/index.html": "e67df771f94f09bd1c567501c0f84f3ef1de56be720feacb6c6f059f8051fc51",
         "design-system/reader-evaluation/file/observation.html": "88fde097de8287454bf263bbd167cfd557a19e675bef84583bcb296acfd26524",
         "design-system/reader-evaluation/sheet/index.html": "0614a658713c541f2a17d8d893bd4698c38f4d068c0a691a3cac2bc84261dd20",
@@ -3652,8 +3653,20 @@
           "Both notices for the Science deposit",
           "Evidence rows on printed ACR page four and decision on page nine",
           "Science palette and specification scope at the direct web entry"
-        ]
-      }
+        ],
+        "local_reporting_check": {
+          "input": "Synthetic worksheet records only",
+          "results": [
+            "Actual exports from three published worksheet types parsed successfully",
+            "Three types of real worksheets populated with synthetic entries; 18 selected files, 6 rejected, 3 conflicting session tasks withheld, 1 duplicate ignored, 6 descriptive groups verified",
+            "All criterion counts retain starters including unobserved answers; nonstarters, prior exposure, assistance and screen substitutes distinguishable",
+            "Keyboard file control and 320/1280 pixel layouts",
+            "Standalone file report completed with networking disabled and zero HTTP requests; export omitted worksheet identifiers and free text",
+            "Replacing batch clears previous results; invalid-only input cannot export counts"
+          ]
+        }
+      },
+      "reporting_tool": "https://kirtusj.github.io/scarlett/design-system/reader-evaluation/report.html"
     },
     "offline_west_hall_evidence": {
       "published_registers": {

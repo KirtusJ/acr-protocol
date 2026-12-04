@@ -21,7 +21,7 @@ def verify_study(report, request, origin):
     prefix='design-system/reader-evaluation/'
     tasks=('web','file','sheet')
     files=study['files']
-    expected={prefix+'index.html'} | {prefix+task+'/'+name for task in tasks for name in ('index.html','observation.html')}
+    expected={prefix+'index.html', prefix+'report.html'} | {prefix+task+'/'+name for task in tasks for name in ('index.html','observation.html')}
     if set(files)!=expected:
         raise ValueError('Publication reading exercise has missing or unexpected pages')
     pages={}
@@ -34,6 +34,8 @@ def verify_study(report, request, origin):
         page.feed(data.decode('utf8'))
         pages[path.removeprefix(prefix)]=page
     materials=pages['index.html'].destinations
+    if 'report.html' not in materials:
+        raise ValueError('Facilitator guide lacks the local reporting tool')
     for task in tasks:
         worksheet=task+'/observation.html'
         prompt=pages[task+'/index.html']
