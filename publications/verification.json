@@ -1,7 +1,7 @@
 {
-  "scope": "Printed contents, tagged link annotations and section destinations across the full publication library. Stable page links on current and archived overview records.",
+  "scope": "Delivery of the West Hall ACR Review Desk, packet fidelity, print identification on four overview covers and exact-copy inspection worksheets. Physical office-printer reproduction remains unverified.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T01:46:22.991896+00:00",
+  "checked_utc": "2026-12-04T02:10:03.915022+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,8 +11,8 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 55393369,
-        "sha256": "35ddcb54065b12050e44175e8fad59a358c1bce789d6f63fc11075c8dd46bdb4",
+        "bytes": 55393311,
+        "sha256": "76fcd2f50e759c154d34666fe4242869d60fe797a7d7b81f55f43e02dd7b456d",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -33,8 +33,8 @@
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 30923227,
-        "sha256": "379e0cb603f84868f456e4068ec021a7fefcf96eb2995c876ea6c8e65f4caf66",
+        "bytes": 30922797,
+        "sha256": "64a1ef0192f36aa2df15c69dfde5794a6476277093214ae1fce999d74d0fe6e3",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -228,14 +228,14 @@
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "4f0c4b56519cc886d93aec0c9cb336461d23c52c31e44ea512ccedeb86245c8b",
+      "sha256": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "ab29e11a100cd8dbe3512281bdfcb18ab2d3f3101673f65d0b14937a18d2ee8f",
+      "sha256": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
       "pages": 10
     },
     {
@@ -340,14 +340,14 @@
       "path": "/scarlett/publications/scarlett/brand/colour.pdf",
       "name": "scarlett-brand-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "531ebf6700191343e8bf0af7d41a2e82ad4558769f257495cc07e9ce3120be63",
+      "sha256": "be7a9c5e3b3ce139eedf5bd55e678f150b5530bc01a004ff1196da7bb0137483",
       "pages": 7
     },
     {
       "path": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "name": "scarlett-brand-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "0c4ab495b596a59deb00e4018bb1a0f8bd767c6168465bde8a7d4afb03984f8f",
+      "sha256": "863ebf33ddd9adc67e4e9999b1e9eeaa348ed002e05bec8b6d15e756e0ff4713",
       "pages": 7
     }
   ],
@@ -364,11 +364,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 466,
+    "registered_saved_copies": 470,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 527,
+    "html_pages_checked": 549,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -618,7 +618,7 @@
       "Statistics"
     ],
     "notice_census": {
-      "registered_file_identities": 466,
+      "registered_file_identities": 470,
       "current": 42,
       "files_with_one_or_more_indexed_notices": 272,
       "assignments_by_notice": {
@@ -631,9 +631,77 @@
       "repeated_bookmark_labels": 262,
       "scope": "Counts cover registered PDFs and the indexed notice types. A file can be associated with more than one notice."
     },
-    "updated_pdfs": [],
-    "other_current_pdfs_preserved_by_digest": 42,
-    "prior_overview_records": [],
+    "updated_pdfs": [
+      {
+        "path": "publications/acr/red-and-white.pdf",
+        "pages": 10,
+        "bookmarks": 33,
+        "changed_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "path": "publications/acr/bas-relief.pdf",
+        "pages": 10,
+        "bookmarks": 33,
+        "changed_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "path": "publications/scarlett/brand/colour.pdf",
+        "pages": 7,
+        "bookmarks": 8,
+        "changed_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "path": "publications/scarlett/brand/bas-relief.pdf",
+        "pages": 7,
+        "bookmarks": 8,
+        "changed_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "other_current_pdfs_preserved_by_digest": 38,
+    "prior_overview_records": [
+      "records/deposit/4f0c4b56519cc886d93aec0c9cb336461d23c52c31e44ea512ccedeb86245c8b/",
+      "records/deposit/ab29e11a100cd8dbe3512281bdfcb18ab2d3f3101673f65d0b14937a18d2ee8f/",
+      "records/deposit/531ebf6700191343e8bf0af7d41a2e82ad4558769f257495cc07e9ce3120be63/",
+      "records/deposit/0c4ab495b596a59deb00e4018bb1a0f8bd767c6168465bde8a7d4afb03984f8f/"
+    ],
     "website": {
       "address": "https://kirtusj.github.io/scarlett/scarlett/",
       "website_pages": 6,
@@ -955,7 +1023,7 @@
         }
       }
     },
-    "prior_pdfs_deposited": 0,
+    "prior_pdfs_deposited": 4,
     "additional_download_aliases": [],
     "ai_publication_coverage": {
       "active_publications": [
@@ -1066,7 +1134,12 @@
         "javascript_disabled": true
       }
     },
-    "prior_publication_records": [],
+    "prior_publication_records": [
+      "/scarlett/records/deposit/4f0c4b56519cc886d93aec0c9cb336461d23c52c31e44ea512ccedeb86245c8b/",
+      "/scarlett/records/deposit/ab29e11a100cd8dbe3512281bdfcb18ab2d3f3101673f65d0b14937a18d2ee8f/",
+      "/scarlett/records/deposit/531ebf6700191343e8bf0af7d41a2e82ad4558769f257495cc07e9ce3120be63/",
+      "/scarlett/records/deposit/0c4ab495b596a59deb00e4018bb1a0f8bd767c6168465bde8a7d4afb03984f8f/"
+    ],
     "west_hall_exercise": {
       "downloads": [
         {
@@ -1289,15 +1362,15 @@
       }
     },
     "archive_record_notices": {
-      "permanent_pages": 362,
-      "files": 424,
+      "permanent_pages": 366,
+      "files": 428,
       "shared_pages": 22,
       "file_notice_links": 320
     },
     "download_collection_checks": {
       "colour": {
         "pdf_count": 21,
-        "zip_sha256": "35ddcb54065b12050e44175e8fad59a358c1bce789d6f63fc11075c8dd46bdb4",
+        "zip_sha256": "76fcd2f50e759c154d34666fe4242869d60fe797a7d7b81f55f43e02dd7b456d",
         "printed_page_links": 542,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip.sha256",
         "gnu_checks": 21,
@@ -1305,7 +1378,7 @@
       },
       "bas-relief": {
         "pdf_count": 21,
-        "zip_sha256": "379e0cb603f84868f456e4068ec021a7fefcf96eb2995c876ea6c8e65f4caf66",
+        "zip_sha256": "64a1ef0192f36aa2df15c69dfde5794a6476277093214ae1fce999d74d0fe6e3",
         "printed_page_links": 542,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip.sha256",
         "gnu_checks": 21,
@@ -1615,17 +1688,9 @@
       "problems": []
     },
     "printed_references": {
-      "records": 8,
-      "pages": 68,
-      "current_records": 4,
-      "archived_records": 4,
-      "viewport_widths": [
-        320,
-        1280
-      ],
-      "malformed_or_duplicate_inputs": 3,
-      "unknown_digest": 1,
-      "public_pdf_bytes_verified": false
+      "records": 12,
+      "pages": 102,
+      "source_file_digests_checked": true
     },
     "institutional_introduction": {
       "surfaces": [
@@ -1645,52 +1710,186 @@
     },
     "overview_contents": [
       {
-        "code": "881411",
+        "code": "927905",
         "pages": 7,
         "contents_destinations": 5
       },
       {
-        "code": "946863",
+        "code": "586558",
         "pages": 7,
         "contents_destinations": 5
       },
       {
-        "code": "999618",
+        "code": "682455",
         "pages": 10,
         "contents_destinations": 9
       },
       {
-        "code": "648093",
+        "code": "238512",
         "pages": 10,
         "contents_destinations": 9
       }
     ],
     "printed_status": {
       "current_records": 4,
-      "archived_records": 4,
-      "wrong_record_controls_rejected": 4,
-      "prior_files_preserved": 4,
-      "notice_example": "A separate archived register entry with multiple notices exercised the notice-list check."
+      "archived_records": 8,
+      "prior_fixed_copies_preserved": 8
     },
     "library_contents": {
       "pdfs": 42,
       "pages": 820,
       "entries": 764,
-      "printed_records": 8,
-      "fixed_copy_section_links": 56,
-      "method_introduction_labels": 36,
-      "negative_controls_rejected": 5,
-      "local_record_browser_tasks": {
-        "printed_records": 8,
-        "links": 56,
+      "printed_records": 12,
+      "fixed_copy_section_links": 84
+    },
+    "cover_clearance": {
+      "before": {
+        "publications/scarlett/brand/colour.pdf": {
+          "treatment": {
+            "bottom_clearance_mm": 12.02,
+            "visible_glyphs": 6,
+            "glyphs_examined": 6,
+            "inside_6_35mm_bottom_margin": true
+          },
+          "address": {
+            "bottom_clearance_mm": 3.72,
+            "visible_glyphs": 36,
+            "glyphs_examined": 36,
+            "inside_6_35mm_bottom_margin": false
+          }
+        },
+        "publications/scarlett/brand/bas-relief.pdf": {
+          "treatment": {
+            "bottom_clearance_mm": 12.02,
+            "visible_glyphs": 10,
+            "glyphs_examined": 10,
+            "inside_6_35mm_bottom_margin": true
+          },
+          "address": {
+            "bottom_clearance_mm": 3.72,
+            "visible_glyphs": 36,
+            "glyphs_examined": 36,
+            "inside_6_35mm_bottom_margin": false
+          }
+        },
+        "publications/acr/red-and-white.pdf": {
+          "treatment": {
+            "bottom_clearance_mm": 11.59,
+            "visible_glyphs": 11,
+            "glyphs_examined": 11,
+            "inside_6_35mm_bottom_margin": true
+          },
+          "address": {
+            "bottom_clearance_mm": 6.34,
+            "visible_glyphs": 36,
+            "glyphs_examined": 36,
+            "inside_6_35mm_bottom_margin": false
+          }
+        },
+        "publications/acr/bas-relief.pdf": {
+          "treatment": {
+            "bottom_clearance_mm": 11.59,
+            "visible_glyphs": 10,
+            "glyphs_examined": 10,
+            "inside_6_35mm_bottom_margin": true
+          },
+          "address": {
+            "bottom_clearance_mm": 6.34,
+            "visible_glyphs": 36,
+            "glyphs_examined": 36,
+            "inside_6_35mm_bottom_margin": false
+          }
+        }
+      },
+      "after": {
+        "publications/scarlett/brand/colour.pdf": {
+          "treatment": {
+            "bottom_clearance_mm": 19.17,
+            "visible_glyphs": 6,
+            "glyphs_examined": 6,
+            "inside_6_35mm_bottom_margin": true
+          },
+          "address": {
+            "bottom_clearance_mm": 10.6,
+            "visible_glyphs": 36,
+            "glyphs_examined": 36,
+            "inside_6_35mm_bottom_margin": true
+          }
+        },
+        "publications/scarlett/brand/bas-relief.pdf": {
+          "treatment": {
+            "bottom_clearance_mm": 19.17,
+            "visible_glyphs": 10,
+            "glyphs_examined": 10,
+            "inside_6_35mm_bottom_margin": true
+          },
+          "address": {
+            "bottom_clearance_mm": 10.6,
+            "visible_glyphs": 36,
+            "glyphs_examined": 36,
+            "inside_6_35mm_bottom_margin": true
+          }
+        },
+        "publications/acr/red-and-white.pdf": {
+          "treatment": {
+            "bottom_clearance_mm": 14.23,
+            "visible_glyphs": 11,
+            "glyphs_examined": 11,
+            "inside_6_35mm_bottom_margin": true
+          },
+          "address": {
+            "bottom_clearance_mm": 8.99,
+            "visible_glyphs": 36,
+            "glyphs_examined": 36,
+            "inside_6_35mm_bottom_margin": true
+          }
+        },
+        "publications/acr/bas-relief.pdf": {
+          "treatment": {
+            "bottom_clearance_mm": 14.23,
+            "visible_glyphs": 10,
+            "glyphs_examined": 10,
+            "inside_6_35mm_bottom_margin": true
+          },
+          "address": {
+            "bottom_clearance_mm": 8.99,
+            "visible_glyphs": 36,
+            "glyphs_examined": 36,
+            "inside_6_35mm_bottom_margin": true
+          }
+        }
+      }
+    },
+    "print_worksheets": {
+      "worksheets": 12,
+      "source_identity_checked": true,
+      "scripts_disabled": true,
+      "offline": true,
+      "wrong_pdf_rejected": 12
+    },
+    "review_desk": {
+      "site": "https://kirtusj.github.io/acr-protocol/",
+      "alternate": "https://kirtusj.github.io/scarlett/review-desk/",
+      "local_browser_checks": {
+        "cases": 3,
+        "expected_findings": [
+          "REFUTED_IN_SCOPE",
+          "UNRESOLVED",
+          "SUPPORTED_IN_SCOPE"
+        ],
         "widths": [
           320,
+          390,
+          768,
           1280
         ],
-        "keyboard_order": true,
-        "scripts_enabled": false
+        "original_and_revised_export": true,
+        "decision_authority_negative_controls": 3,
+        "packet_sha256": true,
+        "console_errors": [],
+        "no_script_packet": true
       },
-      "wrong_file_links_rejected": 8
+      "scope": "Guided practice. A reader assesses the written reasoning and limits. The release editor retains decision authority. No comparative usability result is available."
     }
   }
 }

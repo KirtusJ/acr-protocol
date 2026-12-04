@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">An imagined hall in raking light</title>
+<desc id="desc">An architectural engraving of repeated stone arches and tall windows. Long bands of sunlight cross the floor towards a small doorway. A vermilion registration cross sits at the lower left. Original illustration for the fictional West Hall catalogue exercise.</desc>
+<defs>
+  <pattern id="fine" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M-1 4L4-1M3 5L5 3" fill="none" stroke="#30332f" stroke-opacity=".31" stroke-width=".7"/></pattern>
+  <pattern id="cut" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-2 4L4-2M0 6L6 0M4 8L8 4" fill="none" stroke="#d5d0bd" stroke-opacity=".48" stroke-width=".8"/></pattern>
+  <pattern id="stone" width="19" height="13" patternUnits="userSpaceOnUse"><path d="M1 3l4-1m8 6 3-1m-11 5 2-.8m8-11 1 0" fill="none" stroke="#53574e" stroke-width="1" opacity=".30"/></pattern>
+  <pattern id="grain" width="9" height="7" patternUnits="userSpaceOnUse"><path d="M0 1h1.8m4 4h2m-5 1h.5" fill="none" stroke="#3b403a" opacity=".16" stroke-width=".6"/></pattern>
+  <g id="rib">
+    <!-- Architrave and its vaulted opening are one compound silhouette. -->
+    <path fill="#96998a" d="M-80-115H1030V100H978C949-32 754-104 448-79 192-58 39 61 13 248H-80Z"/>
+    <path fill="url(#fine)" d="M-80-115H1030V100H978C949-32 754-104 448-79 192-58 39 61 13 248H-80Z"/>
+    <path fill="#252a27" d="M-46 258C-17 53 159-79 443-101 738-124 942-59 997 98L968 107C921-20 750-76 461-54 218-35 71 72 42 255Z"/>
+    <path d="M-36 255C1 51 169-67 444-91 729-114 936-44 985 100" fill="none" stroke="#a6a797" stroke-width="3.2"/>
+    <path d="M11 251C43 65 201-43 455-64 735-87 913-32 969 106" fill="none" stroke="#f4efdc" stroke-width="6"/>
+    <!-- Column returns establish the depth and direction of the light. -->
+    <path fill="#bcbcac" d="M-88 247L38 240v482l-126 25z"/>
+    <path fill="url(#stone)" d="M-88 247L38 240v482l-126 25z"/>
+    <path fill="#3e4540" d="M38 240l61 6-1 419-60 57Z"/>
+    <path fill="url(#cut)" d="M38 240l61 6-1 419-60 57Z"/>
+    <path d="M38 245v468" stroke="#eee8d5" stroke-width="4"/>
+    <path fill="#292f2b" d="M-85 239l126-8 61 13v11l-61-8-126 7z"/>
+    <path fill="#696f65" d="M-80 706l120-27 60-40v18l-60 42-120 27z"/>
+    <path fill="#e5dfcc" d="M965 97l76-5v593l-76-18z"/>
+    <path fill="#5b635b" d="M965 97l-24 11v534l24 25z"/>
+    <path fill="url(#fine)" d="M965 97l-24 11v534l24 25z"/>
+    <path fill="#343c36" d="M937 100l28-14 82-2v13l-82 4-28 12z"/>
+    <path d="M966 105v552" stroke="#faf6e5" stroke-width="3"/>
+    <path d="M-70 383l107-12m-104 122 104-14m-104 123 104-17M969 302l56 2m-56 95 60 6m-60 91 60 8" stroke="#686e62" opacity=".55" stroke-width="1.2" fill="none"/>
+  </g>
+  <g id="bay">
+    <path d="M964 138l-59 41v336l59 42Z" fill="#e8e2cd"/>
+    <path d="M962 149l-52 37v321l52 34" fill="none" stroke="#a0a18d" stroke-width="3"/>
+    <path d="M935 159v377m-19-364v349m-10-232 57-19m-57 90 57-3m-57 72 57 13" fill="none" stroke="#777e71" stroke-width="3"/>
+    <path d="M908 186l53-36m-53 143 53-17" stroke="#fdf7df" stroke-width="3"/>
+    <path d="M905 515l59 42v11l-59-44z" fill="#a0a18e"/>
+  </g>
+  <g id="floorband" fill="#d8d4bf"><path d="M996 684l-69-71-630 41-152 91Z"/><path d="M899 592l-7-7-534 34-18 10Z" opacity=".74"/></g>
+  <clipPath id="field"><rect width="960" height="600"/></clipPath>
+</defs>
+<g clip-path="url(#field)">
+  <rect width="960" height="600" fill="#b6b6a5"/>
+  <path fill="#c7c6b5" d="M0 0h960v63L707 296 0 214z"/>
+  <path fill="url(#stone)" d="M0 0h960v63L707 296 0 214z"/>
+  <path fill="#535b53" d="M0 0l705 289v96L0 600z"/>
+  <path fill="url(#cut)" d="M0 0l705 289v96L0 600z"/>
+  <path fill="#858c80" d="M960 0L702 288v65l258 247z"/>
+  <path fill="#818678" d="M-140 773l848-471 396 433z"/>
+  <path fill="url(#fine)" d="M-140 773l848-471 396 433z"/>
+  <!-- Joints in the paving converge at the same point as the arch returns. -->
+  <g fill="none" stroke="#595f54" opacity=".65" stroke-width="1.1"><path d="M706 298L-220 640m927-342L61 640m646-342L301 640m406-342L522 640m185-342L743 640m-36-342l243 342m-243-342 469 342M102 593h857M240 529h674M367 470h501M470 421h354M542 389h253M594 366h183"/></g>
+  <g fill="none" stroke="#797f70" stroke-width="1.7" opacity=".7"><path d="M25-10l682 307M140-10l567 307M276-10l431 307M427-10l280 307M614-10l93 307M798-10l-91 307M967-10L707 297"/></g>
+  <!-- Distant end wall and a pair of closed doors. -->
+  <path fill="#a8aa99" d="M630 236h120v97H630z"/>
+  <path fill="url(#fine)" d="M630 236h120v97H630z"/>
+  <path d="M686 322v-39a14 14 0 0128 0v39z" fill="#333b35"/>
+  <path d="M690 321v-37a10 10 0 0120 0v37z" fill="#c5c4af"/><path d="M700 278v43" stroke="#535b51" stroke-width="1.7"/>
+  <g transform="translate(622.16 261.36) scale(0.12)"><use href="#floorband"/><use href="#bay"/><use href="#rib"/></g>
+<g transform="translate(595.29 250.07) scale(0.158)"><use href="#floorband"/><use href="#bay"/><use href="#rib"/></g>
+<g transform="translate(559.94 235.22) scale(0.208)"><use href="#floorband"/><use href="#bay"/><use href="#rib"/></g>
+<g transform="translate(513.28 215.62) scale(0.274)"><use href="#floorband"/><use href="#bay"/><use href="#rib"/></g>
+<g transform="translate(452.48 190.08) scale(0.36)"><use href="#floorband"/><use href="#bay"/><use href="#rib"/></g>
+<g transform="translate(372.59 156.52) scale(0.473)"><use href="#floorband"/><use href="#bay"/><use href="#rib"/></g>
+<g transform="translate(267.25 112.27) scale(0.622)"><use href="#floorband"/><use href="#bay"/><use href="#rib"/></g>
+<g transform="translate(129.38 54.35) scale(0.817)"><use href="#floorband"/><use href="#bay"/><use href="#rib"/></g>
+<g transform="translate(-53.02 -22.27) scale(1.075)"><use href="#floorband"/><use href="#bay"/><use href="#rib"/></g>
+  <path d="M0 0h960v600H0z" fill="url(#grain)" pointer-events="none"/>
+  <g fill="none" stroke="#ac3526" stroke-width="2"><path d="M38 547v22m-11-11h22"/><circle cx="38" cy="558" r="6.5"/></g>
+</g></svg>

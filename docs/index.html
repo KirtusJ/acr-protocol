@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACR Review Desk · The West Hall proof</title>
+<meta name="description" content="Investigate a fictional catalogue proof, compare the source rows and prepare an evidence-based finding with Adversarial Claim Review.">
+<meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><link rel="stylesheet" href="desk.css">
+<script src="packets.js" defer></script><script src="desk.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to review desk</a>
+<header class="mast"><div class="wrap mastrow"><a class="deskmark" href="./" aria-label="ACR Review Desk home"><b>ACR</b><span>Review desk</span></a><nav aria-label="Site"><a href="#sources">Method &amp; sources</a><a href="https://kirtusj.github.io/scarlett/scarlett/">Scarlett</a></nav></div></header>
+<main id="main" tabindex="-1">
+<section id="welcome" class="wrap">
+<div class="hero"><div class="hero-copy"><p class="eyebrow"><span class="marker"></span> Catalogue review / West Hall</p><h1>The West <br>Hall proof</h1>
+<p class="lead">A photograph is about to go to press. The editor has a placement map and a check register. Do they support the claim that its crop was checked?</p>
+<button class="primary start" data-case="WH-01" hidden>Open the case</button><noscript><p><a href="packets/wh-01.txt">Read the complete reviewer packet</a>. Write your finding against the supplied criterion, then consult the <a href="https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/worksheet.html">assessment worksheet</a>.</p></noscript></div>
+<figure class="frontispiece"><div class="paper"><div class="platehead"><span>West Hall catalogue</span><span>Proof B</span></div><img src="west-hall-plate.svg" alt="An imagined hall with repeating stone arches and tall windows. Diagonal bands of sunlight cross the floor." width="800" height="530"><div class="platefoot"><b>Fig. 6</b><span>Architectural study</span></div></div><figcaption>Illustrative plate for the fictional West Hall exercise.</figcaption></figure></div>
+<section class="case-library" aria-labelledby="packets-heading"><div><p class="eyebrow">The evidence packets</p><h2 id="packets-heading">Three ways to read the register</h2><p>Each packet fixes the evidence available at the review cutoff. Try another after you record your first finding.</p></div><div id="choices"><a href="packets/wh-01.txt" data-case="WH-01"><span>WH-01</span><strong>Figure 6</strong><small>Complete register</small></a><a href="packets/wh-02.txt" data-case="WH-02"><span>WH-02</span><strong>Figure 6</strong><small>Partial extract</small></a><a href="packets/wh-03.txt" data-case="WH-03"><span>WH-03</span><strong>Figure 9</strong><small>Complete register</small></a></div></section></section>
+<section id="desk" class="wrap" hidden aria-label="Practice review">
+<div class="desktopline"><button id="cases" class="quiet">Return to case files</button><span id="packet-ref" class="mono"></span></div>
+<div class="workspace"><aside class="brief"><p class="eyebrow">Review commission</p><h2 id="case-title" tabindex="-1"></h2><p id="claim"></p><dl><dt>Accept a recorded check when</dt><dd>One entry identifies the placed photograph, specifies catalogue use and records “Crop checked.”</dd><dt>Evidence cutoff</dt><dd>3 December 2026, 09:00 UTC</dd><dt>Decision owner</dt><dd>Release editor</dd></dl><a id="packet" href="packets/wh-01.txt">Read the source packet</a></aside>
+<div class="workarea"><ol class="progress" aria-label="Review stages"><li>Source records</li><li>Finding</li><li>Handoff</li></ol>
+<section id="evidence" class="step"><h2 tabindex="-1">Inspect the source records</h2><p>Select the row that places the photograph in proof B. Cite the qualifying check, or every visible check you excluded when none qualifies.</p>
+<fieldset><legend>PM-2 · Placement map</legend><div id="placements"></div></fieldset>
+<fieldset><legend>IR-7 · Check register</legend><p id="extent" class="extent"></p><div id="checks"></div></fieldset>
+<p class="error" id="evidence-error" role="alert"></p><button id="to-finding" class="primary">Prepare a finding</button></section>
+<section id="assessment" class="step" hidden><h2 tabindex="-1">Record your finding</h2><p id="citation-line"></p><form id="response">
+<fieldset><legend>What does this packet establish?</legend><div class="verdicts"><label><input type="radio" name="verdict" required value="SUPPORTED_IN_SCOPE">The register supports the claim</label><label><input type="radio" name="verdict" required value="REFUTED_IN_SCOPE">The register refutes the claim</label><label><input type="radio" name="verdict" required value="UNRESOLVED">The available evidence leaves it unresolved</label></div></fieldset>
+<label class="prompt" for="reason">Which evidence decided your finding?</label><textarea id="reason" required maxlength="3000" rows="3"></textarea>
+<label class="prompt" for="limit">What remains outside that finding?</label><textarea id="limit" required maxlength="2000" rows="2"></textarea>
+<label class="prompt" for="owner">Who decides whether the proof may be released?</label><select id="owner" required><option value="">Select the decision owner</option><option>The release editor</option><option>The reviewer</option><option>The AI assistant</option></select>
+<div class="actions"><button class="primary" type="submit">Check the assessment</button><button class="quiet" id="back" type="button">Revisit source rows</button></div></form></section>
+<section id="handoff" class="step" hidden><h2 tabindex="-1">Assessment and handoff</h2><p id="summary" class="result-lead"></p><div id="feedback"></div>
+<details id="response-detail"><summary>Your submitted reasoning</summary><p id="your-reason"></p><p id="your-limit"></p></details><p class="boundary">The comparison checks the finding, citations and named decision owner. An assessor still needs to read your reasoning and scope. The exercise issues no release decision.</p>
+<div class="actions"><button id="export" class="primary">Download the review record</button><button id="retry" class="quiet">Reconsider this case</button></div><p id="export-status" role="status"></p></section>
+</div></div></section>
+</main>
+<footer id="sources"><div class="wrap"><details><summary>About this demonstration and its sources</summary><p>Adversarial Claim Review examines a specific claim against stated evidence and criteria. This practice desk uses three fictional West Hall packets from the published evaluation material. People or AI assistants can use the same source packets. The comparison here runs locally against their answer keys.</p><p>Switching packets or viewing feedback makes a later attempt informed practice. For a fresh evaluation, give the reviewer only the assigned packet and retain its response before opening the assessor material.</p><p><a href="https://github.com/KirtusJ/acr-protocol">ACR Protocol v1.0.0</a> · <a href="https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/">Reviewer and assessor materials</a> · <a href="https://kirtusj.github.io/scarlett/publications/acr/">Worked protocol overview</a></p></details><div class="foot"><span>ACR Protocol v1.0.0</span><span>© 2026 Scarlett. All rights reserved.</span></div></div></footer></body></html>

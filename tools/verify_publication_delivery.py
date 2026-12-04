@@ -363,6 +363,23 @@ def verify_printed_references(register):
     print(f"Verified every page in {len(entries)} printed references.", flush=True)
 
 
+def verify_review_desk():
+    """Confirm both public desks serve the deposited application and source packets."""
+    source = ROOT / "docs"
+    case_root = ROOT / "publications/acr/evaluation/west-hall"
+    for name in ("wh-01.txt", "wh-02.txt", "wh-03.txt"):
+        if (source / "packets" / name).read_bytes() != (case_root / name).read_bytes():
+            raise ValueError(f"Review desk packet differs from the source: {name}")
+    for asset in sorted(source.rglob("*")):
+        if asset.is_file() and not asset.name.startswith("."):
+            name = asset.relative_to(source).as_posix()
+            for base in (PORTAL + "/acr-protocol/", PORTAL + "/scarlett/review-desk/"):
+                with request(base + name) as response:
+                    if response.read() != asset.read_bytes():
+                        raise ValueError(f"Public review desk differs at {base}{name}")
+    print("Verified both public review desks and the three original practice packets.", flush=True)
+
+
 def main():
     report = json.loads((ROOT / "publications/verification.json").read_text(encoding="utf-8"))
     records = report["reading_copies"]
@@ -405,6 +422,7 @@ def main():
             print(f"Verified {path}", flush=True)
     print(f"Verified {len(records)} PDFs against the public register and both repository snapshots. Poppler read each published tag tree.")
 
+    verify_review_desk()
     verify_printed_references(register)
     verify_collections(report)
     checks = report["current_release_checks"]

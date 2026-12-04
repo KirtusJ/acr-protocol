@@ -10,7 +10,9 @@ The [Figure 6 case on the Scarlett website](https://kirtusj.github.io/scarlett/s
 
 A six-digit address on an overview page leads to its [printed-copy record](https://kirtusj.github.io/scarlett/p/), which identifies the cited PDF, its publication status and any notices. The section links on that record open the cited PDF at its printed page number. To identify a saved file by its contents, use the [PDF checker](https://kirtusj.github.io/scarlett/verify/).
 
-### Materials for an AI review exercise
+#The [ACR Review Desk](https://kirtusj.github.io/acr-protocol/) lets a reader examine the West Hall catalogue proof, cite the source rows and download a finding for the release editor. Three practice packets vary the photograph or the evidence available. The [standalone site files](docs/) include the original reviewer packets.
+
+## Materials for an AI review exercise
 
 Issue one [West Hall packet](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/) to the reviewer. Preserve the original response before opening the [assessor worksheet](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/worksheet.html). The worksheet checks the disposition and row citations. The assessor records judgments on reasoning, scope and release authority. The [completed example](https://kirtusj.github.io/scarlett/publications/acr/evaluation/west-hall/wh-03-worked-assessment.json) pairs three matching record checks with a missed authority criterion. The three reviewer packets and the assessor worksheet can be used offline.
 
