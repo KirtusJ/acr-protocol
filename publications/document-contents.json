@@ -1,0 +1,1972 @@
+{
+  "publications/scarlett/modules/science/overview/": [
+    {
+      "anchor": "from-a-research-question-to-a-reportable-observation",
+      "title": "From a research question to a reportable observation",
+      "page": 3
+    },
+    {
+      "anchor": "what-the-specialist-contributes-to-the-publication",
+      "title": "What the specialist contributes to the publication",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-an-editorial-note-for-the-two-sheets",
+      "title": "Appendix A. An editorial note for the two sheets",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 11
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Science method overview"
+    },
+    {
+      "anchor": "method-science-overview-2",
+      "title": "1. Begin with the scientific work",
+      "page": 5
+    },
+    {
+      "anchor": "method-science-overview-10",
+      "title": "2. Make the assignment small and answerable",
+      "page": 5
+    },
+    {
+      "anchor": "method-science-overview-16",
+      "title": "3. A check that answers the wrong question",
+      "page": 6
+    },
+    {
+      "anchor": "method-science-overview-28",
+      "title": "4. Choose the method for the question",
+      "page": 7
+    },
+    {
+      "anchor": "method-science-overview-36",
+      "title": "5. Preserve planning and exposure",
+      "page": 8
+    },
+    {
+      "anchor": "method-science-overview-44",
+      "title": "6. Check the decisive obligation",
+      "page": 8
+    },
+    {
+      "anchor": "method-science-overview-51",
+      "title": "7. Deliver a scientific finding",
+      "page": 9
+    },
+    {
+      "anchor": "method-science-overview-57",
+      "title": "8. Keep review proportionate",
+      "page": 9
+    },
+    {
+      "anchor": "method-science-overview-63",
+      "title": "9. Boundaries worth examining",
+      "page": 9
+    },
+    {
+      "anchor": "method-science-overview-67",
+      "title": "Appendix. Reader's glossary",
+      "page": 10
+    }
+  ],
+  "publications/scarlett/modules/science/specification/": [
+    {
+      "anchor": "the-observation-record-and-its-provenance",
+      "title": "The observation record and its provenance",
+      "page": 3
+    },
+    {
+      "anchor": "interpretation-and-independent-checks",
+      "title": "Interpretation and independent checks",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-acceptance-test-for-a-two-sheet-observation",
+      "title": "Appendix A. Acceptance test for a two-sheet observation",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 17
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Science method specification"
+    },
+    {
+      "anchor": "method-science-specification-3",
+      "title": "1. Scope and entry",
+      "page": 5
+    },
+    {
+      "anchor": "method-science-specification-14",
+      "title": "2. Scientific question and inherited meaning",
+      "page": 6
+    },
+    {
+      "anchor": "method-science-specification-21",
+      "title": "3. Accountability and research protections",
+      "page": 6
+    },
+    {
+      "anchor": "method-science-specification-27",
+      "title": "4. Methods, plans and exposure",
+      "page": 7
+    },
+    {
+      "anchor": "method-science-specification-40",
+      "title": "5. Scientific objections and decisive checks",
+      "page": 8
+    },
+    {
+      "anchor": "method-science-specification-61",
+      "title": "6. Inference and dispositions",
+      "page": 10
+    },
+    {
+      "anchor": "method-science-specification-69",
+      "title": "7. Simplified investigations and optional methods",
+      "page": 11
+    },
+    {
+      "anchor": "method-science-specification-80",
+      "title": "8. Records, sharing and scientific delivery",
+      "page": 12
+    },
+    {
+      "anchor": "method-science-specification-94",
+      "title": "9. Working methodology and proportionate use",
+      "page": 13
+    },
+    {
+      "anchor": "method-science-specification-99",
+      "title": "10. Instruments",
+      "page": 13
+    },
+    {
+      "anchor": "method-science-specification-102",
+      "title": "Appendix A. Scientific glossary",
+      "page": 13
+    },
+    {
+      "anchor": "method-science-specification-104",
+      "title": "Appendix B. Interpretation and cautions",
+      "page": 14
+    },
+    {
+      "anchor": "method-science-specification-107",
+      "title": "Appendix C. Sources",
+      "page": 15
+    }
+  ],
+  "publications/scarlett/modules/mathematics/overview/": [
+    {
+      "anchor": "a-counting-claim-from-two-catalogues",
+      "title": "A counting claim from two catalogues",
+      "page": 3
+    },
+    {
+      "anchor": "how-to-read-the-assumptions",
+      "title": "Assumptions governing the count",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-checking-the-proposed-index-entry",
+      "title": "Appendix A. Checking the proposed index entry",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 10
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Mathematics method overview"
+    },
+    {
+      "anchor": "method-mathematics-overview-2",
+      "title": "1. Begin with the mathematical work",
+      "page": 5
+    },
+    {
+      "anchor": "method-mathematics-overview-7",
+      "title": "2. Receive the packet and identify the assignment",
+      "page": 5
+    },
+    {
+      "anchor": "method-mathematics-overview-13",
+      "title": "3. Follow a conjecture through failure and repair",
+      "page": 6
+    },
+    {
+      "anchor": "method-mathematics-overview-24",
+      "title": "4. Preserve the question across people and tools",
+      "page": 7
+    },
+    {
+      "anchor": "method-mathematics-overview-36",
+      "title": "5. Choose the computational assurance the conclusion needs",
+      "page": 7
+    },
+    {
+      "anchor": "method-mathematics-overview-48",
+      "title": "6. Use formal proofs without losing their meaning",
+      "page": 8
+    },
+    {
+      "anchor": "method-mathematics-overview-54",
+      "title": "7. Finish, hand over and revise efficiently",
+      "page": 9
+    },
+    {
+      "anchor": "method-mathematics-overview-59",
+      "title": "8. Evaluate the intervention, including reasons to stop using it",
+      "page": 9
+    }
+  ],
+  "publications/scarlett/modules/mathematics/specification/": [
+    {
+      "anchor": "statement-domain-and-inference",
+      "title": "Statement, domain and inference",
+      "page": 3
+    },
+    {
+      "anchor": "boundary-cases-and-application",
+      "title": "Boundary cases and application",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-independent-reconstruction-of-a-finite-set-result",
+      "title": "Appendix A. Independent reconstruction of a finite-set result",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 12
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Mathematics method specification"
+    },
+    {
+      "anchor": "method-mathematics-specification-3",
+      "title": "1. Scope and economical adoption",
+      "page": 5
+    },
+    {
+      "anchor": "method-mathematics-specification-9",
+      "title": "2. Statement and mathematical basis",
+      "page": 5
+    },
+    {
+      "anchor": "method-mathematics-specification-15",
+      "title": "3. Exploration, construction and revision",
+      "page": 6
+    },
+    {
+      "anchor": "method-mathematics-specification-20",
+      "title": "4. Proof review and adverse cases",
+      "page": 6
+    },
+    {
+      "anchor": "method-mathematics-specification-25",
+      "title": "5. Formal proofs and trusted computation",
+      "page": 7
+    },
+    {
+      "anchor": "method-mathematics-specification-30",
+      "title": "6. Computation and numerical assurance",
+      "page": 7
+    },
+    {
+      "anchor": "method-mathematics-specification-36",
+      "title": "7. Findings, foundations and applications",
+      "page": 8
+    },
+    {
+      "anchor": "method-mathematics-specification-42",
+      "title": "8. Delivery, correction and reuse",
+      "page": 8
+    },
+    {
+      "anchor": "method-mathematics-specification-46",
+      "title": "9. Customization and evaluation",
+      "page": 9
+    },
+    {
+      "anchor": "method-mathematics-specification-49",
+      "title": "10. Instruments",
+      "page": 9
+    },
+    {
+      "anchor": "method-mathematics-specification-52",
+      "title": "Appendix A. Working glossary",
+      "page": 9
+    },
+    {
+      "anchor": "method-mathematics-specification-54",
+      "title": "Appendix B. Cautions and reading discipline",
+      "page": 10
+    },
+    {
+      "anchor": "method-mathematics-specification-57",
+      "title": "Appendix C. Primary sources",
+      "page": 11
+    }
+  ],
+  "publications/scarlett/modules/engineering/overview/": [
+    {
+      "anchor": "a-proof-readers-question-about-a-printed-scale",
+      "title": "Print scaling and the acceptance interval",
+      "page": 3
+    },
+    {
+      "anchor": "preparing-the-handover",
+      "title": "Evidence accompanying the engineering finding",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-a-caption-that-identifies-the-tested-configurations",
+      "title": "Appendix A. A caption that identifies the tested configurations",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 14
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Engineering method overview"
+    },
+    {
+      "anchor": "method-engineering-overview-2",
+      "title": "1. What this module is for",
+      "page": 5
+    },
+    {
+      "anchor": "method-engineering-overview-10",
+      "title": "2. Start from an actual assignment",
+      "page": 6
+    },
+    {
+      "anchor": "method-engineering-overview-20",
+      "title": "3. Follow one review from question to finding",
+      "page": 6
+    },
+    {
+      "anchor": "method-engineering-overview-40",
+      "title": "4. Separate verification, validation, risk and action",
+      "page": 8
+    },
+    {
+      "anchor": "method-engineering-overview-50",
+      "title": "5. Examine harm, interfaces and change together",
+      "page": 9
+    },
+    {
+      "anchor": "method-engineering-overview-63",
+      "title": "6. Use the modules together without duplicating them",
+      "page": 10
+    },
+    {
+      "anchor": "method-engineering-overview-72",
+      "title": "7. Current pressures and where ACR should stop",
+      "page": 11
+    },
+    {
+      "anchor": "method-engineering-overview-78",
+      "title": "8. Evaluate the intervention and deliver clearly",
+      "page": 12
+    },
+    {
+      "anchor": "method-engineering-overview-84",
+      "title": "Appendix A. Reading and execution map",
+      "page": 12
+    },
+    {
+      "anchor": "method-engineering-overview-86",
+      "title": "Appendix B. Selected source routes",
+      "page": 12
+    }
+  ],
+  "publications/scarlett/modules/engineering/specification/": [
+    {
+      "anchor": "configuration-and-the-decision-rule",
+      "title": "Configuration and the decision rule",
+      "page": 3
+    },
+    {
+      "anchor": "verification-results-and-change-of-configuration",
+      "title": "Verification results and change of configuration",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-verification-record-for-a-reference-line",
+      "title": "Appendix A. Verification record for a reference line",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 14
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Engineering method specification"
+    },
+    {
+      "anchor": "method-engineering-specification-2",
+      "title": "1. Scope, entry and proportionate use",
+      "page": 5
+    },
+    {
+      "anchor": "method-engineering-specification-8",
+      "title": "2. The engineering decision and its basis",
+      "page": 5
+    },
+    {
+      "anchor": "method-engineering-specification-15",
+      "title": "3. Applicable obligations and accountable decisions",
+      "page": 6
+    },
+    {
+      "anchor": "method-engineering-specification-22",
+      "title": "4. Requirements, assumptions and interfaces",
+      "page": 7
+    },
+    {
+      "anchor": "method-engineering-specification-32",
+      "title": "5. Hazards, controls and human use",
+      "page": 8
+    },
+    {
+      "anchor": "method-engineering-specification-40",
+      "title": "6. Verification, validation and evidence quality",
+      "page": 8
+    },
+    {
+      "anchor": "method-engineering-specification-55",
+      "title": "7. Change, service and retirement",
+      "page": 10
+    },
+    {
+      "anchor": "method-engineering-specification-61",
+      "title": "8. Findings and engineering handover",
+      "page": 10
+    },
+    {
+      "anchor": "method-engineering-specification-67",
+      "title": "9. Customization and usefulness",
+      "page": 11
+    },
+    {
+      "anchor": "method-engineering-specification-70",
+      "title": "10. Instruments",
+      "page": 11
+    },
+    {
+      "anchor": "method-engineering-specification-73",
+      "title": "Appendix A. Working glossary",
+      "page": 11
+    },
+    {
+      "anchor": "method-engineering-specification-75",
+      "title": "Appendix B. Cautions and reading discipline",
+      "page": 12
+    },
+    {
+      "anchor": "method-engineering-specification-82",
+      "title": "Appendix C. Primary sources",
+      "page": 12
+    }
+  ],
+  "publications/scarlett/modules/statistics/overview/": [
+    {
+      "anchor": "two-rates-from-the-same-inspection-records",
+      "title": "Two rates from the same inspection records",
+      "page": 3
+    },
+    {
+      "anchor": "reporting-the-uncertainty-the-records-actually-contain",
+      "title": "Reporting the uncertainty the records actually contain",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-a-sentence-suitable-for-the-proceedings",
+      "title": "Appendix A. A sentence suitable for the proceedings",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 11
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Statistics method overview"
+    },
+    {
+      "anchor": "method-statistics-overview-2",
+      "title": "1. Begin with the statistical question",
+      "page": 5
+    },
+    {
+      "anchor": "method-statistics-overview-7",
+      "title": "2. Name the target before the method",
+      "page": 5
+    },
+    {
+      "anchor": "method-statistics-overview-12",
+      "title": "3. A worked example: rows that were not independent",
+      "page": 6
+    },
+    {
+      "anchor": "method-statistics-overview-19",
+      "title": "4. Read a guarantee for what it covers",
+      "page": 6
+    },
+    {
+      "anchor": "method-statistics-overview-24",
+      "title": "5. Zero failures is not zero risk",
+      "page": 7
+    },
+    {
+      "anchor": "method-statistics-overview-28",
+      "title": "6. Prediction, causes and decisions",
+      "page": 7
+    },
+    {
+      "anchor": "method-statistics-overview-32",
+      "title": "7. Record what was seen before the analysis was chosen",
+      "page": 8
+    },
+    {
+      "anchor": "method-statistics-overview-35",
+      "title": "8. Check, state the finding, and correct",
+      "page": 8
+    },
+    {
+      "anchor": "method-statistics-overview-42",
+      "title": "9. Work with the other modules",
+      "page": 8
+    },
+    {
+      "anchor": "method-statistics-overview-46",
+      "title": "10. Keep it proportionate, and test the module itself",
+      "page": 9
+    },
+    {
+      "anchor": "method-statistics-overview-49",
+      "title": "Appendix A. Reader's glossary",
+      "page": 9
+    },
+    {
+      "anchor": "method-statistics-overview-51",
+      "title": "Appendix B. Where to look",
+      "page": 9
+    },
+    {
+      "anchor": "method-statistics-overview-53",
+      "title": "Appendix C. Reading for the examples",
+      "page": 10
+    }
+  ],
+  "publications/scarlett/modules/statistics/specification/": [
+    {
+      "anchor": "population-units-and-admissible-records",
+      "title": "Population, units and admissible records",
+      "page": 3
+    },
+    {
+      "anchor": "calculation-uncertainty-and-acceptance",
+      "title": "Calculation, uncertainty and acceptance",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-denominator-and-missing-outcome-checks",
+      "title": "Appendix A. Denominator and missing-outcome checks",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 14
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Statistics method specification"
+    },
+    {
+      "anchor": "method-statistics-specification-3",
+      "title": "1. Entry, applicability and proportionality",
+      "page": 5
+    },
+    {
+      "anchor": "method-statistics-specification-8",
+      "title": "2. Target, estimand and decision meaning",
+      "page": 5
+    },
+    {
+      "anchor": "method-statistics-specification-12",
+      "title": "3. Data-generating process, design and exposure",
+      "page": 6
+    },
+    {
+      "anchor": "method-statistics-specification-17",
+      "title": "4. Statistical models and estimation contracts",
+      "page": 6
+    },
+    {
+      "anchor": "method-statistics-specification-23",
+      "title": "5. Statistical inference, guarantees and scope",
+      "page": 7
+    },
+    {
+      "anchor": "method-statistics-specification-32",
+      "title": "6. Measurement, calibration and numerical assurance",
+      "page": 8
+    },
+    {
+      "anchor": "method-statistics-specification-36",
+      "title": "7. Prediction, causal claims and operational decisions",
+      "page": 8
+    },
+    {
+      "anchor": "method-statistics-specification-42",
+      "title": "8. Checking, disposition and correction",
+      "page": 9
+    },
+    {
+      "anchor": "method-statistics-specification-51",
+      "title": "9. Cross-module composition",
+      "page": 10
+    },
+    {
+      "anchor": "method-statistics-specification-59",
+      "title": "10. Proportionality and evaluation",
+      "page": 10
+    },
+    {
+      "anchor": "method-statistics-specification-65",
+      "title": "11. Instruments",
+      "page": 11
+    },
+    {
+      "anchor": "method-statistics-specification-68",
+      "title": "Appendix A. Interpretive safeguards (informative)",
+      "page": 11
+    },
+    {
+      "anchor": "method-statistics-specification-70",
+      "title": "Appendix B. External reference basis (informative; no automatic standard adoption)",
+      "page": 12
+    }
+  ],
+  "publications/scarlett/modules/quality-assurance/overview/": [
+    {
+      "anchor": "from-a-failed-inspection-to-a-checked-correction",
+      "title": "From a failed inspection to a checked correction",
+      "page": 3
+    },
+    {
+      "anchor": "reading-a-disposition-in-context",
+      "title": "Scope of the inspection disposition",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-reading-the-four-entries-in-order",
+      "title": "Appendix A. Evidence supporting closure of the exception",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 10
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Quality Assurance method overview"
+    },
+    {
+      "anchor": "method-quality-assurance-overview-2",
+      "title": "1. Begin with the assurance that was asked for",
+      "page": 5
+    },
+    {
+      "anchor": "method-quality-assurance-overview-8",
+      "title": "2. Write the acceptance contract",
+      "page": 5
+    },
+    {
+      "anchor": "method-quality-assurance-overview-12",
+      "title": "3. A worked example: a suite that passed",
+      "page": 6
+    },
+    {
+      "anchor": "method-quality-assurance-overview-21",
+      "title": "4. Make the evidence measure the claimed property",
+      "page": 6
+    },
+    {
+      "anchor": "method-quality-assurance-overview-27",
+      "title": "5. Competence, independence and bias",
+      "page": 7
+    },
+    {
+      "anchor": "method-quality-assurance-overview-31",
+      "title": "6. Verification, validation and the checker itself",
+      "page": 7
+    },
+    {
+      "anchor": "method-quality-assurance-overview-35",
+      "title": "7. Nonconformity, correction and learning",
+      "page": 8
+    },
+    {
+      "anchor": "method-quality-assurance-overview-38",
+      "title": "8. Change, delivery and release",
+      "page": 8
+    },
+    {
+      "anchor": "method-quality-assurance-overview-41",
+      "title": "9. Work with the other modules",
+      "page": 8
+    },
+    {
+      "anchor": "method-quality-assurance-overview-45",
+      "title": "10. Proportion, and evidence of the module's own worth",
+      "page": 9
+    },
+    {
+      "anchor": "method-quality-assurance-overview-48",
+      "title": "Appendix A. Reader's glossary",
+      "page": 9
+    },
+    {
+      "anchor": "method-quality-assurance-overview-50",
+      "title": "Appendix B. Where to look",
+      "page": 9
+    }
+  ],
+  "publications/scarlett/modules/quality-assurance/specification/": [
+    {
+      "anchor": "inspection-basis-and-exception-record",
+      "title": "Inspection basis and exception record",
+      "page": 3
+    },
+    {
+      "anchor": "evidence-of-correction-and-authority-to-close",
+      "title": "Evidence of correction and authority to close",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-acceptance-test-for-exception-e7",
+      "title": "Appendix A. Acceptance test for exception E7",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 13
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Quality Assurance method specification"
+    },
+    {
+      "anchor": "method-quality-assurance-specification-3",
+      "title": "1. Selection, entry and proportionality",
+      "page": 5
+    },
+    {
+      "anchor": "method-quality-assurance-specification-7",
+      "title": "2. Requirements, objectives and acceptance contract",
+      "page": 5
+    },
+    {
+      "anchor": "method-quality-assurance-specification-13",
+      "title": "3. Evidence, coverage and assurance argument",
+      "page": 6
+    },
+    {
+      "anchor": "method-quality-assurance-specification-21",
+      "title": "4. Competence, impartiality and independence",
+      "page": 7
+    },
+    {
+      "anchor": "method-quality-assurance-specification-26",
+      "title": "5. Verification, validation and fault-oriented checking",
+      "page": 7
+    },
+    {
+      "anchor": "method-quality-assurance-specification-31",
+      "title": "6. Nonconformance, correction and continuous learning",
+      "page": 8
+    },
+    {
+      "anchor": "method-quality-assurance-specification-35",
+      "title": "7. Change, delivery, effect and retirement",
+      "page": 8
+    },
+    {
+      "anchor": "method-quality-assurance-specification-39",
+      "title": "8. Cross-module composition and boundaries",
+      "page": 9
+    },
+    {
+      "anchor": "method-quality-assurance-specification-47",
+      "title": "9. Evidence of ACR QA's own worth",
+      "page": 9
+    },
+    {
+      "anchor": "method-quality-assurance-specification-53",
+      "title": "10. Instruments",
+      "page": 10
+    },
+    {
+      "anchor": "method-quality-assurance-specification-56",
+      "title": "Appendix A. Reader caution (informative)",
+      "page": 10
+    },
+    {
+      "anchor": "method-quality-assurance-specification-58",
+      "title": "Appendix B. External reference ledger (informative)",
+      "page": 11
+    }
+  ],
+  "publications/scarlett/modules/cryptography/overview/": [
+    {
+      "anchor": "following-a-saved-file-to-its-reference",
+      "title": "Following a saved file to its reference",
+      "page": 3
+    },
+    {
+      "anchor": "how-the-result-enters-an-editorial-record",
+      "title": "How the result enters an editorial record",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-reading-an-enclosure-comparison",
+      "title": "Appendix A. Reading an enclosure comparison",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 11
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Cryptography method overview"
+    },
+    {
+      "anchor": "method-cryptography-overview-2",
+      "title": "1. Start with a consequential question",
+      "page": 5
+    },
+    {
+      "anchor": "method-cryptography-overview-9",
+      "title": "2. Receive the module and begin without ceremony",
+      "page": 6
+    },
+    {
+      "anchor": "method-cryptography-overview-15",
+      "title": "3. Walk through one focused review",
+      "page": 6
+    },
+    {
+      "anchor": "method-cryptography-overview-28",
+      "title": "4. Keep the evidence layers connected",
+      "page": 7
+    },
+    {
+      "anchor": "method-cryptography-overview-34",
+      "title": "5. Construct, compare and revise",
+      "page": 8
+    },
+    {
+      "anchor": "method-cryptography-overview-40",
+      "title": "6. Review current migration decisions carefully",
+      "page": 9
+    },
+    {
+      "anchor": "method-cryptography-overview-45",
+      "title": "7. Use checks at their actual scope",
+      "page": 9
+    },
+    {
+      "anchor": "method-cryptography-overview-51",
+      "title": "8. Evaluate the module before expanding it",
+      "page": 10
+    }
+  ],
+  "publications/scarlett/modules/cryptography/specification/": [
+    {
+      "anchor": "identifying-the-object-and-the-expected-value",
+      "title": "Identifying the object and the expected value",
+      "page": 3
+    },
+    {
+      "anchor": "reporting-the-comparison-and-its-limits",
+      "title": "Reporting the comparison and its limits",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-acceptance-checks-with-an-exact-byte-fixture",
+      "title": "Appendix A. Verification of a three-byte enclosure",
+      "page": 4
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 14
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 5,
+      "page_heading": "ACR Cryptography method specification"
+    },
+    {
+      "anchor": "method-cryptography-specification-3",
+      "title": "1. Scope, adoption and economy",
+      "page": 5
+    },
+    {
+      "anchor": "method-cryptography-specification-8",
+      "title": "2. Claim, adversary and inherited basis",
+      "page": 5
+    },
+    {
+      "anchor": "method-cryptography-specification-15",
+      "title": "3. Analysis, proofs and composition",
+      "page": 6
+    },
+    {
+      "anchor": "method-cryptography-specification-28",
+      "title": "4. Implementation and execution evidence",
+      "page": 7
+    },
+    {
+      "anchor": "method-cryptography-specification-35",
+      "title": "5. Randomness, keys, state and identity",
+      "page": 8
+    },
+    {
+      "anchor": "method-cryptography-specification-42",
+      "title": "6. Deployment, standards and transition",
+      "page": 8
+    },
+    {
+      "anchor": "method-cryptography-specification-50",
+      "title": "7. Objections and authorized adverse testing",
+      "page": 9
+    },
+    {
+      "anchor": "method-cryptography-specification-56",
+      "title": "8. Findings, release and recheck",
+      "page": 10
+    },
+    {
+      "anchor": "method-cryptography-specification-61",
+      "title": "9. Customization and module evaluation",
+      "page": 10
+    },
+    {
+      "anchor": "method-cryptography-specification-65",
+      "title": "10. Instruments",
+      "page": 11
+    },
+    {
+      "anchor": "method-cryptography-specification-68",
+      "title": "Appendix A. Working glossary",
+      "page": 11
+    },
+    {
+      "anchor": "method-cryptography-specification-70",
+      "title": "Appendix B. Cautions and reading discipline",
+      "page": 11
+    },
+    {
+      "anchor": "method-cryptography-specification-73",
+      "title": "Appendix C. Primary sources",
+      "page": 12
+    }
+  ],
+  "publications/acr/": [
+    {
+      "anchor": "p1",
+      "title": "Adversarial Claim Review",
+      "page": 1
+    },
+    {
+      "anchor": "p3",
+      "title": "Authority and scope of the Figure 6 commission",
+      "page": 3
+    },
+    {
+      "anchor": "p4",
+      "title": "Placement and check registers for the catalogue",
+      "page": 4
+    },
+    {
+      "anchor": "p5",
+      "title": "Assessment of the submitted register claim",
+      "page": 5
+    },
+    {
+      "anchor": "p6",
+      "title": "Findings and decision authority",
+      "page": 6
+    },
+    {
+      "anchor": "p7",
+      "title": "Appendix A. Method authority and source references",
+      "page": 7
+    },
+    {
+      "anchor": "p8",
+      "title": "Appendix B. Assessment with an incomplete register",
+      "page": 8
+    },
+    {
+      "anchor": "p9",
+      "title": "Appendix C. Assessment and publication decision",
+      "page": 9
+    },
+    {
+      "anchor": "p10",
+      "title": "Appendix D. Testing an instrument claim at two cutoffs",
+      "page": 10
+    }
+  ],
+  "publications/acr/specification/": [
+    {
+      "anchor": "commission-and-authority",
+      "title": "Commission and authority",
+      "page": 3
+    },
+    {
+      "anchor": "procedure-and-evidence",
+      "title": "Procedure and evidence",
+      "page": 3
+    },
+    {
+      "anchor": "delegated-work-resources-and-closure",
+      "title": "Delegated work, resources and closure",
+      "page": 4
+    },
+    {
+      "anchor": "operational-controls-and-optional-features",
+      "title": "Operational controls and optional features",
+      "page": 4
+    },
+    {
+      "anchor": "appendix-acceptance-tests-for-review-implementations",
+      "title": "Appendix. Acceptance tests for review implementations",
+      "page": 5
+    }
+  ],
+  "publications/scarlett/personal/overview/": [
+    {
+      "anchor": "p3",
+      "title": "Authorship and attribution in Scarlett publications",
+      "page": 3
+    },
+    {
+      "anchor": "SC-14",
+      "title": "Identification of an image in two publication proofs",
+      "page": 4
+    },
+    {
+      "anchor": "p5",
+      "title": "Correction of the West Hall catalogue quotation",
+      "page": 5
+    },
+    {
+      "anchor": "p6",
+      "title": "Distribution and receipt of correction notice CN-14",
+      "page": 6
+    },
+    {
+      "anchor": "SC-15",
+      "title": "Review findings and the authority to release a publication",
+      "page": 7
+    },
+    {
+      "anchor": "p8",
+      "title": "Appendix A. Publication identity and source records",
+      "page": 8
+    },
+    {
+      "anchor": "p9",
+      "title": "Appendix B. Acknowledgement and action at the receiving desks",
+      "page": 9
+    },
+    {
+      "anchor": "p10",
+      "title": "Appendix C. Evidence from the print-room handover",
+      "page": 10
+    },
+    {
+      "anchor": "p11",
+      "title": "Appendix D. Editorial scope of the seven Scarlett modules",
+      "page": 11
+    },
+    {
+      "anchor": "p12",
+      "title": "Appendix E. Reporting a late instrument record",
+      "page": 12
+    },
+    {
+      "anchor": "p13",
+      "title": "Appendix F. The individual publication record",
+      "page": 13
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 35
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 14,
+      "page_heading": "ACR Core method overview"
+    },
+    {
+      "anchor": "method-core-overview-5",
+      "title": "1. Begin with the assignment",
+      "page": 14
+    },
+    {
+      "anchor": "method-core-overview-14",
+      "title": "2. Choose a proportionate review",
+      "page": 15
+    },
+    {
+      "anchor": "method-core-overview-24",
+      "title": "3. A compact review from start to finish",
+      "page": 16
+    },
+    {
+      "anchor": "method-core-overview-36",
+      "title": "4. Assign duties and preserve accountability",
+      "page": 17
+    },
+    {
+      "anchor": "method-core-overview-46",
+      "title": "5. Keep the gates ordered and the work moving",
+      "page": 18
+    },
+    {
+      "anchor": "method-core-overview-54",
+      "title": "6. Delegate actions without multiplying permission requests",
+      "page": 19
+    },
+    {
+      "anchor": "method-core-overview-68",
+      "title": "7. Carry the necessary context into each act",
+      "page": 20
+    },
+    {
+      "anchor": "method-core-overview-76",
+      "title": "8. Resume the assessment that exists",
+      "page": 21
+    },
+    {
+      "anchor": "method-core-overview-93",
+      "title": "9. Assess the support, including the objections",
+      "page": 22
+    },
+    {
+      "anchor": "method-core-overview-105",
+      "title": "10. Budget useful work and its ending",
+      "page": 24
+    },
+    {
+      "anchor": "method-core-overview-113",
+      "title": "11. Construct alternatives and use optional methods deliberately",
+      "page": 24
+    },
+    {
+      "anchor": "method-core-overview-127",
+      "title": "12. Deliver the exact result through an actual path",
+      "page": 25
+    },
+    {
+      "anchor": "method-core-overview-138",
+      "title": "13. Integrate, maintain and close proportionately",
+      "page": 26
+    },
+    {
+      "anchor": "method-core-overview-158",
+      "title": "14. Use ACR in any host",
+      "page": 29
+    },
+    {
+      "anchor": "method-core-overview-193",
+      "title": "Appendix A. Pocket glossary",
+      "page": 32
+    },
+    {
+      "anchor": "method-core-overview-195",
+      "title": "Appendix B. Reading results and boundaries",
+      "page": 33
+    },
+    {
+      "anchor": "method-core-overview-199",
+      "title": "Appendix C. Selected external reading",
+      "page": 33
+    }
+  ],
+  "publications/scarlett/personal/specification/": [
+    {
+      "anchor": "publication-identity-and-ownership",
+      "title": "Publication identity and ownership",
+      "page": 3
+    },
+    {
+      "anchor": "evidence-scope-and-correction",
+      "title": "Evidence, scope and correction",
+      "page": 3
+    },
+    {
+      "anchor": "interfaces-with-specialist-publications",
+      "title": "Interfaces with specialist publications",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-acceptance-record-for-a-publication-handover",
+      "title": "Appendix A. Acceptance record for a publication handover",
+      "page": 4
+    },
+    {
+      "anchor": "tier-acceptance",
+      "title": "Appendix B. The individual publication record",
+      "page": 5
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 44
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 6,
+      "page_heading": "ACR Core method specification"
+    },
+    {
+      "anchor": "method-core-specification-3",
+      "title": "1. Contract and minimum procedure",
+      "page": 6
+    },
+    {
+      "anchor": "method-core-specification-19",
+      "title": "2. Commission, Target and scope",
+      "page": 7
+    },
+    {
+      "anchor": "method-core-specification-48",
+      "title": "3. Participants, direction and permission",
+      "page": 10
+    },
+    {
+      "anchor": "method-core-specification-72",
+      "title": "4. Labels, interpretation and evidence",
+      "page": 12
+    },
+    {
+      "anchor": "method-core-specification-98",
+      "title": "5. Checking and dispositions",
+      "page": 15
+    },
+    {
+      "anchor": "method-core-specification-112",
+      "title": "6. Procedure, schedule and exposure",
+      "page": 16
+    },
+    {
+      "anchor": "method-core-specification-123",
+      "title": "7. State, Sessions and child Reviews",
+      "page": 17
+    },
+    {
+      "anchor": "method-core-specification-143",
+      "title": "8. Context, synchronization and inherited meaning",
+      "page": 19
+    },
+    {
+      "anchor": "method-core-specification-172",
+      "title": "9. Effort, scheduling and efficiency",
+      "page": 22
+    },
+    {
+      "anchor": "method-core-specification-183",
+      "title": "10. Optional methods, construction and trials",
+      "page": 23
+    },
+    {
+      "anchor": "method-core-specification-205",
+      "title": "11. Repository, delivery and protection",
+      "page": 24
+    },
+    {
+      "anchor": "method-core-specification-237",
+      "title": "12. Integration, release and continuous operation",
+      "page": 27
+    },
+    {
+      "anchor": "method-core-specification-256",
+      "title": "13. Observers and the Observer Channel",
+      "page": 28
+    },
+    {
+      "anchor": "method-core-specification-263",
+      "title": "14. Modules, evaluation and methodology",
+      "page": 29
+    },
+    {
+      "anchor": "method-core-specification-295",
+      "title": "15. Operating floor",
+      "page": 33
+    },
+    {
+      "anchor": "method-core-specification-332",
+      "title": "Appendix A. Glossary",
+      "page": 37
+    },
+    {
+      "anchor": "method-core-specification-334",
+      "title": "Appendix B. Cautions and interpretation limits",
+      "page": 38
+    },
+    {
+      "anchor": "method-core-specification-338",
+      "title": "Appendix C. Primary source register",
+      "page": 40
+    }
+  ],
+  "publications/scarlett/commercial/overview/": [
+    {
+      "anchor": "p3",
+      "title": "Authorship and attribution in Scarlett publications",
+      "page": 3
+    },
+    {
+      "anchor": "SC-14",
+      "title": "Identification of an image in two publication proofs",
+      "page": 4
+    },
+    {
+      "anchor": "p5",
+      "title": "Correction of the West Hall catalogue quotation",
+      "page": 5
+    },
+    {
+      "anchor": "p6",
+      "title": "Distribution and receipt of correction notice CN-14",
+      "page": 6
+    },
+    {
+      "anchor": "SC-15",
+      "title": "Review findings and the authority to release a publication",
+      "page": 7
+    },
+    {
+      "anchor": "p8",
+      "title": "Appendix A. Publication identity and source records",
+      "page": 8
+    },
+    {
+      "anchor": "p9",
+      "title": "Appendix B. Acknowledgement and action at the receiving desks",
+      "page": 9
+    },
+    {
+      "anchor": "p10",
+      "title": "Appendix C. Evidence from the print-room handover",
+      "page": 10
+    },
+    {
+      "anchor": "p11",
+      "title": "Appendix D. Editorial scope of the seven Scarlett modules",
+      "page": 11
+    },
+    {
+      "anchor": "p12",
+      "title": "Appendix E. Reporting a late instrument record",
+      "page": 12
+    },
+    {
+      "anchor": "p13",
+      "title": "Appendix F. Client delivery and the scope of acceptance",
+      "page": 13
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 35
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 14,
+      "page_heading": "ACR Core method overview"
+    },
+    {
+      "anchor": "method-core-overview-5",
+      "title": "1. Begin with the assignment",
+      "page": 14
+    },
+    {
+      "anchor": "method-core-overview-14",
+      "title": "2. Choose a proportionate review",
+      "page": 15
+    },
+    {
+      "anchor": "method-core-overview-24",
+      "title": "3. A compact review from start to finish",
+      "page": 16
+    },
+    {
+      "anchor": "method-core-overview-36",
+      "title": "4. Assign duties and preserve accountability",
+      "page": 17
+    },
+    {
+      "anchor": "method-core-overview-46",
+      "title": "5. Keep the gates ordered and the work moving",
+      "page": 18
+    },
+    {
+      "anchor": "method-core-overview-54",
+      "title": "6. Delegate actions without multiplying permission requests",
+      "page": 19
+    },
+    {
+      "anchor": "method-core-overview-68",
+      "title": "7. Carry the necessary context into each act",
+      "page": 20
+    },
+    {
+      "anchor": "method-core-overview-76",
+      "title": "8. Resume the assessment that exists",
+      "page": 21
+    },
+    {
+      "anchor": "method-core-overview-93",
+      "title": "9. Assess the support, including the objections",
+      "page": 22
+    },
+    {
+      "anchor": "method-core-overview-105",
+      "title": "10. Budget useful work and its ending",
+      "page": 24
+    },
+    {
+      "anchor": "method-core-overview-113",
+      "title": "11. Construct alternatives and use optional methods deliberately",
+      "page": 24
+    },
+    {
+      "anchor": "method-core-overview-127",
+      "title": "12. Deliver the exact result through an actual path",
+      "page": 25
+    },
+    {
+      "anchor": "method-core-overview-138",
+      "title": "13. Integrate, maintain and close proportionately",
+      "page": 26
+    },
+    {
+      "anchor": "method-core-overview-158",
+      "title": "14. Use ACR in any host",
+      "page": 29
+    },
+    {
+      "anchor": "method-core-overview-193",
+      "title": "Appendix A. Pocket glossary",
+      "page": 32
+    },
+    {
+      "anchor": "method-core-overview-195",
+      "title": "Appendix B. Reading results and boundaries",
+      "page": 33
+    },
+    {
+      "anchor": "method-core-overview-199",
+      "title": "Appendix C. Selected external reading",
+      "page": 33
+    }
+  ],
+  "publications/scarlett/commercial/specification/": [
+    {
+      "anchor": "publication-identity-and-ownership",
+      "title": "Publication identity and ownership",
+      "page": 3
+    },
+    {
+      "anchor": "evidence-scope-and-correction",
+      "title": "Evidence, scope and correction",
+      "page": 3
+    },
+    {
+      "anchor": "interfaces-with-specialist-publications",
+      "title": "Interfaces with specialist publications",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-acceptance-record-for-a-publication-handover",
+      "title": "Appendix A. Acceptance record for a publication handover",
+      "page": 4
+    },
+    {
+      "anchor": "tier-acceptance",
+      "title": "Appendix B. Client delivery and the scope of acceptance",
+      "page": 5
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 44
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 6,
+      "page_heading": "ACR Core method specification"
+    },
+    {
+      "anchor": "method-core-specification-3",
+      "title": "1. Contract and minimum procedure",
+      "page": 6
+    },
+    {
+      "anchor": "method-core-specification-19",
+      "title": "2. Commission, Target and scope",
+      "page": 7
+    },
+    {
+      "anchor": "method-core-specification-48",
+      "title": "3. Participants, direction and permission",
+      "page": 10
+    },
+    {
+      "anchor": "method-core-specification-72",
+      "title": "4. Labels, interpretation and evidence",
+      "page": 12
+    },
+    {
+      "anchor": "method-core-specification-98",
+      "title": "5. Checking and dispositions",
+      "page": 15
+    },
+    {
+      "anchor": "method-core-specification-112",
+      "title": "6. Procedure, schedule and exposure",
+      "page": 16
+    },
+    {
+      "anchor": "method-core-specification-123",
+      "title": "7. State, Sessions and child Reviews",
+      "page": 17
+    },
+    {
+      "anchor": "method-core-specification-143",
+      "title": "8. Context, synchronization and inherited meaning",
+      "page": 19
+    },
+    {
+      "anchor": "method-core-specification-172",
+      "title": "9. Effort, scheduling and efficiency",
+      "page": 22
+    },
+    {
+      "anchor": "method-core-specification-183",
+      "title": "10. Optional methods, construction and trials",
+      "page": 23
+    },
+    {
+      "anchor": "method-core-specification-205",
+      "title": "11. Repository, delivery and protection",
+      "page": 24
+    },
+    {
+      "anchor": "method-core-specification-237",
+      "title": "12. Integration, release and continuous operation",
+      "page": 27
+    },
+    {
+      "anchor": "method-core-specification-256",
+      "title": "13. Observers and the Observer Channel",
+      "page": 28
+    },
+    {
+      "anchor": "method-core-specification-263",
+      "title": "14. Modules, evaluation and methodology",
+      "page": 29
+    },
+    {
+      "anchor": "method-core-specification-295",
+      "title": "15. Operating floor",
+      "page": 33
+    },
+    {
+      "anchor": "method-core-specification-332",
+      "title": "Appendix A. Glossary",
+      "page": 37
+    },
+    {
+      "anchor": "method-core-specification-334",
+      "title": "Appendix B. Cautions and interpretation limits",
+      "page": 38
+    },
+    {
+      "anchor": "method-core-specification-338",
+      "title": "Appendix C. Primary source register",
+      "page": 40
+    }
+  ],
+  "publications/scarlett/enterprise/overview/": [
+    {
+      "anchor": "p3",
+      "title": "Authorship and attribution in Scarlett publications",
+      "page": 3
+    },
+    {
+      "anchor": "SC-14",
+      "title": "Identification of an image in two publication proofs",
+      "page": 4
+    },
+    {
+      "anchor": "p5",
+      "title": "Correction of the West Hall catalogue quotation",
+      "page": 5
+    },
+    {
+      "anchor": "p6",
+      "title": "Distribution and receipt of correction notice CN-14",
+      "page": 6
+    },
+    {
+      "anchor": "SC-15",
+      "title": "Review findings and the authority to release a publication",
+      "page": 7
+    },
+    {
+      "anchor": "p8",
+      "title": "Appendix A. Publication identity and source records",
+      "page": 8
+    },
+    {
+      "anchor": "p9",
+      "title": "Appendix B. Acknowledgement and action at the receiving desks",
+      "page": 9
+    },
+    {
+      "anchor": "p10",
+      "title": "Appendix C. Evidence from the print-room handover",
+      "page": 10
+    },
+    {
+      "anchor": "p11",
+      "title": "Appendix D. Editorial scope of the seven Scarlett modules",
+      "page": 11
+    },
+    {
+      "anchor": "p12",
+      "title": "Appendix E. Reporting a late instrument record",
+      "page": 12
+    },
+    {
+      "anchor": "p13",
+      "title": "Appendix F. Organizational distribution and decision authority",
+      "page": 13
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 35
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 14,
+      "page_heading": "ACR Core method overview"
+    },
+    {
+      "anchor": "method-core-overview-5",
+      "title": "1. Begin with the assignment",
+      "page": 14
+    },
+    {
+      "anchor": "method-core-overview-14",
+      "title": "2. Choose a proportionate review",
+      "page": 15
+    },
+    {
+      "anchor": "method-core-overview-24",
+      "title": "3. A compact review from start to finish",
+      "page": 16
+    },
+    {
+      "anchor": "method-core-overview-36",
+      "title": "4. Assign duties and preserve accountability",
+      "page": 17
+    },
+    {
+      "anchor": "method-core-overview-46",
+      "title": "5. Keep the gates ordered and the work moving",
+      "page": 18
+    },
+    {
+      "anchor": "method-core-overview-54",
+      "title": "6. Delegate actions without multiplying permission requests",
+      "page": 19
+    },
+    {
+      "anchor": "method-core-overview-68",
+      "title": "7. Carry the necessary context into each act",
+      "page": 20
+    },
+    {
+      "anchor": "method-core-overview-76",
+      "title": "8. Resume the assessment that exists",
+      "page": 21
+    },
+    {
+      "anchor": "method-core-overview-93",
+      "title": "9. Assess the support, including the objections",
+      "page": 22
+    },
+    {
+      "anchor": "method-core-overview-105",
+      "title": "10. Budget useful work and its ending",
+      "page": 24
+    },
+    {
+      "anchor": "method-core-overview-113",
+      "title": "11. Construct alternatives and use optional methods deliberately",
+      "page": 24
+    },
+    {
+      "anchor": "method-core-overview-127",
+      "title": "12. Deliver the exact result through an actual path",
+      "page": 25
+    },
+    {
+      "anchor": "method-core-overview-138",
+      "title": "13. Integrate, maintain and close proportionately",
+      "page": 26
+    },
+    {
+      "anchor": "method-core-overview-158",
+      "title": "14. Use ACR in any host",
+      "page": 29
+    },
+    {
+      "anchor": "method-core-overview-193",
+      "title": "Appendix A. Pocket glossary",
+      "page": 32
+    },
+    {
+      "anchor": "method-core-overview-195",
+      "title": "Appendix B. Reading results and boundaries",
+      "page": 33
+    },
+    {
+      "anchor": "method-core-overview-199",
+      "title": "Appendix C. Selected external reading",
+      "page": 33
+    }
+  ],
+  "publications/scarlett/enterprise/specification/": [
+    {
+      "anchor": "publication-identity-and-ownership",
+      "title": "Publication identity and ownership",
+      "page": 3
+    },
+    {
+      "anchor": "evidence-scope-and-correction",
+      "title": "Evidence, scope and correction",
+      "page": 3
+    },
+    {
+      "anchor": "interfaces-with-specialist-publications",
+      "title": "Interfaces with specialist publications",
+      "page": 3
+    },
+    {
+      "anchor": "appendix-a-acceptance-record-for-a-publication-handover",
+      "title": "Appendix A. Acceptance record for a publication handover",
+      "page": 4
+    },
+    {
+      "anchor": "tier-acceptance",
+      "title": "Appendix B. Organizational distribution and decision authority",
+      "page": 5
+    },
+    {
+      "anchor": "source-record",
+      "title": "Source record and scope of use",
+      "page": 44
+    },
+    {
+      "anchor": "method-text",
+      "title": "Method scope and status",
+      "page": 6,
+      "page_heading": "ACR Core method specification"
+    },
+    {
+      "anchor": "method-core-specification-3",
+      "title": "1. Contract and minimum procedure",
+      "page": 6
+    },
+    {
+      "anchor": "method-core-specification-19",
+      "title": "2. Commission, Target and scope",
+      "page": 7
+    },
+    {
+      "anchor": "method-core-specification-48",
+      "title": "3. Participants, direction and permission",
+      "page": 10
+    },
+    {
+      "anchor": "method-core-specification-72",
+      "title": "4. Labels, interpretation and evidence",
+      "page": 12
+    },
+    {
+      "anchor": "method-core-specification-98",
+      "title": "5. Checking and dispositions",
+      "page": 15
+    },
+    {
+      "anchor": "method-core-specification-112",
+      "title": "6. Procedure, schedule and exposure",
+      "page": 16
+    },
+    {
+      "anchor": "method-core-specification-123",
+      "title": "7. State, Sessions and child Reviews",
+      "page": 17
+    },
+    {
+      "anchor": "method-core-specification-143",
+      "title": "8. Context, synchronization and inherited meaning",
+      "page": 19
+    },
+    {
+      "anchor": "method-core-specification-172",
+      "title": "9. Effort, scheduling and efficiency",
+      "page": 22
+    },
+    {
+      "anchor": "method-core-specification-183",
+      "title": "10. Optional methods, construction and trials",
+      "page": 23
+    },
+    {
+      "anchor": "method-core-specification-205",
+      "title": "11. Repository, delivery and protection",
+      "page": 24
+    },
+    {
+      "anchor": "method-core-specification-237",
+      "title": "12. Integration, release and continuous operation",
+      "page": 27
+    },
+    {
+      "anchor": "method-core-specification-256",
+      "title": "13. Observers and the Observer Channel",
+      "page": 28
+    },
+    {
+      "anchor": "method-core-specification-263",
+      "title": "14. Modules, evaluation and methodology",
+      "page": 29
+    },
+    {
+      "anchor": "method-core-specification-295",
+      "title": "15. Operating floor",
+      "page": 33
+    },
+    {
+      "anchor": "method-core-specification-332",
+      "title": "Appendix A. Glossary",
+      "page": 37
+    },
+    {
+      "anchor": "method-core-specification-334",
+      "title": "Appendix B. Cautions and interpretation limits",
+      "page": 38
+    },
+    {
+      "anchor": "method-core-specification-338",
+      "title": "Appendix C. Primary source register",
+      "page": 40
+    }
+  ],
+  "publications/scarlett/brand/": [
+    {
+      "anchor": "identity",
+      "title": "Scarlett’s organization, products and publications",
+      "page": 3
+    },
+    {
+      "anchor": "roster",
+      "title": "Officers and member portraits",
+      "page": 4
+    },
+    {
+      "anchor": "officers-print",
+      "title": "The joint portrait in print",
+      "page": 5
+    },
+    {
+      "anchor": "module-identity",
+      "title": "Module identity and audience identification",
+      "page": 6
+    },
+    {
+      "anchor": "reproduction",
+      "title": "Appendix. Reproduction and asset references",
+      "page": 7
+    }
+  ]
+}

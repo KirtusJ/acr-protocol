@@ -17,5 +17,9 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y poppler-utils
           fi
+      - name: Install the publication verification libraries
+        run: |
+          python3 -m venv "$RUNNER_TEMP/pdf-verification"
+          "$RUNNER_TEMP/pdf-verification/bin/python" -m pip install --only-binary=:all: pypdf==6.21.4 pypdfium2==5.13.0
       - name: Compare the portal with both publication repositories
-        run: python3 tools/verify_publication_delivery.py
+        run: '"$RUNNER_TEMP/pdf-verification/bin/python" tools/verify_publication_delivery.py'

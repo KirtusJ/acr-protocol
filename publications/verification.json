@@ -1,7 +1,7 @@
 {
-  "scope": "Overview introductions, table-of-contents destinations and static publication status for current and archived printed records. Physical reproduction remains unverified.",
+  "scope": "Printed contents, tagged link annotations and section destinations across the full publication library. Stable page links on current and archived overview records.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T01:35:23.833290+00:00",
+  "checked_utc": "2026-12-04T01:46:22.991896+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -631,77 +631,9 @@
       "repeated_bookmark_labels": 262,
       "scope": "Counts cover registered PDFs and the indexed notice types. A file can be associated with more than one notice."
     },
-    "updated_pdfs": [
-      {
-        "path": "publications/acr/red-and-white.pdf",
-        "pages": 10,
-        "bookmarks": 33,
-        "changed_pages": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "path": "publications/acr/bas-relief.pdf",
-        "pages": 10,
-        "bookmarks": 33,
-        "changed_pages": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "path": "publications/scarlett/brand/colour.pdf",
-        "pages": 7,
-        "bookmarks": 8,
-        "changed_pages": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
-        ]
-      },
-      {
-        "path": "publications/scarlett/brand/bas-relief.pdf",
-        "pages": 7,
-        "bookmarks": 8,
-        "changed_pages": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
-        ]
-      }
-    ],
-    "other_current_pdfs_preserved_by_digest": 38,
-    "prior_overview_records": [
-      "records/deposit/06b7b9d68d36a7d54c37637acb37211058bdd9681139856ecb8a99cbc195a15d/",
-      "records/deposit/4ef069fae5d5282446c8972ec56ca48d6acac456266cbb2db28647bf1de04782/",
-      "records/deposit/ff23f6402dc827a71866478d2521fd1aafd1077bf68d5dd14b050da4c47649a2/",
-      "records/deposit/3a810ea4835357cef5aa76df4710c66d7a58e1fdef728a5d08385d67dc971ee0/"
-    ],
+    "updated_pdfs": [],
+    "other_current_pdfs_preserved_by_digest": 42,
+    "prior_overview_records": [],
     "website": {
       "address": "https://kirtusj.github.io/scarlett/scarlett/",
       "website_pages": 6,
@@ -1023,7 +955,7 @@
         }
       }
     },
-    "prior_pdfs_deposited": 4,
+    "prior_pdfs_deposited": 0,
     "additional_download_aliases": [],
     "ai_publication_coverage": {
       "active_publications": [
@@ -1134,12 +1066,7 @@
         "javascript_disabled": true
       }
     },
-    "prior_publication_records": [
-      "/scarlett/records/deposit/06b7b9d68d36a7d54c37637acb37211058bdd9681139856ecb8a99cbc195a15d/",
-      "/scarlett/records/deposit/4ef069fae5d5282446c8972ec56ca48d6acac456266cbb2db28647bf1de04782/",
-      "/scarlett/records/deposit/ff23f6402dc827a71866478d2521fd1aafd1077bf68d5dd14b050da4c47649a2/",
-      "/scarlett/records/deposit/3a810ea4835357cef5aa76df4710c66d7a58e1fdef728a5d08385d67dc971ee0/"
-    ],
+    "prior_publication_records": [],
     "west_hall_exercise": {
       "downloads": [
         {
@@ -1744,6 +1671,26 @@
       "wrong_record_controls_rejected": 4,
       "prior_files_preserved": 4,
       "notice_example": "A separate archived register entry with multiple notices exercised the notice-list check."
+    },
+    "library_contents": {
+      "pdfs": 42,
+      "pages": 820,
+      "entries": 764,
+      "printed_records": 8,
+      "fixed_copy_section_links": 56,
+      "method_introduction_labels": 36,
+      "negative_controls_rejected": 5,
+      "local_record_browser_tasks": {
+        "printed_records": 8,
+        "links": 56,
+        "widths": [
+          320,
+          1280
+        ],
+        "keyboard_order": true,
+        "scripts_enabled": false
+      },
+      "wrong_file_links_rejected": 8
     }
   }
 }

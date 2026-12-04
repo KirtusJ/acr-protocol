@@ -8,7 +8,7 @@ The [placement map](publications/acr/evidence/pm-2-placements.csv) and [check re
 
 The [Figure 6 case on the Scarlett website](https://kirtusj.github.io/scarlett/scarlett/claim-review/) follows a catalogue claim from the register entry to the editor responsible for release. The [Scarlett module catalogue](https://kirtusj.github.io/scarlett/scarlett/technology/) identifies the discipline-specific methods available to a commission.
 
-A six-digit address on an overview page leads to its [printed-copy record](https://kirtusj.github.io/scarlett/p/), which identifies the cited PDF, its publication status and any notices. To identify a saved file by its contents, use the [PDF checker](https://kirtusj.github.io/scarlett/verify/).
+A six-digit address on an overview page leads to its [printed-copy record](https://kirtusj.github.io/scarlett/p/), which identifies the cited PDF, its publication status and any notices. The section links on that record open the cited PDF at its printed page number. To identify a saved file by its contents, use the [PDF checker](https://kirtusj.github.io/scarlett/verify/).
 
 ### Materials for an AI review exercise
 

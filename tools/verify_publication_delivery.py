@@ -11,6 +11,8 @@ import re
 import subprocess
 from urllib.request import Request, urlopen
 
+from pdf_contents import check_pdf_contents
+
 ROOT = Path(__file__).resolve().parents[1]
 PORTAL = "https://kirtusj.github.io"
 REPOS = ("scarlett", "acr-protocol")
@@ -18,7 +20,7 @@ REPOS = ("scarlett", "acr-protocol")
 def request(url):
     return urlopen(Request(url, headers={"User-Agent": "ACR-publication-verifier", "Accept-Encoding": "identity"}), timeout=90)
 
-def remote_digest(url, inspect_tags=False):
+def remote_digest(url, inspect_tags=False, contents=None):
     result = sha256()
     structure = bytearray()
     with request(url) as response:
@@ -44,6 +46,8 @@ def remote_digest(url, inspect_tags=False):
                          if line.split()[:2] == ["1", "Annotation"]]
         if cover_targets.count(expected) != 1:
             raise ValueError(f"Expected one cover link to {expected} in {url}")
+    if contents is not None:
+        check_pdf_contents(bytes(structure), contents)
     return result.hexdigest()
 
 def verify_case_material(records, expected_paths):
@@ -289,6 +293,43 @@ def check_printed_status(markup, row, notices):
         raise ValueError(f"Printed status or notices differ for {row['sha256']}")
 
 
+class PrintedSections(HTMLParser):
+    """Collect the named section links shown beside a particular deposited PDF."""
+    def __init__(self, pdf):
+        super().__init__()
+        self.pdf = pdf
+        self.depth = 0
+        self.sections = 0
+        self.anchor = None
+        self.words = []
+        self.entries = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "section" and (self.depth or attrs.get("id") == "sections"):
+            if not self.depth:
+                self.sections += 1
+            self.depth += 1
+        if self.depth and tag == "a":
+            self.anchor = attrs
+            self.words = []
+
+    def handle_data(self, text):
+        if self.anchor is not None:
+            self.words.append(text)
+
+    def handle_endtag(self, tag):
+        if tag == "section" and self.depth:
+            self.depth -= 1
+        if tag == "a" and self.anchor is not None:
+            label, separator, number = "".join(self.words).rpartition(" · Page ")
+            if (not separator or not re.fullmatch(r"[1-9][0-9]*", number)
+                    or self.anchor.get("href") != f"{self.pdf}#page={number}"):
+                raise ValueError(f"Section link differs from the deposited PDF or labelled page: {label}")
+            self.entries.append({"title": label, "page": int(number), "anchor": self.anchor["data-destination"]})
+            self.anchor = None
+
+
 def verify_printed_references(register):
     entries = json.loads((ROOT / "publications/printed-references.json").read_text(encoding="utf-8"))
     with request(PORTAL + "/scarlett/p/index.json") as response:
@@ -301,13 +342,20 @@ def verify_printed_references(register):
             raise ValueError(f"Invalid printed reference {code}")
         digest = entry["sha256"]
         with request("https://" + address) as response:
-            check_printed_status(response.read().decode("utf-8"), registered[digest],
+            markup = response.read().decode("utf-8")
+            check_printed_status(markup, registered[digest],
                                  register["noticeIndex"]["byDigest"][digest])
         with request(PORTAL + entry["pdf"]) as response:
             data = response.read()
         digest = sha256(data).hexdigest()
         if digest != entry["sha256"] or digest not in registered:
             raise ValueError(f"Unregistered file at printed reference {code}")
+        sections = PrintedSections(entry["pdf"])
+        sections.feed(markup)
+        sections.close()
+        if sections.sections != 1:
+            raise ValueError(f"Expected one section directory for {code}")
+        check_pdf_contents(data, sections.entries)
         result = subprocess.run(["pdftotext", "-", "-"], input=data, capture_output=True, check=True)
         pages = result.stdout.decode("utf-8").rstrip("\r\n\f").split("\f")
         if len(pages) != entry["pages"] or any(address not in "".join(page.split()) for page in pages):
@@ -318,6 +366,13 @@ def verify_printed_references(register):
 def main():
     report = json.loads((ROOT / "publications/verification.json").read_text(encoding="utf-8"))
     records = report["reading_copies"]
+    contents = json.loads((ROOT / "publications/document-contents.json").read_text(encoding="utf-8"))
+    with request(PORTAL + "/scarlett/publications/document-contents.json") as response:
+        if json.load(response) != contents:
+            raise ValueError("Published contents inventory differs from the deposited catalogue.")
+    directories = {r["path"].removeprefix("/scarlett/").rsplit("/", 1)[0] + "/" for r in records}
+    if set(contents) != directories:
+        raise ValueError("Contents inventory and current publication directories differ.")
     refs = {}
     for repo in REPOS:
         address = f"https://github.com/KirtusJ/{repo}.git"
@@ -338,7 +393,10 @@ def main():
         relative = path.removeprefix("/scarlett/")
         repo = "acr-protocol" if relative.startswith("publications/acr/") else "scarlett"
         raw = f"https://raw.githubusercontent.com/KirtusJ/{repo}/{refs[repo]}/{relative}"
-        if remote_digest(raw) != row["sha256"] or remote_digest(PORTAL + path, inspect_tags=True) != row["sha256"]:
+        directory = relative.rsplit("/", 1)[0] + "/"
+        repository_hash = remote_digest(raw)
+        portal_hash = remote_digest(PORTAL + path, inspect_tags=True, contents=contents[directory])
+        if repository_hash != row["sha256"] or portal_hash != row["sha256"]:
             raise ValueError(f"Repository or portal bytes differ for {path}")
         return path
 
