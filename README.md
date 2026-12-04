@@ -38,7 +38,7 @@ A permanent record identifies the deposited PDF and lists notices that apply to 
 
 Use a printed section reference to recover its passage, or identify a complete saved PDF by its contents. Publication notices describe the affected material and the scope of a correction. [Printed reference index](https://kirtusj.github.io/scarlett/publications/documents/requirements/) · [Identify a saved PDF](https://kirtusj.github.io/scarlett/verify/) · [Publication notices](https://kirtusj.github.io/scarlett/corrections/) · [Design system](https://kirtusj.github.io/scarlett/design-system/)
 
-The ACR printed references can be recovered from a loose sheet or from the index included in either complete PDF collection. Each collection includes a local file checker and a SHA-256 inventory. If a citation supplies only a checksum, [look up the recorded digest](https://kirtusj.github.io/scarlett/verify/#citation) to find the publication and its notices. [Find a printed passage](https://kirtusj.github.io/scarlett/design-system/section-finder/) · [Download the indexed collections](https://kirtusj.github.io/scarlett/publications/documents/#collections)
+The ACR printed references can be recovered from a loose sheet or from the index included in either complete PDF collection. Each collection includes a local file checker and a SHA-256 inventory. If a citation supplies only a checksum, [look up the recorded digest](https://kirtusj.github.io/scarlett/verify/#citation) to find the publication and its notices. [Find a printed section or exhibit row](https://kirtusj.github.io/scarlett/design-system/section-finder/) · [Download the indexed collections](https://kirtusj.github.io/scarlett/publications/documents/#collections)
 
 ## Repository copies and evaluation evidence
 

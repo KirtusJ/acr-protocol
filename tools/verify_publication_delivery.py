@@ -1,6 +1,7 @@
 """Compare the public PDF library with its register and both source repositories."""
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 from tempfile import TemporaryFile
@@ -49,6 +50,32 @@ def verify_case_material(records, expected_paths):
         print(f"Verified case material {relative}", flush=True)
 
 
+class PageLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.destinations = []
+
+    def handle_starttag(self, tag, attributes):
+        if tag == "a":
+            href = dict(attributes).get("href") or ""
+            if "#page=" in href:
+                self.destinations.append(href)
+
+
+def verify_directory(archive, entry, pages):
+    directory = PageLinks()
+    directory.feed(archive.read(entry["offline_index"]).decode("utf-8"))
+    directory.close()
+    found = set()
+    for destination in directory.destinations:
+        name, _, page = destination.partition("#page=")
+        if name not in pages or not page.isascii() or not page.isdigit() or not 1 <= int(page) <= pages[name]:
+            raise ValueError(f"Invalid offline PDF page destination {destination!r}")
+        found.add(name)
+    if found != set(pages) or len(directory.destinations) != entry["reference_links"]:
+        raise ValueError("The offline directory and published collection inventory differ.")
+
+
 def verify_collections(report):
     for treatment, entry in report["document_library"]["complete_collections"].items():
         url = entry["url"]
@@ -68,6 +95,8 @@ def verify_collections(report):
                 if checksum.read() != f"{fingerprint.hexdigest()}  {name}\n".encode():
                     raise ValueError(f"ZIP checksum differs for {name}")
             with ZipFile(local) as archive:
+                pages = {row["name"]: row["pages"] for row in report["reading_copies"] if row["name"] in expected}
+                verify_directory(archive, entry, pages)
                 members = archive.namelist()
                 if set(members) != set(expected) | {"SHA256SUMS", entry["offline_index"]} or len(members) != len(expected) + 2:
                     raise ValueError(f"Unexpected collection members in {name}")
