@@ -11,6 +11,7 @@ import re
 import subprocess
 from urllib.request import Request, urlopen
 
+from verify_reading_copies import verify_readers
 from pdf_contents import check_pdf_contents
 from verify_north_quay import verify_north_quay
 
@@ -560,6 +561,8 @@ def main():
     expected = {r["path"]: r["sha256"] for r in records}
     if len(records) != len(expected) or expected != registered:
         raise ValueError("The publication manifest and the deployed current register differ.")
+
+    verify_readers(report, registered, refs, request, PORTAL)
 
     def verify(row):
         path = row["path"]

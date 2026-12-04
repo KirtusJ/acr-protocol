@@ -1,7 +1,7 @@
 {
-  "scope": "Publication library, recovery of the exact page cited on a printed overview and the scope of Scarlett Personal.",
+  "scope": "Publication identity and portable HTML reading copies of the four current overviews.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T06:15:00.488535+00:00",
+  "checked_utc": "2026-12-04T06:27:19.089177+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -480,7 +480,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 619,
+    "html_pages_checked": 623,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -3305,7 +3305,7 @@
       "registered_pages": 136,
       "lookup_url": "https://kirtusj.github.io/scarlett/p/#find-page",
       "included_pdf_codes_per_offline_index": 2,
-      "application_sha256": "b88e733deb2feac47111a29a97909f66c8ccd59452012323f5e7f506d9467331",
+      "application_sha256": "ce592e384d6fe9922374f5b61bc5d6eee2c236b10eb3fd093acd14892028ae8a",
       "pages_compared_with_pdf_footers": 136,
       "wrong_archive_bindings_rejected": 4,
       "bas_relief_pages_rendered_and_checked_neutral": 17,
@@ -3424,6 +3424,145 @@
         "pricing/quote/index.html"
       ],
       "permission": "Individual, independent, noncommercial use. Client, business and organizational work requires a written Commercial or Enterprise agreement, including unpaid evaluations. Existing independent grants retain their terms."
+    },
+    "overview_html": {
+      "691069": {
+        "path": "/scarlett/p/691069/reader.html",
+        "sha256": "c25ff61e75c32dcfb9e335fbee19b76c7d3ddf139adfd74fa5481b4e0a885d34",
+        "pdf_sha256": "07a4aff1afcc352e323219ccdab91388af3453449c74c846050e9f64c6603f24",
+        "pages": 7,
+        "images": 9,
+        "table_rows": 8,
+        "bytes": 19625503,
+        "source_sha256": "a231ba36ea73df4b8eff734e360722bc6edbc72e160e4db9d445f415cc8a1399"
+      },
+      "533089": {
+        "path": "/scarlett/p/533089/reader.html",
+        "sha256": "8b01943c7ef4bfeb91b61c0225630650f2d29274b2a5b645ae28015dfda7aa14",
+        "pdf_sha256": "8e99050856e41eff1c04d08c821145532fc842faff8db34db4569608b1460967",
+        "pages": 7,
+        "images": 9,
+        "table_rows": 8,
+        "bytes": 6679065,
+        "source_sha256": "203dd2f0d224c7b3c8ad0dd02a8001de26059577b5ae3fe70b0e6264abf41eb4"
+      },
+      "598374": {
+        "path": "/scarlett/p/598374/reader.html",
+        "sha256": "4e81ed174fde0963a8f106196d3ff8a2ce7c5b08456911feab6af97dc53a92f5",
+        "pdf_sha256": "2cde85df47b19c9cdcc91584de2d9ea06effb17f84e321ed1a50db84d426e122",
+        "pages": 10,
+        "images": 1,
+        "table_rows": 24,
+        "bytes": 77315,
+        "source_sha256": "48d2beeae3fd7e29360dd3686ffcd721e766e2ccc1a27faf927a9ce52e16cc70"
+      },
+      "338327": {
+        "path": "/scarlett/p/338327/reader.html",
+        "sha256": "17bbdc1c9eff7e4c52b7509de4ff68487d70b0aed1f2613888a6bb2e3056926f",
+        "pdf_sha256": "38fb654921bda11cf021f3527b7d389cbfe9c04ff7789fc8e5aab2d9bed575a7",
+        "pages": 10,
+        "images": 1,
+        "table_rows": 24,
+        "bytes": 199989,
+        "source_sha256": "37060fea464d75437cbaf03387703193e417726b05ddbc12a04b2d82bceb34b4"
+      }
+    },
+    "portable_reading_tests": {
+      "pdf_pages": 34,
+      "neutral_pages": 17,
+      "source_pages_compared": 34,
+      "table_rows": 64,
+      "illustrations": 20,
+      "invalid_substitutions_rejected": 8,
+      "html_pages": 623,
+      "internal_link_errors": 0,
+      "browser_tasks": [
+        {
+          "code": "338327",
+          "width": 320,
+          "tablesWithHorizontalScroll": 4,
+          "printedPage": 4,
+          "offlineDownloadTested": true
+        },
+        {
+          "code": "533089",
+          "width": 320,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 4,
+          "offlineDownloadTested": true
+        },
+        {
+          "code": "598374",
+          "width": 320,
+          "tablesWithHorizontalScroll": 4,
+          "printedPage": 4,
+          "offlineDownloadTested": true
+        },
+        {
+          "code": "691069",
+          "width": 320,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 4,
+          "offlineDownloadTested": true
+        },
+        {
+          "code": "338327",
+          "width": 768,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 10,
+          "offlineDownloadTested": false
+        },
+        {
+          "code": "533089",
+          "width": 768,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 7,
+          "offlineDownloadTested": false
+        },
+        {
+          "code": "598374",
+          "width": 768,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 10,
+          "offlineDownloadTested": false
+        },
+        {
+          "code": "691069",
+          "width": 768,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 7,
+          "offlineDownloadTested": false
+        },
+        {
+          "code": "338327",
+          "width": 1440,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 10,
+          "offlineDownloadTested": false
+        },
+        {
+          "code": "533089",
+          "width": 1440,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 7,
+          "offlineDownloadTested": false
+        },
+        {
+          "code": "598374",
+          "width": 1440,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 10,
+          "offlineDownloadTested": false
+        },
+        {
+          "code": "691069",
+          "width": 1440,
+          "tablesWithHorizontalScroll": 0,
+          "printedPage": 7,
+          "offlineDownloadTested": false
+        }
+      ],
+      "limits": "Offline browser tests compare the distributed files and their sources. Physical printing and unaided comprehension require separate observation."
     }
   }
 }
