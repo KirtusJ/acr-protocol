@@ -75,4 +75,6 @@ The [publication design system](https://kirtusj.github.io/scarlett/design-system
 
 ## Licensing, terms and correspondence
 
+The [reading permissions](https://kirtusj.github.io/scarlett/scarlett/legal/#personal-reading-copies) distinguish using a public reference, applying Scarlett Personal, and undertaking organizational work. Both complete PDF collections include the written terms for offline consultation.
+
 [Repository licence](LICENSE.md) · [Terms and conditions](legal/TERMS.md) · [Privacy and contact](legal/PRIVACY.md)

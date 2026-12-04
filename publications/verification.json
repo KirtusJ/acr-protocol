@@ -1,7 +1,7 @@
 {
-  "scope": "Research publications, editorial and quotation enquiries, the ACR Review Desk and institutional identification on ACR overviews.",
+  "scope": "Current Scarlett and ACR publications, their supporting records and the scope of permissions in the Personal reading copies and offline collections.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T05:43:15.461063+00:00",
+  "checked_utc": "2026-12-04T05:55:28.715828+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,8 +11,8 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 52846340,
-        "sha256": "2f4d294d87ddc0c89fb7386efb84689d9d68935b35239738a4dd3c5221124425",
+        "bytes": 52839508,
+        "sha256": "c8de8feb9c9856c1092bcc006e2ed9ff015736253b0fb8be874d18e9e16cfba7",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -29,12 +29,32 @@
             "RELEASE/Core_Descriptor.json": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
             "NOTICE.md": "73d24cecddcef3538d0740dc2790b59dfcb282961322fe504254c0a8f78d33cc"
           }
+        },
+        "permissions": {
+          "Personal-source-licence.txt": {
+            "repository": "scarlett",
+            "path": "distributions/personal/LICENSE",
+            "commit": "a41f002dab99d7ad50eae162002e2b21d69509fc",
+            "sha256": "f41e5218a52e121b9a759994c39a1e9c9acc034fd9e3fad0d04a5f2adecaef6a"
+          },
+          "Public-library-terms.txt": {
+            "repository": "scarlett",
+            "path": "legal/TERMS.md",
+            "commit": "a41f002dab99d7ad50eae162002e2b21d69509fc",
+            "sha256": "71a4fbd1eecc6ae248784f940a34a9f383d3903f21b3bba217c1a7fb2ce73d8e"
+          },
+          "Independent-ACR-permission.txt": {
+            "repository": "acr-protocol",
+            "path": "LICENSE.md",
+            "commit": "556f2234d516cd6d2aac5dfc5ad9203200a42a7e",
+            "sha256": "5db7085b8f1fe5270b22552b0c43c782288f426df765b402db8fd9a604f0084f"
+          }
         }
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 29926973,
-        "sha256": "f3c8d45c04d8a1875f9e2d6db5403f0ccaec4861a007dff44a13610bf8cf1c96",
+        "bytes": 29920187,
+        "sha256": "6ec47300ec2e1c3a4d9ff8969f629a8f9cf86425428fa35e859c88952ca9ba31",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -50,6 +70,26 @@
             "SUPPLEMENTS/Core_Conditional/Record_Contracts.md": "7f487b1f0f1c94c702a80b08ec32d24adff9771faefea2440fc7baeff35294b9",
             "RELEASE/Core_Descriptor.json": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
             "NOTICE.md": "73d24cecddcef3538d0740dc2790b59dfcb282961322fe504254c0a8f78d33cc"
+          }
+        },
+        "permissions": {
+          "Personal-source-licence.txt": {
+            "repository": "scarlett",
+            "path": "distributions/personal/LICENSE",
+            "commit": "a41f002dab99d7ad50eae162002e2b21d69509fc",
+            "sha256": "f41e5218a52e121b9a759994c39a1e9c9acc034fd9e3fad0d04a5f2adecaef6a"
+          },
+          "Public-library-terms.txt": {
+            "repository": "scarlett",
+            "path": "legal/TERMS.md",
+            "commit": "a41f002dab99d7ad50eae162002e2b21d69509fc",
+            "sha256": "71a4fbd1eecc6ae248784f940a34a9f383d3903f21b3bba217c1a7fb2ce73d8e"
+          },
+          "Independent-ACR-permission.txt": {
+            "repository": "acr-protocol",
+            "path": "LICENSE.md",
+            "commit": "556f2234d516cd6d2aac5dfc5ad9203200a42a7e",
+            "sha256": "5db7085b8f1fe5270b22552b0c43c782288f426df765b402db8fd9a604f0084f"
           }
         }
       }
@@ -328,28 +368,28 @@
       "path": "/scarlett/publications/scarlett/personal/overview/colour.pdf",
       "name": "scarlett-personal-core-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "5d04475e960b75b2177563fe6254d4b4ed7dfea9dcae4b525fdc2934cde4371b",
+      "sha256": "abbffb981342ca655c074d73b68ae03ae044e6e17896f174fd193f2fd1be2b0d",
       "pages": 35
     },
     {
       "path": "/scarlett/publications/scarlett/personal/overview/bas-relief.pdf",
       "name": "scarlett-personal-core-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "5bf7111ed46bd00cba48c5ee0291a10d23f05f653dace69fd09ec2745949d8cb",
+      "sha256": "3ce3da7a3597b03d3c21bcf21e00221013905264dc8281d865065536edcf61d2",
       "pages": 35
     },
     {
       "path": "/scarlett/publications/scarlett/personal/specification/colour.pdf",
       "name": "scarlett-personal-core-specification-colour.pdf",
       "treatment": "Colour",
-      "sha256": "9f93186ed17f9a7f13580c6f7bfbc2c6bb1d81d5c1731364ab951bc17c438a98",
+      "sha256": "fcfc0050f5efbec820bd170acc22890f5dca66c4c78067d93175593eb18eef5c",
       "pages": 44
     },
     {
       "path": "/scarlett/publications/scarlett/personal/specification/bas-relief.pdf",
       "name": "scarlett-personal-core-specification-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "328a6a6ee6165c938aa7da2a91383a59b8d3dc5fc42839e8e239167b0a2d9f85",
+      "sha256": "4adff0fb0d09e0f0a4a61f3c5e7952c2b2e731d4b42883703ee60ed7bb80d255",
       "pages": 44
     },
     {
@@ -436,11 +476,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 474,
+    "registered_saved_copies": 478,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 615,
+    "html_pages_checked": 619,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -690,7 +730,7 @@
       "Statistics"
     ],
     "notice_census": {
-      "registered_file_identities": 474,
+      "registered_file_identities": 478,
       "current": 42,
       "files_with_one_or_more_indexed_notices": 272,
       "assignments_by_notice": {
@@ -3157,6 +3197,106 @@
       "scope": "Published reader-study and method evaluation records",
       "independent_reader_results": "No completed independent response set located.",
       "method_effect": "No completed comparative study located."
+    },
+    "personal_reading_copies": {
+      "print_checks": [
+        {
+          "path": "publications/scarlett/personal/overview/colour.pdf",
+          "pages": 35,
+          "unchanged_preceding_pages": 34,
+          "tagged_rights_links": 1,
+          "contents_links_checked": 30,
+          "sha256": "abbffb981342ca655c074d73b68ae03ae044e6e17896f174fd193f2fd1be2b0d",
+          "previous_sha256": "5d04475e960b75b2177563fe6254d4b4ed7dfea9dcae4b525fdc2934cde4371b"
+        },
+        {
+          "path": "publications/scarlett/personal/overview/bas-relief.pdf",
+          "pages": 35,
+          "unchanged_preceding_pages": 34,
+          "tagged_rights_links": 1,
+          "contents_links_checked": 30,
+          "sha256": "3ce3da7a3597b03d3c21bcf21e00221013905264dc8281d865065536edcf61d2",
+          "previous_sha256": "5bf7111ed46bd00cba48c5ee0291a10d23f05f653dace69fd09ec2745949d8cb"
+        },
+        {
+          "path": "publications/scarlett/personal/specification/colour.pdf",
+          "pages": 44,
+          "unchanged_preceding_pages": 43,
+          "tagged_rights_links": 1,
+          "contents_links_checked": 25,
+          "sha256": "fcfc0050f5efbec820bd170acc22890f5dca66c4c78067d93175593eb18eef5c",
+          "previous_sha256": "9f93186ed17f9a7f13580c6f7bfbc2c6bb1d81d5c1731364ab951bc17c438a98"
+        },
+        {
+          "path": "publications/scarlett/personal/specification/bas-relief.pdf",
+          "pages": 44,
+          "unchanged_preceding_pages": 43,
+          "tagged_rights_links": 1,
+          "contents_links_checked": 25,
+          "sha256": "4adff0fb0d09e0f0a4a61f3c5e7952c2b2e731d4b42883703ee60ed7bb80d255",
+          "previous_sha256": "328a6a6ee6165c938aa7da2a91383a59b8d3dc5fc42839e8e239167b0a2d9f85"
+        }
+      ],
+      "permissions_url": "https://kirtusj.github.io/scarlett/scarlett/legal/#personal-reading-copies",
+      "unchanged_cover_rasters": 4,
+      "all_prior_pages_before_appendix_match_in_text": true,
+      "collected_permission_files_per_full_archive": 3,
+      "archive_checks": {
+        "colour": {
+          "pdfs": 21,
+          "pinned_permissions": 3,
+          "offline_pdf_destinations": 542
+        },
+        "bas-relief": {
+          "pdfs": 21,
+          "pinned_permissions": 3,
+          "offline_pdf_destinations": 542
+        }
+      },
+      "browser_tasks": [
+        {
+          "width": 360,
+          "task": "overview to the written permission",
+          "status": "passed"
+        },
+        {
+          "width": 360,
+          "task": "specification to the written permission",
+          "status": "passed"
+        },
+        {
+          "width": 360,
+          "task": "colour archive permission links with networking disabled",
+          "status": "passed"
+        },
+        {
+          "width": 360,
+          "task": "bas-relief archive permission links with networking disabled",
+          "status": "passed"
+        },
+        {
+          "width": 1280,
+          "task": "overview to the written permission",
+          "status": "passed"
+        },
+        {
+          "width": 1280,
+          "task": "specification to the written permission",
+          "status": "passed"
+        },
+        {
+          "width": 1280,
+          "task": "colour archive permission links with networking disabled",
+          "status": "passed"
+        },
+        {
+          "width": 1280,
+          "task": "bas-relief archive permission links with networking disabled",
+          "status": "passed"
+        }
+      ],
+      "paired_pages_with_matching_substance": 79,
+      "source_digest_negative_control": "A substituted rights-text digest was rejected."
     }
   }
 }

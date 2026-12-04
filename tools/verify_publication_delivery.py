@@ -206,7 +206,31 @@ def verify_source_files(archive, sources):
 
 
 
+def verified_permissions(collections):
+    expected = {
+        "Personal-source-licence.txt": ("scarlett", "distributions/personal/LICENSE"),
+        "Public-library-terms.txt": ("scarlett", "legal/TERMS.md"),
+        "Independent-ACR-permission.txt": ("acr-protocol", "LICENSE.md"),
+    }
+    records = collections["colour"]["permissions"]
+    if records != collections["bas-relief"]["permissions"] or set(records) != set(expected):
+        raise ValueError("The collections must identify the same three written permissions.")
+    files = {}
+    for name, (owner, path) in expected.items():
+        record = records[name]
+        commit = record["commit"]
+        if (record["repository"], record["path"]) != (owner, path) or not re.fullmatch("[0-9a-f]{40}", commit):
+            raise ValueError(f"Unexpected permission source for {name}")
+        with request(f"https://raw.githubusercontent.com/KirtusJ/{owner}/{commit}/{path}") as response:
+            data = response.read()
+        if sha256(data).hexdigest() != record["sha256"]:
+            raise ValueError(f"Permission differs from the pinned source: {name}")
+        files["permissions/" + name] = data
+    return files
+
+
 def verify_collections(report):
+    permissions = verified_permissions(report["document_library"]["complete_collections"])
     sources = source_snapshot(report)
     commit = report["document_library"]["complete_collections"]["colour"]["method_sources"]["source_commit"]
     with request(PORTAL + "/scarlett/publications/acr/core-clauses/") as response:
@@ -233,9 +257,13 @@ def verify_collections(report):
                 verify_directory(archive, entry, pages)
                 members = archive.namelist()
                 source_members = {"acr-method/" + n for n in sources} | {"acr-method/SHA256SUMS"}
-                expected_members = set(expected) | {"SHA256SUMS", entry["offline_index"]} | source_members
+                expected_members = set(expected) | {"SHA256SUMS", entry["offline_index"]} | source_members | set(permissions)
                 if set(members) != expected_members or len(members) != len(expected_members):
                     raise ValueError(f"Unexpected collection members in {name}")
+                index = archive.read(entry["offline_index"]).decode("utf-8")
+                for path, original in permissions.items():
+                    if archive.read(path) != original or f'href="{path}"' not in index:
+                        raise ValueError(f"Missing or incorrect offline permission in {name}: {path}")
                 verify_source_files(archive, sources)
                 verify_clauses(archive.read(entry["offline_index"]).decode("utf-8"), sources, commit)
                 listed = archive.read("SHA256SUMS").decode("utf-8").splitlines()
