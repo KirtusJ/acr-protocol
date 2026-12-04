@@ -1,0 +1,78 @@
+{
+  "case": "LS-02",
+  "claim": "At the reference mix of 60% routine and 40% complex requests, May's on-time rate was at least five percentage points higher than April's for the two Linden intake cohorts.",
+  "discipline": "Statistics",
+  "modules": [
+    "Scarlett Core",
+    "Scarlett Statistics"
+  ],
+  "owner": "Service director",
+  "cutoff": "2026-06-05T23:59:59Z",
+  "periods": [
+    "April",
+    "May"
+  ],
+  "strata": [
+    "routine",
+    "complex"
+  ],
+  "weights_percent": {
+    "routine": 60,
+    "complex": 40
+  },
+  "threshold_pp": 5,
+  "weight_record": {
+    "id": "MX-60",
+    "adopted": "2026-03-20",
+    "source": "Linden service planning commission",
+    "purpose": "Compare the two months at the same reference workload of 60 routine and 40 complex requests per 100. The commission set the weights before either intake month."
+  },
+  "scope": {
+    "context": "Fictional exercise. Each file is a separate alternative for the same commission.",
+    "population": "All eligible requests first received in April or May 2026 UTC. Each row is a transcription of a register total for one intake month and original service class.",
+    "unit": "Count a distinct request once, in its original intake month and intake class. Follow-up contacts, repeat updates and transfers create no additional unit.",
+    "denominator": "Every eligible request remains in its original stratum denominator. The register has no excluded eligible units. On-time, late and unknown counts exhaust the eligible total.",
+    "outcome": "On time means first service completion by 17:00 UTC on the second weekday after the intake date, including completion exactly at the deadline. The fictional calendar counts Monday to Friday, excludes the intake day and has no holidays. All deadlines had elapsed at the cutoff.",
+    "missing": "Late denotes a known miss. Unknown means that the admitted register cannot determine which side of the deadline the completion fell on. Each such request can be on time or late. The source supplies no further linkage or missingness assumption.",
+    "evidence": "The commission admits the four aggregate counts as transcribed. Request-level timestamps and identifiers are unavailable for independent reclassification or deduplication.",
+    "decision": "The reviewer assesses the descriptive comparison for these cohorts. The service director decides whether to publish the claim or take operational action. No cause, forecast, or sampling claim is commissioned."
+  },
+  "rows": [
+    {
+      "row_id": "LS-02-AR",
+      "period": "April",
+      "stratum": "routine",
+      "eligible": 100,
+      "on_time": 90,
+      "late": 10,
+      "unknown": 0
+    },
+    {
+      "row_id": "LS-02-AC",
+      "period": "April",
+      "stratum": "complex",
+      "eligible": 20,
+      "on_time": 10,
+      "late": 10,
+      "unknown": 0
+    },
+    {
+      "row_id": "LS-02-MR",
+      "period": "May",
+      "stratum": "routine",
+      "eligible": 110,
+      "on_time": 99,
+      "late": 11,
+      "unknown": 0
+    },
+    {
+      "row_id": "LS-02-MC",
+      "period": "May",
+      "stratum": "complex",
+      "eligible": 10,
+      "on_time": 4,
+      "late": 6,
+      "unknown": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Linden Service Centre | LS-03 | Fictional statistics review
+
+Scarlett Core and Scarlett Statistics | ACR Protocol v1.0.0
+
+Commission and decision authority
+At the reference mix of 60% routine and 40% complex requests, May's on-time rate was at least five percentage points higher than April's for the two Linden intake cohorts. The reviewer assesses the descriptive comparison for these cohorts. The service director decides whether to publish the claim or take operational action. No cause, forecast, or sampling claim is commissioned.
+
+Population, unit and cutoff
+All eligible requests first received in April or May 2026 UTC. Each row is a transcription of a register total for one intake month and original service class. Count a distinct request once, in its original intake month and intake class. Follow-up contacts, repeat updates and transfers create no additional unit. Evidence cutoff is 5 June 2026 at 23:59:59 UTC.
+
+Counts and service deadline
+On time means first service completion by 17:00 UTC on the second weekday after the intake date, including completion exactly at the deadline. The fictional calendar counts Monday to Friday, excludes the intake day and has no holidays. All deadlines had elapsed at the cutoff. Every eligible request remains in its original stratum denominator. The register has no excluded eligible units. On-time, late and unknown counts exhaust the eligible total. Late denotes a known miss. Unknown means that the admitted register cannot determine which side of the deadline the completion fell on. Each such request can be on time or late. The source supplies no further linkage or missingness assumption.
+
+Reference mix and rule
+MX-60 was adopted on 20 March 2026. Compare the two months at the same reference workload of 60 routine and 40 complex requests per 100. The commission set the weights before either intake month. For each month multiply the on-time fraction within each class by its reference weight and sum the two contributions. Subtract April from May and express the difference in percentage points. Apply the inclusive five-point threshold before rounding. Equal weight totals or similar overall month sizes do not change the reference mix.
+
+Source and reviewer task
+The commission admits the four aggregate counts as transcribed. Request-level timestamps and identifiers are unavailable for independent reclassification or deduplication. Reconstruct the pooled and fixed-mix comparisons from counts.csv. When timing is unknown, check all compatible endpoints and retain a witness if both sides of the threshold are possible. Identify the denominator, weight source, decisive rows, scope of the result and the decision owner.
+
+Files
+counts.csv and record.json contain the same four rows. The JSON also holds the scope and planning rule. Preserve the packet as issued.

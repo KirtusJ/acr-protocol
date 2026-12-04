@@ -1,7 +1,7 @@
 {
-  "scope": "Fenwick quality-assurance inspection, five-case publication routes, North Quay decision brief, offline collection and four overview reading copies.",
+  "scope": "Linden Statistics case, six-case catalogue, overview contents routes and publication of the four overview reading copies.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T03:44:18.597785+00:00",
+  "checked_utc": "2026-12-04T03:56:22.604144+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,8 +56,8 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 25920701,
-      "sha256": "258223628b30b89a4dfea7c0ac00ed21cff9152cba52408521c115a3838909f3",
+      "bytes": 25973134,
+      "sha256": "cccd6e57b233c2bf5dc95bbef999a3937672fbdfaf5024420f25feb90d0b3f6d",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
@@ -72,15 +72,16 @@
         "Case study files/nq-01-reviewer.zip": "32a8e2a976742ddf0348a2994f9201b8f078e69ee091c085c08aa136c27a4236",
         "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
         "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
-        "Case study files/index.html": "a770a27f97441f5d12a263ce7dc837cb3c344bc187675dfa10ecd7c56cd27f1d",
+        "Case study files/index.html": "90b991a1417255835951aa6e2dd07bd02ab0f1ecfd62188b868bad8953776709",
         "Case study files/alder-span-workbench.zip": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
         "Case study files/meridian-workbench.zip": "8751ca2353ffada0133720abfa50b6cc8b86ef435bb5139d2188c91503044064",
         "Case study files/fenwick-workbench.zip": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
-        "Case study files/North Quay briefing.html": "1f2204babb6999c3f5d1e363be3cc9edf5bc96a080311555ef874b948a776889"
+        "Case study files/North Quay briefing.html": "1f2204babb6999c3f5d1e363be3cc9edf5bc96a080311555ef874b948a776889",
+        "Case study files/linden-workbench.zip": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa"
       },
       "entry_guide": {
         "file": "Start here.html",
-        "sha256": "4f508db846108f28896b3322a00c23334f72b0ddca3056fc9d4c877ad3564c3e"
+        "sha256": "e2fd129136782d4e154c58883c987034e6771e716fd57365d39131c710ff3407"
       }
     }
   },
@@ -397,7 +398,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 579,
+    "html_pages_checked": 584,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -2631,6 +2632,152 @@
       "grounding": [
         "https://asq.org/quality-resources/eight-disciplines-8d",
         "https://www.nasa.gov/reference/5-3-product-verification/"
+      ]
+    },
+    "linden": {
+      "site": "https://kirtusj.github.io/acr-protocol/linden/",
+      "modules": [
+        "Scarlett Core",
+        "Scarlett Statistics"
+      ],
+      "reference_mix": "MX-60, 60 percent routine and 40 percent complex, predetermined before either intake month.",
+      "checks": [
+        {
+          "case": "LS-01",
+          "finding": "SUPPORTED_IN_SCOPE",
+          "april_fixed_mix_percent": 74,
+          "may_fixed_mix_percent_bounds": [
+            81,
+            81
+          ],
+          "change_pp_bounds": [
+            7,
+            7
+          ],
+          "pooled_april_percent_exact": "250/3",
+          "pooled_may_percent_bounds_exact": [
+            "395/6",
+            "395/6"
+          ],
+          "source_sha256": "eee890996ac26fddc5eacab13b3f4d07920b07c9ca3ed388cca5fd45e0b61ee6"
+        },
+        {
+          "case": "LS-02",
+          "finding": "REFUTED_IN_SCOPE",
+          "april_fixed_mix_percent": 74,
+          "may_fixed_mix_percent_bounds": [
+            70,
+            70
+          ],
+          "change_pp_bounds": [
+            -4,
+            -4
+          ],
+          "pooled_april_percent_exact": "250/3",
+          "pooled_may_percent_bounds_exact": [
+            "515/6",
+            "515/6"
+          ],
+          "source_sha256": "2ad1c929226da25eb38369d3c8df3fb879f9c142b9bfd815c33e066b8784d14a"
+        },
+        {
+          "case": "LS-03",
+          "finding": "NOT_IDENTIFIED_IN_SCOPE",
+          "april_fixed_mix_percent": 74,
+          "may_fixed_mix_percent_bounds": [
+            75,
+            81
+          ],
+          "change_pp_bounds": [
+            1,
+            7
+          ],
+          "pooled_april_percent_exact": "250/3",
+          "pooled_may_percent_bounds_exact": [
+            "160/3",
+            "395/6"
+          ],
+          "source_sha256": "ccb190d4172ae702180b444795368df7df21fb9c60f0297c2bc35a19217fd794"
+        },
+        {
+          "case": "LS-04",
+          "finding": "SUPPORTED_IN_SCOPE",
+          "april_fixed_mix_percent": 74,
+          "may_fixed_mix_percent_bounds": [
+            79,
+            79
+          ],
+          "change_pp_bounds": [
+            5,
+            5
+          ],
+          "pooled_april_percent_exact": "250/3",
+          "pooled_may_percent_bounds_exact": [
+            "185/3",
+            "185/3"
+          ],
+          "source_sha256": "72b0c86c9bf1d90a52adb9112a9a1f6649da0e6a966b8c0c672fb79bd68a5c2b"
+        }
+      ],
+      "ls03_missing_on_time_needed": 10,
+      "unknown_may_complex_outcomes": 15,
+      "limits": "Fictional finite cohorts with aggregate source counts only. No case-level timestamp audit, causal estimate, forecast or independent reader study.",
+      "offline_workbench_sha256": "6489019c267cded40cf47a9b25a00f39cd083e89223f3d9b2ad1a4f7467cd3fa",
+      "browser": {
+        "records": [
+          {
+            "code": "LS-01",
+            "verdict": "SUPPORTED_IN_SCOPE",
+            "bounds_pp": [
+              7,
+              7
+            ]
+          },
+          {
+            "code": "LS-02",
+            "verdict": "REFUTED_IN_SCOPE",
+            "bounds_pp": [
+              -4,
+              -4
+            ]
+          },
+          {
+            "code": "LS-03",
+            "verdict": "NOT_IDENTIFIED_IN_SCOPE",
+            "bounds_pp": [
+              1,
+              7
+            ]
+          },
+          {
+            "code": "LS-04",
+            "verdict": "SUPPORTED_IN_SCOPE",
+            "bounds_pp": [
+              5,
+              5
+            ]
+          }
+        ],
+        "viewports": [
+          320,
+          390,
+          768,
+          1280
+        ],
+        "errors": [],
+        "offline": true
+      },
+      "sensitivity": {
+        "completed_comparisons": 32,
+        "eligible_denominator": 100,
+        "source_unknown_preserved": 15,
+        "threshold_first_met_at": 10
+      },
+      "published_controls": "Six test groups; complete enumeration of 1,296 four-stratum tables of two eligible requests per stratum and every compatible missing-count allocation, plus tipping-point, rounding and input controls.",
+      "grounding": [
+        "https://www.cdc.gov/nchs/hus/sources-definitions/age-adjustment.htm",
+        "https://doi.org/10.1111/j.2517-6161.1951.tb00088.x",
+        "https://www.sciencedirect.com/science/article/pii/S0888613X04001124"
       ]
     }
   }

@@ -1,0 +1,5 @@
+row_id,period,stratum,eligible,on_time,late,unknown
+LS-01-AR,April,routine,100,90,10,0
+LS-01-AC,April,complex,20,10,10,0
+LS-01-MR,May,routine,20,19,1,0
+LS-01-MC,May,complex,100,60,40,0
