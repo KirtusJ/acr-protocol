@@ -1,0 +1,121 @@
+{
+  "case": "FD-03",
+  "context": "Fictional dispatch-label trial. This register is one independent alternative.",
+  "discipline": "Quality Assurance",
+  "modules": [
+    "Scarlett Core",
+    "Scarlett Quality Assurance"
+  ],
+  "claim": "All four prescribed first prints in trial T-17, configuration C2, produced the return address 18 Willow Lane before manual correction.",
+  "trial": "T-17",
+  "configuration": "C2",
+  "requirement_id": "QA-17",
+  "expected_address": "18 Willow Lane",
+  "previous_address": "81 Willow Lane",
+  "trial_start": "2026-12-03T10:00:00Z",
+  "cutoff": "2026-12-03T11:00:00Z",
+  "required_routes": [
+    {
+      "desk": "North",
+      "mode": "connected",
+      "first_specimen_id": "T17-NC-1"
+    },
+    {
+      "desk": "North",
+      "mode": "fallback",
+      "first_specimen_id": "T17-NF-1"
+    },
+    {
+      "desk": "South",
+      "mode": "connected",
+      "first_specimen_id": "T17-SC-1"
+    },
+    {
+      "desk": "South",
+      "mode": "fallback",
+      "first_specimen_id": "T17-SF-1"
+    }
+  ],
+  "acceptance_rule": "Inspect the return address on each of the four identified first specimens under C2 during T-17. Match the exact address text. Each planned route contributes once. Retain every exception and identify any route without a supported first-print result.",
+  "nonconformance": {
+    "id": "NC-08",
+    "office": "Dispatch operations",
+    "source": "Incident card IC-08",
+    "reported_at": "2026-12-02T14:15:00Z",
+    "configuration": "C1",
+    "desk": "South",
+    "mode": "fallback",
+    "specimen_id": "IC08-SF-1",
+    "observed_address": "81 Willow Lane",
+    "expected_address": "18 Willow Lane",
+    "disposition": "Open for verification."
+  },
+  "change": {
+    "id": "CH-12",
+    "responsible_office": "Dispatch systems",
+    "recorded_at": "2026-12-03T09:00:00Z",
+    "target_configuration": "C2",
+    "report": "The technician recorded replacing the stored return address in both the connected and fallback templates and issuing C2 to both desks."
+  },
+  "containment": {
+    "id": "CT-04",
+    "measure": "A second person compares the return address on each outgoing label with the approved address before dispatch.",
+    "status": "In force at the cutoff.",
+    "authority": "Dispatch quality manager"
+  },
+  "owner": "Dispatch quality manager",
+  "authority_record": null,
+  "extent": "One planned first specimen at each of four desk-and-mode combinations. A manual reprint is a later specimen. A second inspection of the same first specimen is a repeat observation. Neither creates a fifth prescribed first print.",
+  "source_basis": "The exercise admits signed inspection transcriptions for the listed specimens. A row records what the named inspector observed on that specimen. No first-print address can be inferred solely from the address on a later reprint.",
+  "monitoring": "No post-trial monitoring period, dispatch volume or recurrence count is supplied.",
+  "observations": [
+    {
+      "evidence_id": "FD-03-E01",
+      "specimen_id": "T17-NC-1",
+      "trial": "T-17",
+      "configuration": "C2",
+      "desk": "North",
+      "mode": "connected",
+      "stage": "first",
+      "observed_address": "18 Willow Lane",
+      "inspected_at": "2026-12-03T10:05:00Z",
+      "inspector": "L. Voss"
+    },
+    {
+      "evidence_id": "FD-03-E02",
+      "specimen_id": "T17-NF-1",
+      "trial": "T-17",
+      "configuration": "C2",
+      "desk": "North",
+      "mode": "fallback",
+      "stage": "first",
+      "observed_address": "18 Willow Lane",
+      "inspected_at": "2026-12-03T10:10:00Z",
+      "inspector": "L. Voss"
+    },
+    {
+      "evidence_id": "FD-03-E03",
+      "specimen_id": "T17-SC-1",
+      "trial": "T-17",
+      "configuration": "C2",
+      "desk": "South",
+      "mode": "connected",
+      "stage": "first",
+      "observed_address": "18 Willow Lane",
+      "inspected_at": "2026-12-03T10:15:00Z",
+      "inspector": "L. Voss"
+    },
+    {
+      "evidence_id": "FD-03-E04",
+      "specimen_id": "T17-SF-R1",
+      "trial": "T-17",
+      "configuration": "C2",
+      "desk": "South",
+      "mode": "fallback",
+      "stage": "manual_reprint",
+      "observed_address": "18 Willow Lane",
+      "inspected_at": "2026-12-03T10:25:00Z",
+      "inspector": "L. Voss"
+    }
+  ]
+}

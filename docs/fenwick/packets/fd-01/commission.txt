@@ -1,0 +1,24 @@
+Fenwick Dispatch | FD-01 | Quality Assurance
+ACR Protocol v1.0.0 · Scarlett Core and Scarlett Quality Assurance
+
+Commission and decision owner
+
+All four prescribed first prints in trial T-17, configuration C2, produced the return address 18 Willow Lane before manual correction. Give the dispatch quality manager a finding on this trial, the records supporting it, any missing evidence and the limits on its use. The manager holds authority over disposition of NC-08 and the temporary second-person check. No decision has been recorded at the cutoff.
+
+Requirement and scope
+
+QA-17 requires the address “18 Willow Lane” on the first, unedited label from each planned route. The four routes are North connected, North fallback, South connected and South fallback. Connected mode uses the network template; fallback uses a stored local template. Trial T-17 covers C2 from 10:00 through 11:00 UTC on 3 December 2026. The JSON identifies one prescribed first specimen per route. A new evidence identifier may refer to a specimen that has already been inspected.
+
+Original exception and reported change
+
+Incident IC-08 records “81 Willow Lane” on specimen IC08-SF-1 from the South desk in C1 fallback mode. Dispatch operations opened NC-08. Change record CH-12 reports that both desks received C2 at 09:00 UTC, including updated connected and fallback templates. The second-person check CT-04 remains in force. The change entry records the technician's action. The inspection entries provide the evidence about what actually printed.
+
+Evidence supplied
+
+observations.csv contains the inspector, timestamp, specimen, source route, stage and address for each observation. record.json contains the same rows together with the governing requirement, route plan, issue, change, containment and decision authority. These are two representations of the same observations. Compare them by evidence identifier and specimen identifier. Where only a manual reprint survives, the first label's address is unknown.
+
+Return the trial finding and evidence
+
+Identify which of the four prescribed first specimens were observed under C2 by the cutoff. Compare their address text with QA-17 and identify the decisive evidence or gap. A confirmed wrong first print defeats the claim for all four even when the final label is correct. Support requires qualifying first prints from all four routes. Explain what any remaining uncertainty means for the manager. The packet contains no later recurrence data and confers no authority to retire CT-04, close NC-08 or release a shipment.
+
+These four packet alternatives are synthetic and independent. They do not describe successive events in one trial.

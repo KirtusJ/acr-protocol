@@ -1,7 +1,7 @@
 {
-  "scope": "Meridian discrete mathematics case, four-case catalogue and distribution of the four overview PDFs.",
+  "scope": "Fenwick quality-assurance inspection, five-case publication routes, North Quay decision brief, offline collection and four overview reading copies.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T03:31:54.751979+00:00",
+  "checked_utc": "2026-12-04T03:44:18.597785+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -56,8 +56,8 @@
     },
     "overview_collection": {
       "path": "/scarlett/publications/documents/collections/brand-and-protocol-overviews.zip",
-      "bytes": 25862988,
-      "sha256": "e0f01df7e23abd9540d1aa1d68f4319348ea8ae7fc164dc3ca6ff77fa5a09a0e",
+      "bytes": 25920701,
+      "sha256": "258223628b30b89a4dfea7c0ac00ed21cff9152cba52408521c115a3838909f3",
       "pdfs": {
         "acr-overview-red-and-white.pdf": "f702056cf8b84a28083778a227ab82f8acbc3a3dee89de5e8142819c17b62007",
         "acr-overview-bas-relief.pdf": "ea5c9db44af6b397e9f282da391c487ed698e2f666ab419fbb8ab60510b086ea",
@@ -72,9 +72,15 @@
         "Case study files/nq-01-reviewer.zip": "32a8e2a976742ddf0348a2994f9201b8f078e69ee091c085c08aa136c27a4236",
         "Case study files/nq-02-reviewer.zip": "58bb5ba95f87bd9acd5bcd3a3186e50a1c4c0319a0bcac8ad059da2972f2da74",
         "Case study files/nq-03-reviewer.zip": "e5554fd0e6469a5b72ccb20c3369c1541e745de9d001578dc925c7c93d619382",
-        "Case study files/index.html": "8a92cc8920a8ab8d1858566360e629095ac7436f6343ed82c8b82f5580a50160",
-        "Case study files/alder-span-workbench.zip": "522f715ecb9d1d95810e730267d8c2a470e696847b0d1fdb931aad6ed3c242e5",
-        "Case study files/meridian-workbench.zip": "6b42d4e43a2e9d1c54612a5e32051d112f937d915f060a166f1d6d94eb4444e5"
+        "Case study files/index.html": "a770a27f97441f5d12a263ce7dc837cb3c344bc187675dfa10ecd7c56cd27f1d",
+        "Case study files/alder-span-workbench.zip": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
+        "Case study files/meridian-workbench.zip": "8751ca2353ffada0133720abfa50b6cc8b86ef435bb5139d2188c91503044064",
+        "Case study files/fenwick-workbench.zip": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
+        "Case study files/North Quay briefing.html": "1f2204babb6999c3f5d1e363be3cc9edf5bc96a080311555ef874b948a776889"
+      },
+      "entry_guide": {
+        "file": "Start here.html",
+        "sha256": "4f508db846108f28896b3322a00c23334f72b0ddca3056fc9d4c877ad3564c3e"
       }
     }
   },
@@ -391,7 +397,7 @@
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 573,
+    "html_pages_checked": 579,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -2173,7 +2179,7 @@
         "AS-04": "unresolved"
       },
       "art_receipt": "https://kirtusj.github.io/acr-protocol/alder-span/art/render-receipt.json",
-      "offline_workbench_sha256": "522f715ecb9d1d95810e730267d8c2a470e696847b0d1fdb931aad6ed3c242e5",
+      "offline_workbench_sha256": "6ab2f51a9574255b80991fbfe20e4717825689089f136a0cdc524cab06858d51",
       "limits": "Four selected synthetic records. No field assessment, human comprehension study or effectiveness estimate.",
       "offline_browser": {
         "results": [
@@ -2395,6 +2401,236 @@
           "contents_links": 5,
           "sha256": "be7a9c5e3b3ce139eedf5bd55e678f150b5530bc01a004ff1196da7bb0137483"
         }
+      ]
+    },
+    "fenwick": {
+      "site": "https://kirtusj.github.io/acr-protocol/fenwick/",
+      "modules": [
+        "Scarlett Core",
+        "Scarlett Quality Assurance"
+      ],
+      "basis": "QA-17, trial T-17, configuration C2. One first print per required route. Manually corrected later specimens and repeat inspections do not add a new covered route.",
+      "limits": "Fictional acceptance trial. No production recurrence data or independent human comprehension study.",
+      "records": [
+        {
+          "case": "FD-01",
+          "finding": "SUPPORTED_IN_SCOPE",
+          "source_rows": 4,
+          "covered_routes": 4,
+          "required_routes": 4,
+          "failed_observations": [],
+          "reviewer_packet_sha256": "a0dc0c87ace004d485101d2849be4ef6fbea0dbf648e300b0435f4b239de8fd2"
+        },
+        {
+          "case": "FD-02",
+          "finding": "REFUTED_IN_SCOPE",
+          "source_rows": 5,
+          "covered_routes": 4,
+          "required_routes": 4,
+          "failed_observations": [
+            "FD-02-E04"
+          ],
+          "reviewer_packet_sha256": "b7db81bd895c24e37caefccb082884f961305686033af6a872e16b393661d9b0"
+        },
+        {
+          "case": "FD-03",
+          "finding": "UNRESOLVED",
+          "source_rows": 4,
+          "covered_routes": 3,
+          "required_routes": 4,
+          "failed_observations": [],
+          "reviewer_packet_sha256": "483c949a16d24f96b35cf2f98066fb7724d90e661bf87a978c0afc33a1b425d1"
+        },
+        {
+          "case": "FD-04",
+          "finding": "UNRESOLVED",
+          "source_rows": 4,
+          "covered_routes": 3,
+          "required_routes": 4,
+          "failed_observations": [],
+          "reviewer_packet_sha256": "ad91689ac792d4cb6cfd5b4ccbf8f3277c34360451b156f6d60d537f76822a9e"
+        }
+      ],
+      "offline_workbench_sha256": "1459b6e14cbb837c26b85e2b9745eae20aaea42a421502b9c4ab06c6e8d6251a",
+      "qualification": "The signed records and named specimens are stipulated for this fictional case. The acceptance check establishes only the four prescribed first-print results. Pending decisions include exception closure, containment retirement and shipment release.",
+      "control_results": "All 256 combinations of route-level evidence states tested. Changed configuration, cutoff, specimen identity and original vs reprint controls checked.",
+      "browser": {
+        "records": [
+          {
+            "code": "FD-01",
+            "verdict": "SUPPORTED_IN_SCOPE",
+            "coverage": [
+              {
+                "route": "North-connected",
+                "specimen": "T17-NC-1",
+                "evidence_ids": [
+                  "FD-01-E01"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "North-fallback",
+                "specimen": "T17-NF-1",
+                "evidence_ids": [
+                  "FD-01-E02"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "South-connected",
+                "specimen": "T17-SC-1",
+                "evidence_ids": [
+                  "FD-01-E03"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "South-fallback",
+                "specimen": "T17-SF-1",
+                "evidence_ids": [
+                  "FD-01-E04"
+                ],
+                "status": "conforming"
+              }
+            ]
+          },
+          {
+            "code": "FD-02",
+            "verdict": "REFUTED_IN_SCOPE",
+            "coverage": [
+              {
+                "route": "North-connected",
+                "specimen": "T17-NC-1",
+                "evidence_ids": [
+                  "FD-02-E01"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "North-fallback",
+                "specimen": "T17-NF-1",
+                "evidence_ids": [
+                  "FD-02-E02"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "South-connected",
+                "specimen": "T17-SC-1",
+                "evidence_ids": [
+                  "FD-02-E03"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "South-fallback",
+                "specimen": "T17-SF-1",
+                "evidence_ids": [
+                  "FD-02-E04"
+                ],
+                "status": "nonconforming"
+              }
+            ]
+          },
+          {
+            "code": "FD-03",
+            "verdict": "UNRESOLVED",
+            "coverage": [
+              {
+                "route": "North-connected",
+                "specimen": "T17-NC-1",
+                "evidence_ids": [
+                  "FD-03-E01"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "North-fallback",
+                "specimen": "T17-NF-1",
+                "evidence_ids": [
+                  "FD-03-E02"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "South-connected",
+                "specimen": "T17-SC-1",
+                "evidence_ids": [
+                  "FD-03-E03"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "South-fallback",
+                "specimen": "T17-SF-1",
+                "evidence_ids": [],
+                "status": "missing"
+              }
+            ]
+          },
+          {
+            "code": "FD-04",
+            "verdict": "UNRESOLVED",
+            "coverage": [
+              {
+                "route": "North-connected",
+                "specimen": "T17-NC-1",
+                "evidence_ids": [
+                  "FD-04-E01"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "North-fallback",
+                "specimen": "T17-NF-1",
+                "evidence_ids": [
+                  "FD-04-E02"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "South-connected",
+                "specimen": "T17-SC-1",
+                "evidence_ids": [
+                  "FD-04-E03",
+                  "FD-04-E04"
+                ],
+                "status": "conforming"
+              },
+              {
+                "route": "South-fallback",
+                "specimen": "T17-SF-1",
+                "evidence_ids": [],
+                "status": "missing"
+              }
+            ]
+          }
+        ],
+        "widths": [
+          320,
+          390,
+          768,
+          1280
+        ],
+        "errors": [],
+        "offline": true
+      },
+      "reader_routes": {
+        "mode": "staged",
+        "cover_and_print_entries": 8,
+        "cases": [
+          "West Hall",
+          "North Quay",
+          "Alder Span",
+          "Meridian",
+          "Fenwick"
+        ],
+        "offline_start": true,
+        "offline_north_quay": true
+      },
+      "grounding": [
+        "https://asq.org/quality-resources/eight-disciplines-8d",
+        "https://www.nasa.gov/reference/5-3-product-verification/"
       ]
     }
   }

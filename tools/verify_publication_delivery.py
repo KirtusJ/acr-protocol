@@ -381,11 +381,13 @@ def verify_overview_pack(report):
         with ZipFile(saved) as archive:
             extra = overview["case_study_files"]
             folder = "Case study files/"
-            if set(extra) != {folder + f for f in ("index.html", "nq-01-reviewer.zip", "nq-02-reviewer.zip", "nq-03-reviewer.zip", "alder-span-workbench.zip", "meridian-workbench.zip")}:
+            if set(extra) != {folder + f for f in ("index.html", "nq-01-reviewer.zip", "nq-02-reviewer.zip", "nq-03-reviewer.zip", "alder-span-workbench.zip", "meridian-workbench.zip", "fenwick-workbench.zip", "North Quay briefing.html")}:
                 raise ValueError("The case study directory is incomplete.")
             for name, checksum in extra.items():
                 if sha256(archive.read(name)).hexdigest() != checksum:
                     raise ValueError(f"The archived case material differs: {name}")
+                if name.endswith("fenwick-workbench.zip") and archive.read(name) != (ROOT / "docs/fenwick/fenwick-workbench.zip").read_bytes():
+                    raise ValueError("Offline QA workbench differs from its deposit.")
                 if name.endswith("meridian-workbench.zip") and archive.read(name) != (ROOT / "docs/meridian/meridian-workbench.zip").read_bytes():
                     raise ValueError("Offline mathematics workbench differs from its deposit.")
                 if name.endswith("alder-span-workbench.zip") and archive.read(name) != (ROOT / "docs/alder-span/alder-span-workbench.zip").read_bytes():
@@ -394,7 +396,10 @@ def verify_overview_pack(report):
                     case = name.rsplit("/", 1)[1][:5]
                     if archive.read(name) != (ROOT / "docs/north-quay" / case / "reviewer-packet.zip").read_bytes():
                         raise ValueError(f"The case packet differs from the version served at the desk: {case}")
-            if sorted(archive.namelist()) != sorted([*expected, *extra, "Publication records.txt", "SHA256SUMS", "West Hall worked case.html"]):
+            guide = overview["entry_guide"]
+            if guide["file"] != "Start here.html" or sha256(archive.read(guide["file"])).hexdigest() != guide["sha256"]:
+                raise ValueError("The collection entry guide differs.")
+            if sorted(archive.namelist()) != sorted([*expected, *extra, guide["file"], "Publication records.txt", "SHA256SUMS", "West Hall worked case.html"]):
                 raise ValueError("Overview bundle has unexpected contents.")
             case = archive.read("West Hall worked case.html")
             if sha256(case).hexdigest() != overview["worked_case"]["sha256"]:
@@ -469,6 +474,9 @@ def main():
     from verify_meridian import verify as verify_meridian
     verify_meridian(ROOT / "docs/meridian")
     subprocess.run(["python3", "-B", str(ROOT / "docs/meridian/test_matching.py")], check=True)
+    subprocess.run(["python3", "-B", str(ROOT / "docs/fenwick/test_fenwick.py")], check=True)
+    from verify_fenwick_delivery import verify
+    verify(ROOT / "docs/fenwick")
     verify_overview_pack(report)
     verify_north_quay(ROOT / "docs/north-quay")
     verify_review_desk()

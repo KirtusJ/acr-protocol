@@ -1,0 +1,5 @@
+evidence_id,specimen_id,trial,configuration,desk,mode,stage,observed_address,inspected_at,inspector
+FD-01-E01,T17-NC-1,T-17,C2,North,connected,first,18 Willow Lane,2026-12-03T10:05:00Z,L. Voss
+FD-01-E02,T17-NF-1,T-17,C2,North,fallback,first,18 Willow Lane,2026-12-03T10:10:00Z,L. Voss
+FD-01-E03,T17-SC-1,T-17,C2,South,connected,first,18 Willow Lane,2026-12-03T10:15:00Z,L. Voss
+FD-01-E04,T17-SF-1,T-17,C2,South,fallback,first,18 Willow Lane,2026-12-03T10:20:00Z,L. Voss
