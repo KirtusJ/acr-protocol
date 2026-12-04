@@ -11,8 +11,8 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 55378091,
-        "sha256": "6c37544f97e7d0b472d5f32ab660bf1e0a232533f9651edc2b73f7d3eaf02c0a",
+        "bytes": 55391153,
+        "sha256": "36c850d82e7f445ab48b1bf471a90b24bf14efd76c3fa45d9655426a020d5379",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -33,8 +33,8 @@
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 30908435,
-        "sha256": "aaa3b7baa597e2f5a052387e732d8ffde7efb4292ffd55bca29d77b7b3118676",
+        "bytes": 30921173,
+        "sha256": "98a59eca19229e5bb3a379e0227e10e1ef89c0be5632330f1b17cf62a9402fe5",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
@@ -1340,7 +1340,7 @@
     "download_collection_checks": {
       "colour": {
         "pdf_count": 21,
-        "zip_sha256": "6c37544f97e7d0b472d5f32ab660bf1e0a232533f9651edc2b73f7d3eaf02c0a",
+        "zip_sha256": "36c850d82e7f445ab48b1bf471a90b24bf14efd76c3fa45d9655426a020d5379",
         "printed_page_links": 542,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip.sha256",
         "gnu_checks": 21,
@@ -1348,7 +1348,7 @@
       },
       "bas-relief": {
         "pdf_count": 21,
-        "zip_sha256": "aaa3b7baa597e2f5a052387e732d8ffde7efb4292ffd55bca29d77b7b3118676",
+        "zip_sha256": "98a59eca19229e5bb3a379e0227e10e1ef89c0be5632330f1b17cf62a9402fe5",
         "printed_page_links": 542,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip.sha256",
         "gnu_checks": 21,
@@ -1529,7 +1529,9 @@
         "duplicate destination": "Duplicate clause destination core-2-1",
         "wrong source line": "Missing source citation or section navigation for 2.1",
         "wrong section number": "Heading or paragraph differs from the Core source in 2.1",
-        "missing jump": "Missing source citation or section navigation for 2.1"
+        "missing jump": "Missing source citation or section navigation for 2.1",
+        "missing source notice": "The clause reader must carry the complete source notice.",
+        "changed attribution": "The clause reader must carry the complete source notice."
       },
       "pdf_citations": {
         "publications/scarlett/brand/colour.pdf": {

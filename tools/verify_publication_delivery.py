@@ -2,6 +2,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from html.parser import HTMLParser
+from html import escape
 import json
 from pathlib import Path
 from tempfile import TemporaryFile
@@ -150,6 +151,9 @@ class ClauseReader(HTMLParser):
 
 
 def verify_clauses(markup, sources, commit):
+    notice = escape(sources["NOTICE.md"].decode("utf-8"), quote=False)
+    if len(re.findall(r'<pre\b[^>]*\bid="core-source-notice"[^>]*>' + re.escape(notice) + r'</pre>', markup)) != 1:
+        raise ValueError("The clause reader must carry the complete source notice.")
     reader = ClauseReader()
     reader.feed(markup)
     reader.close()
