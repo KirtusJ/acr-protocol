@@ -5,14 +5,14 @@
     {
       "path": "red-and-white.pdf",
       "treatment": "Red and white",
-      "bytes": 266245,
-      "sha256": "9a5fe873558597625d8cf754a10ac3dcb3315fec12d35f4c941bee7e9c46d04b"
+      "bytes": 276592,
+      "sha256": "1bee9cc859ee8e8c8c4d285ab95b7581d613947fe4ebbf30481a0a02ed58aae9"
     },
     {
       "path": "bas-relief.pdf",
       "treatment": "Bas-relief",
-      "bytes": 386633,
-      "sha256": "7a1543d4e0946e6ec2166b3d213df631a6fab49506986623bc8833a3da37de75"
+      "bytes": 396982,
+      "sha256": "8ca056f19f80233f20e40c4c2051e16fed2fe4522add245a2cfe019e0d1e4fad"
     }
   ],
   "protocol": "ACR Protocol v1.0.0"

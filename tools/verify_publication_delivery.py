@@ -76,7 +76,51 @@ def verify_directory(archive, entry, pages):
         raise ValueError("The offline directory and published collection inventory differ.")
 
 
+def source_snapshot(report):
+    collections = report["document_library"]["complete_collections"]
+    reference = collections["colour"]["method_sources"]
+    if reference != collections["bas-relief"]["method_sources"]:
+        raise ValueError("The two collections identify different method sources.")
+    commit = reference["source_commit"]
+    if not re.fullmatch("[0-9a-f]{40}", commit):
+        raise ValueError("The source snapshot must identify a complete Git commit.")
+    descriptor_name = "RELEASE/Core_Descriptor.json"
+    notice_name = "NOTICE.md"
+    names = {descriptor_name, notice_name, "MODULES/01_Core/SOURCE/Specification.md"}
+    names.update("SUPPLEMENTS/Core_Conditional/" + name + ".md"
+                 for name in ("Command_Interface", "Methods_Catalog", "Record_Contracts"))
+    if set(reference["files"]) != names:
+        raise ValueError("The expected Core source set and collection inventory differ.")
+    files = {}
+    for name in sorted(names):
+        url = f"https://raw.githubusercontent.com/KirtusJ/acr-protocol/{commit}/method/{name}"
+        with request(url) as response:
+            files[name] = response.read()
+        if sha256(files[name]).hexdigest() != reference["files"][name]:
+            raise ValueError(f"The pinned repository and declared digest differ for {name}")
+    descriptor = json.loads(files[descriptor_name])
+    method_texts = names - {descriptor_name, notice_name}
+    if descriptor["component_id"] != "acr.core" or descriptor["files"] != {
+        name: reference["files"][name] for name in method_texts
+    }:
+        raise ValueError("The Core descriptor differs from its declared texts.")
+    return files
+
+
+def verify_source_files(archive, sources):
+    sums = []
+    for name, expected in sources.items():
+        if archive.read("acr-method/" + name) != expected:
+            raise ValueError(f"Source bytes differ for {name}")
+        sums.append(f"{sha256(expected).hexdigest()}  {name}")
+    listed = archive.read("acr-method/SHA256SUMS").decode("utf-8").splitlines()
+    if sorted(listed) != sorted(sums):
+        raise ValueError("The source checksum inventory differs from the source files.")
+
+
+
 def verify_collections(report):
+    sources = source_snapshot(report)
     for treatment, entry in report["document_library"]["complete_collections"].items():
         url = entry["url"]
         name = treatment + "-collection.zip"
@@ -98,8 +142,11 @@ def verify_collections(report):
                 pages = {row["name"]: row["pages"] for row in report["reading_copies"] if row["name"] in expected}
                 verify_directory(archive, entry, pages)
                 members = archive.namelist()
-                if set(members) != set(expected) | {"SHA256SUMS", entry["offline_index"]} or len(members) != len(expected) + 2:
+                source_members = {"acr-method/" + n for n in sources} | {"acr-method/SHA256SUMS"}
+                expected_members = set(expected) | {"SHA256SUMS", entry["offline_index"]} | source_members
+                if set(members) != expected_members or len(members) != len(expected_members):
                     raise ValueError(f"Unexpected collection members in {name}")
+                verify_source_files(archive, sources)
                 listed = archive.read("SHA256SUMS").decode("utf-8").splitlines()
                 if sorted(listed) != sorted(f"{h}  {n}" for n, h in expected.items()):
                     raise ValueError(f"PDF checksum inventory differs for {name}")

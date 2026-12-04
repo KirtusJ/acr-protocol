@@ -1,7 +1,7 @@
 {
-  "scope": "Recovery of printed evidence, assessment and decision rows from the ACR examples using the web directory and offline PDF collections.",
+  "scope": "Identity and offline availability of the governing ACR sources supplied with both PDF collections.",
   "assessor": "Codex production review",
-  "checked_utc": "2026-12-04T00:01:07.615556+00:00",
+  "checked_utc": "2026-12-04T00:12:41.018448+00:00",
   "protocol": "ACR Protocol v1.0.0",
   "document_library": {
     "address": "https://kirtusj.github.io/scarlett/publications/documents/",
@@ -11,21 +11,47 @@
     "complete_collections": {
       "colour": {
         "documents": 21,
-        "bytes": 55288690,
-        "sha256": "36986b477a484ca33a0399193706dee9953f48cba5c4a7508e2a595dae17764a",
+        "bytes": 55368661,
+        "sha256": "e058b1721167ef7ec4c4d80f66e7ed256206ccb3cb0399c202befc01f188cbb0",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
-        "pdf_checksum_file": "SHA256SUMS"
+        "pdf_checksum_file": "SHA256SUMS",
+        "method_sources": {
+          "source_commit": "8c793c82fe0b717de0c12550d4dc57c09a7d7b7c",
+          "directory": "acr-method/",
+          "checksum_file": "acr-method/SHA256SUMS",
+          "files": {
+            "MODULES/01_Core/SOURCE/Specification.md": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6",
+            "SUPPLEMENTS/Core_Conditional/Command_Interface.md": "001871e7e3ffae3314b37c54cd4d923a83bf62331947e9731a60de0da2a0c68b",
+            "SUPPLEMENTS/Core_Conditional/Methods_Catalog.md": "b80d9b7ee61afa93d761ae51c8f07f5eddfad599ba787ed3baae2230954bf621",
+            "SUPPLEMENTS/Core_Conditional/Record_Contracts.md": "7f487b1f0f1c94c702a80b08ec32d24adff9771faefea2440fc7baeff35294b9",
+            "RELEASE/Core_Descriptor.json": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+            "NOTICE.md": "73d24cecddcef3538d0740dc2790b59dfcb282961322fe504254c0a8f78d33cc"
+          }
+        }
       },
       "bas-relief": {
         "documents": 21,
-        "bytes": 30819525,
-        "sha256": "709f22831e05185b045fb8a8932f77a1e11c3b0187636df23a79aee122acef7c",
+        "bytes": 30897861,
+        "sha256": "6bfb650fbd672dc6eb1321e1f96e928972cb00c3c32c7c3139f8af8ff4b19100",
         "url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip",
         "offline_index": "Printed references.html",
         "reference_links": 542,
-        "pdf_checksum_file": "SHA256SUMS"
+        "pdf_checksum_file": "SHA256SUMS",
+        "method_sources": {
+          "source_commit": "8c793c82fe0b717de0c12550d4dc57c09a7d7b7c",
+          "directory": "acr-method/",
+          "checksum_file": "acr-method/SHA256SUMS",
+          "files": {
+            "MODULES/01_Core/SOURCE/Specification.md": "649211ff2d765e06b5d5eb31dc80af6f97aedea242f2dcb5b77b3fa270ef34d6",
+            "SUPPLEMENTS/Core_Conditional/Command_Interface.md": "001871e7e3ffae3314b37c54cd4d923a83bf62331947e9731a60de0da2a0c68b",
+            "SUPPLEMENTS/Core_Conditional/Methods_Catalog.md": "b80d9b7ee61afa93d761ae51c8f07f5eddfad599ba787ed3baae2230954bf621",
+            "SUPPLEMENTS/Core_Conditional/Record_Contracts.md": "7f487b1f0f1c94c702a80b08ec32d24adff9771faefea2440fc7baeff35294b9",
+            "RELEASE/Core_Descriptor.json": "9f5998dd75e921afe490687783787847916428f7ee7bcea410a88dad04646fb0",
+            "NOTICE.md": "73d24cecddcef3538d0740dc2790b59dfcb282961322fe504254c0a8f78d33cc"
+          }
+        }
       }
     }
   },
@@ -202,14 +228,14 @@
       "path": "/scarlett/publications/acr/red-and-white.pdf",
       "name": "acr-overview-red-and-white.pdf",
       "treatment": "Red and white",
-      "sha256": "9a5fe873558597625d8cf754a10ac3dcb3315fec12d35f4c941bee7e9c46d04b",
+      "sha256": "1bee9cc859ee8e8c8c4d285ab95b7581d613947fe4ebbf30481a0a02ed58aae9",
       "pages": 10
     },
     {
       "path": "/scarlett/publications/acr/bas-relief.pdf",
       "name": "acr-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "7a1543d4e0946e6ec2166b3d213df631a6fab49506986623bc8833a3da37de75",
+      "sha256": "8ca056f19f80233f20e40c4c2051e16fed2fe4522add245a2cfe019e0d1e4fad",
       "pages": 10
     },
     {
@@ -314,14 +340,14 @@
       "path": "/scarlett/publications/scarlett/brand/colour.pdf",
       "name": "scarlett-brand-overview-colour.pdf",
       "treatment": "Colour",
-      "sha256": "2cb168625f91769c7a31ebaf15251d9add4aee648f390874654e2f0227e3f132",
+      "sha256": "7c7e0c4cbabf34d900fd6d7bcffa52051a1944fcc668dcf96b556761763768d6",
       "pages": 7
     },
     {
       "path": "/scarlett/publications/scarlett/brand/bas-relief.pdf",
       "name": "scarlett-brand-overview-bas-relief.pdf",
       "treatment": "Bas-relief",
-      "sha256": "936bcd9c23f0766a28308d388c81b62a5bda5f14bc190e0fffddff959796726f",
+      "sha256": "68f064b453b3c270fc9f5c6ad2f6f01370ef411374c4c1cd9f9f5428b386e0e0",
       "pages": 7
     }
   ],
@@ -338,11 +364,11 @@
     "neutral_pages_verified": 410,
     "pdf_content_pairs_compared": 21,
     "contents_entries_checked_in_scarlett_pdfs": 736,
-    "registered_saved_copies": 410,
+    "registered_saved_copies": 414,
     "current_registered_pdfs": 42,
     "issued_archive_pdfs_retained": 20,
     "archive_reading_copies_with_updated_name": 20,
-    "html_pages_checked": 461,
+    "html_pages_checked": 465,
     "internal_link_errors": 0
   },
   "source_correspondence": "https://kirtusj.github.io/scarlett/publications/scarlett/method/",
@@ -592,7 +618,7 @@
       "Statistics"
     ],
     "notice_census": {
-      "registered_file_identities": 410,
+      "registered_file_identities": 414,
       "current": 42,
       "files_with_one_or_more_indexed_notices": 272,
       "assignments_by_notice": {
@@ -610,7 +636,7 @@
         "path": "publications/scarlett/brand/colour.pdf",
         "pages": 7,
         "changed_pages": [
-          3
+          6
         ],
         "bookmarks": 8
       },
@@ -618,7 +644,7 @@
         "path": "publications/scarlett/brand/bas-relief.pdf",
         "pages": 7,
         "changed_pages": [
-          3
+          6
         ],
         "bookmarks": 8
       },
@@ -626,7 +652,7 @@
         "path": "publications/acr/red-and-white.pdf",
         "pages": 10,
         "changed_pages": [
-          9
+          3
         ],
         "bookmarks": 33
       },
@@ -634,24 +660,24 @@
         "path": "publications/acr/bas-relief.pdf",
         "pages": 10,
         "changed_pages": [
-          9
+          3
         ],
         "bookmarks": 33
       }
     ],
     "other_current_pdfs_preserved_by_digest": 38,
     "prior_overview_records": [
-      "records/deposit/565e772ef668d6494e43d794ce5c952e41683ae00b3b4947e85157decad21d9d/",
-      "records/deposit/2fa9dd1de186901b95f855343d778480039a7f164ba9486e9a81f8cc02435f10/",
-      "records/deposit/05c659fa6c1f010bf7c6b4d9670f79cdde3e4f0cf9342fcc5d475a0aeb2328d1/",
-      "records/deposit/59134708f99c68b291490551c4c7adcb59f2db46dd72eca13710744529110729/"
+      "records/deposit/9a5fe873558597625d8cf754a10ac3dcb3315fec12d35f4c941bee7e9c46d04b/",
+      "records/deposit/7a1543d4e0946e6ec2166b3d213df631a6fab49506986623bc8833a3da37de75/",
+      "records/deposit/2cb168625f91769c7a31ebaf15251d9add4aee648f390874654e2f0227e3f132/",
+      "records/deposit/936bcd9c23f0766a28308d388c81b62a5bda5f14bc190e0fffddff959796726f/"
     ],
     "website": {
       "address": "https://kirtusj.github.io/scarlett/scarlett/",
       "website_pages": 6,
       "public_source_files": 18,
       "unique_site_destinations_checked": 52,
-      "site_fragment_occurrences_checked": 27,
+      "site_fragment_occurrences_checked": 28,
       "heading_hierarchy_checked": true,
       "footer_notice": "© 2026 Scarlett. All rights reserved.",
       "footer_notice_pages": 6
@@ -1079,10 +1105,10 @@
       }
     },
     "prior_publication_records": [
-      "/scarlett/records/deposit/565e772ef668d6494e43d794ce5c952e41683ae00b3b4947e85157decad21d9d/",
-      "/scarlett/records/deposit/2fa9dd1de186901b95f855343d778480039a7f164ba9486e9a81f8cc02435f10/",
-      "/scarlett/records/deposit/05c659fa6c1f010bf7c6b4d9670f79cdde3e4f0cf9342fcc5d475a0aeb2328d1/",
-      "/scarlett/records/deposit/59134708f99c68b291490551c4c7adcb59f2db46dd72eca13710744529110729/"
+      "/scarlett/records/deposit/9a5fe873558597625d8cf754a10ac3dcb3315fec12d35f4c941bee7e9c46d04b/",
+      "/scarlett/records/deposit/7a1543d4e0946e6ec2166b3d213df631a6fab49506986623bc8833a3da37de75/",
+      "/scarlett/records/deposit/2cb168625f91769c7a31ebaf15251d9add4aee648f390874654e2f0227e3f132/",
+      "/scarlett/records/deposit/936bcd9c23f0766a28308d388c81b62a5bda5f14bc190e0fffddff959796726f/"
     ],
     "west_hall_exercise": {
       "downloads": [
@@ -1306,25 +1332,27 @@
       }
     },
     "archive_record_notices": {
-      "permanent_pages": 306,
-      "files": 368,
+      "permanent_pages": 310,
+      "files": 372,
       "shared_pages": 22,
       "file_notice_links": 320
     },
     "download_collection_checks": {
       "colour": {
         "pdf_count": 21,
-        "zip_sha256": "36986b477a484ca33a0399193706dee9953f48cba5c4a7508e2a595dae17764a",
+        "zip_sha256": "e058b1721167ef7ec4c4d80f66e7ed256206ccb3cb0399c202befc01f188cbb0",
         "printed_page_links": 542,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/colour-collection.zip.sha256",
-        "gnu_checks": 21
+        "gnu_checks": 21,
+        "method_source_checks": 6
       },
       "bas-relief": {
         "pdf_count": 21,
-        "zip_sha256": "709f22831e05185b045fb8a8932f77a1e11c3b0187636df23a79aee122acef7c",
+        "zip_sha256": "6bfb650fbd672dc6eb1321e1f96e928972cb00c3c32c7c3139f8af8ff4b19100",
         "printed_page_links": 542,
         "checksum_url": "https://kirtusj.github.io/scarlett/publications/documents/collections/bas-relief-collection.zip.sha256",
-        "gnu_checks": 21
+        "gnu_checks": 21,
+        "method_source_checks": 6
       }
     },
     "offline_browser_checks": {
@@ -1357,14 +1385,14 @@
     },
     "pdf_links_to_portal": {
       "current_pdfs": 42,
-      "annotation_occurrences": 502,
-      "unique_destinations": 123,
+      "annotation_occurrences": 508,
+      "unique_destinations": 124,
       "unresolved": 0
     },
     "citation_lookup": {
-      "registered_digests_checked": 410,
+      "registered_digests_checked": 414,
       "current": 42,
-      "archived": 368,
+      "archived": 372,
       "malformed_inputs": 5,
       "unregistered_digest_rejected": true,
       "uppercase_and_outer_spaces_accepted": true,
@@ -1374,10 +1402,7 @@
       "narrow_width": 320
     },
     "offline_exhibit_rows": {
-      "collections": [
-        "colour",
-        "bas-relief"
-      ],
+      "collections": 2,
       "printed_rows_checked_against_pdf": 30,
       "out_of_range_controls_rejected": 2
     },
@@ -1388,6 +1413,82 @@
       "print_treatments_per_row": 2,
       "no_script_keyboard_destination": "D1",
       "core_tier_lookup_preserved": true
+    },
+    "offline_method_sources": {
+      "verified_sources_per_collection": 6,
+      "collections_checked": 2,
+      "corruption_controls_rejected": [
+        "changed_core_rehashed",
+        "changed_supplement",
+        "missing_notice",
+        "incorrect_checksum_list"
+      ],
+      "method_source_deposit": {
+        "deposit_files": 45,
+        "historical_files": 58,
+        "historical_files_present": 24,
+        "historical_files_outside_deposit": 34
+      },
+      "offline_browser": {
+        "colour": {
+          "sources": [
+            {
+              "file": "MODULES/01_Core/SOURCE/Specification.md",
+              "delivery": "opened"
+            },
+            {
+              "file": "SUPPLEMENTS/Core_Conditional/Command_Interface.md",
+              "delivery": "opened"
+            },
+            {
+              "file": "SUPPLEMENTS/Core_Conditional/Methods_Catalog.md",
+              "delivery": "opened"
+            },
+            {
+              "file": "SUPPLEMENTS/Core_Conditional/Record_Contracts.md",
+              "delivery": "opened"
+            },
+            {
+              "file": "RELEASE/Core_Descriptor.json",
+              "delivery": "opened"
+            },
+            {
+              "file": "NOTICE.md",
+              "delivery": "opened"
+            }
+          ],
+          "external_requests": 0
+        },
+        "bas-relief": {
+          "sources": [
+            {
+              "file": "MODULES/01_Core/SOURCE/Specification.md",
+              "delivery": "opened"
+            },
+            {
+              "file": "SUPPLEMENTS/Core_Conditional/Command_Interface.md",
+              "delivery": "opened"
+            },
+            {
+              "file": "SUPPLEMENTS/Core_Conditional/Methods_Catalog.md",
+              "delivery": "opened"
+            },
+            {
+              "file": "SUPPLEMENTS/Core_Conditional/Record_Contracts.md",
+              "delivery": "opened"
+            },
+            {
+              "file": "RELEASE/Core_Descriptor.json",
+              "delivery": "opened"
+            },
+            {
+              "file": "NOTICE.md",
+              "delivery": "opened"
+            }
+          ],
+          "external_requests": 0
+        }
+      }
     }
   }
 }
