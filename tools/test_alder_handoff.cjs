@@ -21,6 +21,24 @@ test('Alder Span handoffs distinguish findings, citations and decision authority
     const folder = path.join(__dirname, '../docs/alder-span');
     for (const [id, file, finding, stations] of trials) {
       await page.goto(pathToFileURL(path.join(folder, file)).href);
+      const record = JSON.parse(await fs.readFile(path.join(folder, 'packets', id.toLowerCase(), 'record.json'), 'utf8'));
+      for (const view of ['detail', 'axon']) {
+        await page.locator('[data-view=' + view + ']').click();
+        for (const row of record.rows) {
+          const pin = page.locator('#pins [data-station=' + row.station + ']');
+          await pin.click();
+          assert.equal(await pin.getAttribute('aria-pressed'), 'true');
+          assert.equal(await page.locator('#row').innerText(), row.row_id);
+          assert.equal(await page.locator('#station-title').innerText(), row.location);
+          const mm = tenths => (tenths / 10).toFixed(1);
+          const low = mm(row.opening_tenths_mm - row.allowance_tenths_mm);
+          const high = mm(row.opening_tenths_mm + row.allowance_tenths_mm);
+          assert.equal(await page.locator('#bounds').innerText(), low + '\u2013' + high + ' mm');
+          const mismatch = row.configuration !== record.required_configuration;
+          assert.equal(await page.locator('#conf').innerText(), row.configuration +
+            (mismatch ? ' \u00b7 review requires ' + record.required_configuration : ''));
+        }
+      }
       await page.locator('[name=finding][value=' + finding + ']').check();
       const cite = station => page.locator('[name=cite][value=' + station + ']');
       await cite('W').check();
@@ -48,7 +66,6 @@ test('Alder Span handoffs distinguish findings, citations and decision authority
       assert.deepEqual(handoff.latest_submission.stations, stations);
       assert.equal(handoff.reference_finding, finding);
       assert.deepEqual(handoff.reference_decisive_rows, stations.map(s => id + '-' + s));
-      const record = JSON.parse(await fs.readFile(path.join(folder, 'packets', id.toLowerCase(), 'record.json'), 'utf8'));
       assert.deepEqual(handoff.admitted_log, record.rows.map(row => ({
         ...row, applicable: row.configuration === record.required_configuration,
       })));
