@@ -67,3 +67,29 @@ test('North Quay exports the selected bytes, reference custody and reader judgme
     await browser.close();
   }
 });
+test('the follow-up briefing supplies different bytes and a sender-only reference', async () => {
+  const { fileURLToPath } = require('node:url');
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage({ offline: true });
+    const folder = path.join(__dirname, '../docs/north-quay');
+    await page.goto(pathToFileURL(path.join(folder, 'briefing.html')).href);
+    const exercise = page.locator('#sender-note-mismatch');
+    const [file, note] = await exercise.locator('a[download]').evaluateAll(links => links.map(a => a.href));
+    const bytes = await fs.readFile(fileURLToPath(file));
+    const reference = JSON.parse(await fs.readFile(fileURLToPath(note), 'utf8'));
+    const observed = hash(bytes);
+    assert.equal(bytes.toString('hex'), '6162630a');
+    assert.equal(reference.record_id, 'NOTE-17');
+    assert.equal(reference.source, 'Note enclosed with the file');
+    assert.notEqual(observed, reference.expected_sha256);
+    const key = exercise.locator('details');
+    assert.equal(await key.evaluate(node => node.open), false);
+    await key.locator('summary').click();
+    assert.deepEqual(await key.locator('code').allTextContents(),
+      [observed.slice(0, 8), reference.expected_sha256.slice(0, 8)]);
+    assert.match(await key.innerText(), /publisher claim remains unresolved/);
+  } finally {
+    await browser.close();
+  }
+});
