@@ -60,3 +60,43 @@ test('one pending pair changes feasibility while the original appointment decisi
     await browser.close();
   }
 });
+test('the linked-eligibility exercise has full coverage in every allowed world and no common assignment', async () => {
+  const folder = path.join(__dirname, '../docs/meridian');
+  const original = JSON.parse(await fs.readFile(path.join(folder, 'records/mr-03/register.json'), 'utf8'));
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage({ offline: true });
+    await page.goto(pathToFileURL(path.join(folder, 'briefing.html')).href);
+    const key = page.locator('#linked-eligibility details');
+    assert.equal(await key.evaluate(node => node.open), false);
+    await key.locator('summary').click();
+    const table = await key.locator('tbody tr').evaluateAll(rows =>
+      rows.map(row => [...row.cells].map(cell => cell.textContent.trim())));
+    assert.deepEqual(table.map(row => row[0]), ['Birch–Noor', 'Cedar–Noor']);
+    const solutions = [];
+    for (const [pair, ...cells] of table) {
+      const count = Number(cells.pop());
+      const valid = new Set();
+      function extend(chosen) {
+        const i = chosen.length;
+        if (i === original.papers.length) {
+          valid.add(JSON.stringify(chosen));
+          return;
+        }
+        const paper = original.papers[i];
+        original.reviewers.forEach((reviewer, j) => {
+          const linked = reviewer === 'Noor' && ['Birch', 'Cedar'].includes(paper);
+          const allowed = linked ? pair === paper + '–Noor' : original.matrix[i][j] === 'eligible';
+          if (allowed && !chosen.includes(reviewer)) extend([...chosen, reviewer]);
+        });
+      }
+      extend([]);
+      assert.equal(valid.size, count);
+      assert.ok(valid.has(JSON.stringify(cells)), 'The displayed witness must work in this situation.');
+      solutions.push(valid);
+    }
+    assert.ok([...solutions[0]].every(mapping => !solutions[1].has(mapping)));
+  } finally {
+    await browser.close();
+  }
+});
