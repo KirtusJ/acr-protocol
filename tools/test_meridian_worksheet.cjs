@@ -100,3 +100,45 @@ test('the linked-eligibility exercise has full coverage in every allowed world a
     await browser.close();
   }
 });
+
+test('every manuscript group reports the distinct reviewers available in the issued register', async () => {
+  const folder = path.join(__dirname, '../docs/meridian');
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage({ offline: true });
+    for (const [id, file, worlds] of [
+      ['mr-01', 'index.html', [null]], ['mr-02', 'confirmed.html', [null]],
+      ['mr-03', 'pending.html', ['excluded', 'eligible']],
+    ]) {
+      const record = JSON.parse(await fs.readFile(path.join(folder, 'records', id, 'register.json'), 'utf8'));
+      await page.goto(pathToFileURL(path.join(folder, file)).href);
+      for (const world of worlds) {
+        if (world) await page.locator('[name=world][value=' + world + ']').check();
+        for (let mask = 0; mask < 2 ** record.papers.length; mask++) {
+          const names = new Set();
+          let size = 0;
+          for (const [i, paper] of record.papers.entries()) {
+            const selected = Boolean(mask & (1 << i));
+            await page.locator('#group').getByLabel(paper).setChecked(selected);
+            if (!selected) continue;
+            size++;
+            for (const [j, cell] of record.matrix[i].entries()) {
+              if (cell === 'eligible' || (cell === 'pending' && world === 'eligible')) names.add(record.reviewers[j]);
+            }
+          }
+          const finding = await page.locator('#count').innerText();
+          if (!size) {
+            assert.match(finding, /empty group has no shortage/);
+            continue;
+          }
+          const listed = record.reviewers.filter(name => names.has(name)).join(', ') || 'none';
+          assert.ok(finding.startsWith(size + (size === 1 ? ' manuscript' : ' manuscripts') + ' and ' +
+            names.size + (names.size === 1 ? ' eligible reviewer' : ' eligible reviewers') + ' (' + listed + ').'));
+          assert.match(finding, names.size < size ? /complete assignment is impossible/ : /Other groups may still have a shortage/);
+        }
+      }
+    }
+  } finally {
+    await browser.close();
+  }
+});
