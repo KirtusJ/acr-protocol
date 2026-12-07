@@ -5,6 +5,22 @@ from pathlib import Path
 from zipfile import ZipFile
 from build_north_quay_worksheets import generate
 
+# The three issued exercises stipulate custody; a digest cannot establish it.
+CUSTODY = {
+    "DR-17": (
+        "Publisher deposit register",
+        "The commission admits this extract from the publisher’s register, supplied by the "
+        "records custodian responsible for deposit NQ-17.",
+    ),
+    "NOTE-17": (
+        "Note enclosed with the file",
+        "The sender supplied this value with the enclosure. The publisher’s register is "
+        "unavailable to this reviewer, and the sender’s authority to speak for the publisher "
+        "has not been established.",
+    ),
+}
+
+
 def verify_north_quay(root):
     generate(check=True)
     control = bytes.fromhex("61 62 63")
@@ -25,6 +41,13 @@ def verify_north_quay(root):
             raise ValueError(f"{code}: digest comparison differs from the known control.")
         if ref["deposit"] != "NQ-17" or ref["evidence_cutoff"] != "2026-12-03T09:00:00Z":
             raise ValueError(f"{code}: deposit or cutoff differs.")
+        source, custody = CUSTODY[record]
+        if (ref.get("source"), ref.get("provenance")) != (source, custody):
+            raise ValueError(f"{code}: reference custody differs from the issued case.")
+        prefix = "reference.json is the comparison record for this packet. "
+        brief = (folder / "packet.txt").read_text(encoding="utf-8")
+        if [line for line in brief.splitlines() if line.startswith(prefix)] != [prefix + custody]:
+            raise ValueError(f"{code}: reviewer brief disagrees with the stipulated custody.")
         with ZipFile(folder / "reviewer-packet.zip") as archive:
             names = ["packet.txt", "received-copy.bin", "reference.json", "worksheet.html"]
             if sorted(archive.namelist()) != names:

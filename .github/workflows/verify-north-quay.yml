@@ -1,0 +1,31 @@
+name: Verify North Quay reference custody cases
+on:
+  push:
+    paths:
+      - 'docs/north-quay/**'
+      - 'tools/north_quay_templates/**'
+      - 'tools/build_north_quay_worksheets.py'
+      - 'tools/verify_north_quay.py'
+      - 'tools/test_north_quay.py'
+      - '.github/workflows/verify-north-quay.yml'
+  pull_request:
+    paths:
+      - 'docs/north-quay/**'
+      - 'tools/north_quay_templates/**'
+      - 'tools/build_north_quay_worksheets.py'
+      - 'tools/verify_north_quay.py'
+      - 'tools/test_north_quay.py'
+      - '.github/workflows/verify-north-quay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  north-quay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -B tools/verify_north_quay.py
+      - run: python3 -B -m unittest discover -s tools -p test_north_quay.py
