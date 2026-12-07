@@ -11,17 +11,35 @@ class PageRegister(HTMLParser):
         super().__init__()
         self.in_record=False
         self.data=''
-        self.cell=False
-        self.cells=[]
-    def handle_starttag(self,tag,attrs):
-        if tag=='script' and dict(attrs).get('id')=='register':self.in_record=True
-        if tag=='td':self.cell=True
-    def handle_endtag(self,tag):
-        if tag=='script':self.in_record=False
-        if tag=='td':self.cell=False
-    def handle_data(self,data):
-        if self.in_record:self.data+=data
-        if self.cell:self.cells.append(data)
+        self.rows = []
+        self.row = None
+        self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == 'script' and attrs.get('id') == 'register':
+            self.in_record = True
+        elif tag == 'tr':
+            self.row = []
+            self.rows.append(self.row)
+        elif tag in ('th', 'td') and self.row is not None:
+            self.cell = [tag, attrs.get('scope'), '']
+            self.row.append(self.cell)
+
+    def handle_endtag(self, tag):
+        if tag == 'script':
+            self.in_record = False
+        elif tag in ('th', 'td'):
+            self.cell = None
+        elif tag == 'tr':
+            self.row = None
+
+    def handle_data(self, data):
+        if self.in_record:
+            self.data += data
+        if self.cell is not None:
+            self.cell[2] += data
+
 
 def verify(folder):
     sys.path.insert(0,str(folder))
@@ -41,7 +59,12 @@ def verify(folder):
         assert s.index('Glossary for the review')<s.index('|N(S)|')
         assert record['case']==case and json.loads(parser.data)==record
         labels={'eligible':'Yes','excluded':'No','pending':'Pending'}
-        assert parser.cells==[labels[v] for row in record['matrix'] for v in row]
+        headings = [['th', 'col', name] for name in ['Paper', *record['reviewers']]]
+        expected_rows = [headings]
+        for paper, eligibility in zip(record['papers'], record['matrix'], strict=True):
+            expected_rows.append([['th', 'row', paper], *[['td', None, labels[v]] for v in eligibility]])
+        if parser.rows != expected_rows:
+            raise ValueError(f'{case}: visible eligibility table differs from the source register.')
         rows=list(csv.reader((path/'eligibility.csv').read_text().splitlines()))
         assert rows[1:]==[[paper,person,v] for paper,line in zip(record['papers'],record['matrix']) for person,v in zip(record['reviewers'],line)]
         with ZipFile(path/'reviewer-packet.zip') as z:
