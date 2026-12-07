@@ -8,6 +8,14 @@ from zipfile import ZipFile
 
 def read_packet(folder):
     record=json.loads((folder/'record.json').read_bytes())
+    commission = (folder / 'commission.txt').read_text(encoding='utf8')
+    heading = 'Counts and service deadline'
+    sections = commission.split('\n\n')
+    paragraph, = [section for section in sections if section.startswith(heading + '\n')]
+    scope = record['scope']
+    definitions = ' '.join(scope[field] for field in ('outcome', 'denominator', 'missing'))
+    if paragraph != heading + '\n' + definitions:
+        raise ValueError(f"{record['case']}: register definitions differ from the issued commission.")
     with (folder/'counts.csv').open(newline='',encoding='utf8') as f:
         rows=list(csv.DictReader(f))
     for row in rows:
