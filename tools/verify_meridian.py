@@ -56,3 +56,8 @@ def verify(folder):
         assert set(z.namelist())==expected_files
         for n in expected_files:assert z.read(n)==(folder/n).read_bytes()
     return results
+
+
+if __name__ == '__main__':
+    for result in verify(Path(__file__).resolve().parents[1] / 'docs/meridian'):
+        print(result['case'], result['finding'])
