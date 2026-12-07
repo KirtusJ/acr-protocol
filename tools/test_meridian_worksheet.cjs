@@ -1,0 +1,62 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const { pathToFileURL } = require('node:url');
+const { test } = require('node:test');
+const { chromium } = require('playwright');
+
+test('one pending pair changes feasibility while the original appointment decision remains open', async () => {
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage({ offline: true });
+    const folder = path.join(__dirname, '../docs/meridian');
+    await page.goto(pathToFileURL(path.join(folder, 'pending.html')).href);
+    const group = ['Atlas', 'Birch', 'Cedar'];
+    for (const paper of group) await page.locator('#group').getByLabel(paper).check();
+    const proposal = { Atlas: 'Jules', Birch: 'Imani', Cedar: 'Noor', Delta: 'Ravi' };
+    const assign = paper => page.locator('#assignment').getByLabel(paper);
+    for (const [paper, name] of Object.entries(proposal)) await assign(paper).selectOption(name);
+    assert.match(await page.locator('#count').innerText(), /3 manuscripts and 2 eligible reviewers \(Imani, Jules\)/);
+    assert.match(await page.locator('#pairs').innerText(), /Noor is ineligible for Cedar/);
+    await page.locator('#verdict').selectOption('REFUTED_IN_SCOPE');
+    await page.locator('#reason').fill('Three manuscripts have only two available reviewers when the pending pair is excluded.');
+    await page.locator('#review button[type=submit]').click();
+    assert.match(await page.locator('#feedback').innerText(), /differs from the reference/);
+
+    await page.locator('[name=world][value=eligible]').check();
+    assert.equal(await page.locator('#download').isVisible(), false);
+    assert.match(await page.locator('#count').innerText(), /3 manuscripts and 3 eligible reviewers \(Imani, Jules, Noor\)/);
+    assert.match(await page.locator('#pairs').innerText(), /proves feasibility in this completion/);
+    await assign('Delta').selectOption('Noor');
+    assert.match(await page.locator('#pairs').innerText(), /Noor is assigned to more than one paper/);
+    await assign('Delta').selectOption('Ravi');
+    await page.locator('#verdict').selectOption('NOT_IDENTIFIED_IN_SCOPE');
+    await page.locator('#reason').fill('The shortage and the complete assignment are both compatible with the recorded pending pair.');
+    await page.locator('#review button[type=submit]').click();
+    assert.match(await page.locator('#feedback').innerText(), /agrees with the reference/);
+    const ready = page.waitForEvent('download');
+    await page.locator('#download').click();
+    const download = await ready;
+    const receipt = JSON.parse(await fs.readFile(await download.path(), 'utf8'));
+    const original = JSON.parse(await fs.readFile(path.join(folder, 'records/mr-03/register.json'), 'utf8'));
+    assert.deepEqual(receipt.source_register, original);
+    assert.equal(receipt.attempts, 2);
+    assert.equal(receipt.first_submission.finding, 'REFUTED_IN_SCOPE');
+    assert.equal(receipt.latest_submission.finding, 'NOT_IDENTIFIED_IN_SCOPE');
+    for (const [submission, assumption, names] of [
+      [receipt.first_submission, 'excluded', ['Imani', 'Jules']],
+      [receipt.latest_submission, 'eligible', ['Imani', 'Jules', 'Noor']],
+    ]) {
+      assert.deepEqual(submission.exploration, {
+        assumption_for_pending: assumption, group, distinct_eligible_reviewers: names, proposal,
+      });
+    }
+    assert.equal(receipt.reference_finding, 'NOT_IDENTIFIED_IN_SCOPE');
+    assert.equal(receipt.decision_owner, original.owner);
+    assert.equal(receipt.appointments_authorized, null);
+  } finally {
+    await browser.close();
+  }
+});
