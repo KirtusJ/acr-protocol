@@ -62,6 +62,34 @@ test('WH-03 preserves the authority error even when every machine check passes',
   }
 });
 
+test('WH-03 scores the finding independently of citation coverage and placement', async () => {
+  const published = JSON.parse(await fs.readFile(path.join(folder, 'wh-03-worked-assessment.json'), 'utf8'));
+  const response = JSON.parse(published.response_as_entered);
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage({ offline: true });
+    await page.goto(pathToFileURL(path.join(folder, 'worksheet.html')).href);
+    await page.locator('#assigned').selectOption('WH-03');
+    for (const [placement, rows, passes] of [
+      ['M2', ['C17'], [true, false, true]],
+      ['M3', ['C18'], [true, true, false]],
+      ['M3', ['C17', 'C99'], [true, true, false]],
+      ['M3', ['C17', 'C17', 'C18'], [true, true, true]],
+    ]) {
+      const entered = JSON.stringify({ ...response, placement_row: placement, check_rows: rows });
+      await page.locator('#response').fill(entered);
+      await page.locator('button[type=submit]').click();
+      const saved = await exported(page, '#save');
+      assert.deepEqual(saved.record_checks.map(check => check.pass), passes);
+      assert.equal(saved.response_as_entered, entered);
+      assert.equal(saved.assessment_progress.recorded, 0);
+      assert.equal(saved.assessor_judgments.reasoning, 'Unassessed');
+    }
+  } finally {
+    await browser.close();
+  }
+});
+
 test('reader evidence sheets present exactly the claim, access limits and rows in each issued packet', async () => {
   const { fileURLToPath } = require('node:url');
   const docs = path.resolve(__dirname, '../docs');
