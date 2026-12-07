@@ -52,6 +52,30 @@ class TrialControls(unittest.TestCase):
             for field in ('exception_closure','containment_retirement','shipment_release','recurrence_estimate'):
                 self.assertIsNone(result[field])
 
+    def test_conflicting_repeat_at_the_cutoff_on_the_issued_trial(self):
+        path = Path(__file__).parent / 'packets/fd-01/record.json'
+        for when, separate_failure, finding, conflicts in [
+            ('2026-12-03T11:00:00Z', False, 'UNRESOLVED', 1),
+            ('2026-12-03T11:00:01Z', False, 'SUPPORTED_IN_SCOPE', 0),
+            ('2026-12-03T11:00:00Z', True, 'REFUTED_IN_SCOPE', 1),
+        ]:
+            record = json.loads(path.read_bytes())
+            rows = record['observations']
+            by_specimen = {row['specimen_id']: row for row in rows}
+            if separate_failure:
+                by_specimen['T17-NC-1']['observed_address'] = '81 Willow Lane'
+            repeat = dict(by_specimen['T17-SF-1'], evidence_id='REPEAT',
+                          inspector='Second inspector', inspected_at=when,
+                          observed_address='81 Willow Lane')
+            for order in itertools.permutations([*rows, repeat]):
+                result = assess(dict(record, observations=list(order)))
+                with self.subTest(when=when, separate_failure=separate_failure,
+                                  order=[row['evidence_id'] for row in order]):
+                    self.assertEqual(result['finding'], finding)
+                    self.assertEqual(result['coverage']['routes_with_first_print_observation'], 4)
+                    self.assertEqual(result['coverage']['conflicting'], conflicts)
+                    self.assertIsNone(result['shipment_release'])
+
     def test_one_extra_inspection_is_not_a_fourth_route(self):
         r=full()
         r['observations'][3]=dict(r['observations'][2],evidence_id='extra')
