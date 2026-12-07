@@ -36,6 +36,8 @@ def audit(base):
         code=f'LS-{i:02}';record,rows=read_packet(base/code.lower())
         assert record['case']==code and record['owner']=='Service director'
         assert [(rows[m,s]['eligible'],rows[m,s]['unknown']) for m,s in [('April','routine'),('April','complex'),('May','routine')]]==[(100,0),(20,0),(110 if i==2 else 20,0)]
+        if rows['May','complex']['eligible'] != (10 if code == 'LS-02' else 100):
+            raise ValueError(f'{code}: May complex denominator differs from the published cohort.')
         assert rows['May','complex']['unknown']==(15 if i==3 else 0)
         ref=fixed(rows,'April',0);assert ref==74
         candidates=[]
@@ -61,3 +63,8 @@ def verify(root):
         assert set(z.namelist())==files
         for n in files:assert z.read(n)==(root/n).read_bytes()
     return result
+
+
+if __name__ == '__main__':
+    for result in verify(Path(__file__).resolve().parents[1] / 'docs/linden'):
+        print(result['case'], result['finding'])
