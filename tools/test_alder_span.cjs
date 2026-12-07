@@ -51,3 +51,23 @@ test('configuration and interval endpoints at all three stations', () => {
     assert.deepEqual(assess(packet), { finding, decisive: decisive.map(row => row.id), statuses: expected });
   }
 });
+
+test('an absent or ambiguous station leaves a gap while a separate definite failure still refutes', () => {
+  for (const gap of ['absent', 'duplicate']) {
+    for (const eastOpening of [194, 195, 205]) {
+      const packet = structuredClone(baseline);
+      const middle = packet.rows.find(row => row.station === 'M');
+      if (gap === 'absent') packet.rows = packet.rows.filter(row => row !== middle);
+      else packet.rows.push({ ...middle, opening_tenths_mm: 190 });
+      packet.rows.find(row => row.station === 'E').opening_tenths_mm = eastOpening;
+      const expected = eastOpening === 194
+        ? ['REFUTED_IN_SCOPE', ['E']]
+        : ['UNRESOLVED', eastOpening === 195 ? ['M', 'E'] : ['M']];
+      for (const rows of [packet.rows, [...packet.rows].reverse()]) {
+        const result = assess({ ...packet, rows });
+        assert.equal(result.statuses.find(row => row.id === 'M').status, 'unavailable');
+        assert.deepEqual([result.finding, result.decisive], expected);
+      }
+    }
+  }
+});
