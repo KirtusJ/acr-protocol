@@ -113,6 +113,22 @@ test('the hosted case identifies the issued reference and preserves the first fi
       assert.deepEqual(await source.locator('dd').allInnerTexts(), [
         'Download received-copy.bin', recordId+' · '+record.source, record.provenance, record.expected_sha256,
       ]);
+      // Keep the file, record ID and expected digest fixed while varying access and custody.
+      if (slug === 'nq-03') {
+        const referenceUrl = '**/nq-03/reference.json';
+        const changedSource = { ...record, source: 'Publisher deposit register' };
+        for (const [response, message] of [
+          [{ status: 503, body: '' }, 'The assigned file could not be read.'],
+          [{ json: changedSource }, 'The retrieved reference differs from the record issued with this case.'],
+        ]) {
+          await page.route(referenceUrl, route => route.fulfill(response), { times: 1 });
+          await page.locator('#calculate').click();
+          await page.getByText(message, { exact: false }).waitFor();
+          assert.equal(await page.locator('#finding-form').isVisible(), false);
+          assert.equal(await page.locator('#export').isVisible(), false);
+          assert.equal(await page.locator('#calculate').isEnabled(), true);
+        }
+      }
       await page.locator('#calculate').click();
       await page.locator('#finding-form').waitFor();
       assert.match(await page.locator('#measurement').innerText(), new RegExp(hash(bytes)));
