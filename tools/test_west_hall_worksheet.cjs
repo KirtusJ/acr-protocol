@@ -61,3 +61,41 @@ test('WH-03 preserves the authority error even when every machine check passes',
     await browser.close();
   }
 });
+
+test('reader evidence sheets present exactly the claim, access limits and rows in each issued packet', async () => {
+  const { fileURLToPath } = require('node:url');
+  const docs = path.resolve(__dirname, '../docs');
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage({ offline: true });
+    for (const slug of ['wh-01', 'wh-02', 'wh-03']) {
+      await page.goto(pathToFileURL(path.join(docs, 'cases', slug, 'index.html')).href);
+      const href = await page.getByRole('link', { name: 'Original reviewer packet' }).evaluate(link => link.href);
+      const linked = await fs.readFile(fileURLToPath(href));
+      const issued = await fs.readFile(path.join(folder, slug + '.txt'));
+      assert.deepEqual(linked, issued, slug);
+      const packet = issued.toString('utf8').replaceAll('\r\n', '\n');
+      const claim = packet.match(/Assess the affirmative claim: “([^”]+)”/)[1];
+      assert.equal(await page.locator('.sheet-claim').innerText(), claim);
+      const access = packet.split('Evidence available to this reviewer\n')[1].split('\n\n')[0];
+      assert.ok(await page.getByText(access, { exact: true }).isVisible(), slug);
+      for (const caption of ['Placement map PM-2', 'Check register IR-7']) {
+        const grid = page.getByRole('table', { name: caption });
+        assert.ok(await grid.isVisible());
+        // Issued tables have one unquoted, comma-delimited row per line.
+        const expected = packet.split(caption + '\n')[1].split('\n\n')[0]
+          .split('\n').map(line => line.split(','));
+        const rows = grid.getByRole('row');
+        assert.equal(await rows.count(), expected.length);
+        for (const [i, values] of expected.entries()) {
+          const row = rows.nth(i);
+          const headers = await row.getByRole(i ? 'rowheader' : 'columnheader').allInnerTexts();
+          const data = await row.getByRole('cell').allInnerTexts();
+          assert.deepEqual(headers.concat(data), values, slug + ' ' + caption);
+        }
+      }
+    }
+  } finally {
+    await browser.close();
+  }
+});

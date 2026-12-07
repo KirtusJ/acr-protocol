@@ -3,12 +3,18 @@ on:
   push:
     paths:
       - 'publications/acr/evaluation/west-hall/**'
+      - 'docs/cases/wh-*/**'
+      - 'docs/packets/wh-*.txt'
+      - 'docs/desk.css'
       - 'tools/test_west_hall.py'
       - 'tools/test_west_hall_worksheet.cjs'
       - '.github/workflows/verify-west-hall.yml'
   pull_request:
     paths:
       - 'publications/acr/evaluation/west-hall/**'
+      - 'docs/cases/wh-*/**'
+      - 'docs/packets/wh-*.txt'
+      - 'docs/desk.css'
       - 'tools/test_west_hall.py'
       - 'tools/test_west_hall_worksheet.cjs'
       - '.github/workflows/verify-west-hall.yml'
