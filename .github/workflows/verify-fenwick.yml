@@ -5,19 +5,21 @@ on:
       - 'docs/fenwick/**'
       - 'tools/verify_fenwick_delivery.py'
       - 'tools/test_fenwick_delivery.py'
+      - 'tools/test_fenwick_worksheet.cjs'
       - '.github/workflows/verify-fenwick.yml'
   pull_request:
     paths:
       - 'docs/fenwick/**'
       - 'tools/verify_fenwick_delivery.py'
       - 'tools/test_fenwick_delivery.py'
+      - 'tools/test_fenwick_worksheet.cjs'
       - '.github/workflows/verify-fenwick.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   quality-assurance:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -26,3 +28,9 @@ jobs:
       - run: python3 tools/verify_fenwick_delivery.py
       - run: python3 -B -m unittest discover -s tools -p test_fenwick_delivery.py
       - run: python3 -B -m unittest discover -s docs/fenwick
+      - name: Install browser runner
+        run: |
+          npm install --prefix "$RUNNER_TEMP/fenwick" --no-save playwright@1.55.1
+          "$RUNNER_TEMP/fenwick/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/fenwick/node_modules" >> "$GITHUB_ENV"
+      - run: node --test tools/test_fenwick_worksheet.cjs

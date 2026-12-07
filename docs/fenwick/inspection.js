@@ -3,8 +3,20 @@
   const get=id=>document.getElementById(id);
   const q=JSON.parse(get('case-record').textContent);
   const routeKey=r=>r.desk+'-'+r.mode;
+  const trialStart=Date.parse(q.trial_start), cutoff=Date.parse(q.cutoff);
+  function instant(text){
+    return /(?:Z|[+-]\d{2}:\d{2})$/i.test(text) ? Date.parse(text) : NaN;
+  }
+  function inWindow(text){
+    const time=instant(text);
+    return time>=trialStart && time<=cutoff;
+  }
+  function utcLabel(text){
+    const time=instant(text);
+    return Number.isFinite(time) ? new Date(time).toISOString().slice(11,16)+' UTC' : 'Time unavailable';
+  }
   function firstEvidence(route){
-    return q.observations.filter(o=>o.desk===route.desk && o.mode===route.mode && o.stage==='first' && o.specimen_id===route.first_specimen_id && o.trial===q.trial && o.configuration===q.configuration && o.inspected_at>=q.trial_start && o.inspected_at<=q.cutoff);
+    return q.observations.filter(o=>o.desk===route.desk && o.mode===route.mode && o.stage==='first' && o.specimen_id===route.first_specimen_id && o.trial===q.trial && o.configuration===q.configuration && inWindow(o.inspected_at));
   }
   const coverage=q.required_routes.map(route=>{
     const rows=firstEvidence(route);
@@ -35,7 +47,7 @@
     });
     for(const [id,observations] of bySpecimen){
       box.append(node('p','Observed return address','stage'),node('p',[...new Set(observations.map(o=>o.observed_address))].join(' / '),'address'),node('p','Specimen '+id,'spec-id'));
-      box.append(node('p',observations.map(o=>o.evidence_id+' · '+o.inspector+' · '+o.inspected_at.slice(11,16)+' UTC').join(' / '),'inspectors'));
+      box.append(node('p',observations.map(o=>o.evidence_id+' · '+o.inspector+' · '+utcLabel(o.inspected_at)).join(' / '),'inspectors'));
     }
     return box;
   }
