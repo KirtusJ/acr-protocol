@@ -115,3 +115,24 @@ test('The digest covers a local session identifier and export content, without a
   assert.equal((await verifier.verify(copy,catalog)).ok,false);
   assert.throws(()=>engine.decide(receipt,'resume',catalog));
 });
+
+test('deleting one event from a deposited decision invalidates the renumbered receipt', async () => {
+  const { readFileSync } = require('node:fs');
+  const path = require('node:path');
+  const evidence = Object.fromEntries(Object.entries(rules.paths).map(([id, file]) => [
+    id, { path: file, sha256: createHash('sha256').update(readFileSync(path.join(__dirname, file))).digest('hex') },
+  ]));
+  for (const name of ['accepted', 'held', 'failed-boot-hold']) {
+    const deposited = require('./examples/' + name + '.json');
+    assert.equal((await verifier.verify(deposited, evidence)).ok, true, name);
+    for (const [index, event] of deposited.events.entries()) {
+      const amended = structuredClone(deposited);
+      delete amended.sha256;
+      amended.events.splice(index, 1);
+      amended.events.forEach((entry, i) => { entry.sequence = i + 1; });
+      amended.sha256 = await verifier.sha256(rules.stable(amended));
+      const result = await verifier.verify(amended, evidence);
+      assert.equal(result.ok, false, name + ': omitted ' + event.type + ' at ' + event.sequence);
+    }
+  }
+});
