@@ -35,6 +35,19 @@ test('Relay preserves story identity across the reorder for every initial select
         assert.ok((await observation.innerText()).includes('Requested: ' + text(selected) + '. Displayed: ' + text(shown) + '.'));
         assert.equal(await observation.getAttribute('data-result'),
           selected.join() === shown.join() ? 'match' : 'mismatch');
+
+        // Restoring the order can conceal the incident unless the earlier observation survives.
+        const initialEntry = await observation.innerText();
+        await page.locator('[data-feed="tie"]').click();
+        assert.deepEqual(await page.locator('[data-story]').evaluateAll(nodes => nodes.map(n => n.dataset.story)), stories);
+        await page.getByRole('button', { name: 'Record observation' }).click();
+        const history = page.locator('[data-result]');
+        assert.equal(await history.count(), 2);
+        assert.equal(await history.first().innerText(), initialEntry);
+        assert.equal(await history.last().getAttribute('data-result'), 'match');
+        const restored = await history.last().innerText();
+        assert.ok(restored.includes('After 2 feed updates'));
+        assert.ok(restored.includes('Requested: ' + text(selected) + '. Displayed: ' + text(selected) + '.'));
       }
     }
   } finally {
