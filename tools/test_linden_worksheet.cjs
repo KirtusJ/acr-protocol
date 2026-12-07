@@ -39,6 +39,15 @@ test('Linden distinguishes hypothetical completions from the finding exported fo
     await page.locator('#submit-review').click();
     assert.ok((await page.locator('#feedback').innerText()).includes('differs from the reference'));
 
+    // No completion of fifteen requests can realize any of these counts.
+    for (const invalid of ['', '-1', '9.5', '16']) {
+      await count.fill(invalid);
+      assert.equal(await save.isVisible(), false);
+      assert.equal(await page.locator('#view-title').innerText(), 'Assumption needs a whole count');
+      await page.locator('#submit-review').click();
+      assert.match(await page.locator('#feedback').innerText(), /Correct the assumed count/);
+      assert.equal(await save.isVisible(), false);
+    }
     await count.fill('10');
     assert.equal(await save.isVisible(), false);
     await page.locator('#finding').selectOption('NOT_IDENTIFIED_IN_SCOPE');
