@@ -7,6 +7,7 @@ on:
       - 'tools/build_north_quay_worksheets.py'
       - 'tools/verify_north_quay.py'
       - 'tools/test_north_quay.py'
+      - 'tools/test_north_quay_worksheet.cjs'
       - '.github/workflows/verify-north-quay.yml'
   pull_request:
     paths:
@@ -15,13 +16,14 @@ on:
       - 'tools/build_north_quay_worksheets.py'
       - 'tools/verify_north_quay.py'
       - 'tools/test_north_quay.py'
+      - 'tools/test_north_quay_worksheet.cjs'
       - '.github/workflows/verify-north-quay.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   north-quay:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -29,3 +31,9 @@ jobs:
           persist-credentials: false
       - run: python3 -B tools/verify_north_quay.py
       - run: python3 -B -m unittest discover -s tools -p test_north_quay.py
+      - name: Install browser runner
+        run: |
+          npm install --prefix "$RUNNER_TEMP/north_quay" --no-save playwright@1.55.1
+          "$RUNNER_TEMP/north_quay/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/north_quay/node_modules" >> "$GITHUB_ENV"
+      - run: node --test tools/test_north_quay_worksheet.cjs
