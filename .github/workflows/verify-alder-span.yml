@@ -1,0 +1,27 @@
+name: Verify Alder Span engineering cases
+on:
+  push:
+    paths:
+      - 'docs/alder-span/**'
+      - 'tools/verify_alder_span.py'
+      - 'tools/test_alder_span.cjs'
+      - '.github/workflows/verify-alder-span.yml'
+  pull_request:
+    paths:
+      - 'docs/alder-span/**'
+      - 'tools/verify_alder_span.py'
+      - 'tools/test_alder_span.cjs'
+      - '.github/workflows/verify-alder-span.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  engineering:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 tools/verify_alder_span.py
+      - run: node --test tools/test_alder_span.cjs
