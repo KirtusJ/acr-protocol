@@ -63,3 +63,49 @@ test('Linden distinguishes hypothetical completions from the finding exported fo
     await browser.close();
   }
 });
+
+test('the workload-mix answer key agrees with the four issued rows', async () => {
+  const { fileURLToPath } = require('node:url');
+  const folder = path.join(__dirname, '../docs/linden');
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage({ offline: true });
+    await page.goto(pathToFileURL(path.join(folder, 'briefing.html')).href);
+    const section = page.locator('#workload-mix');
+    const csv = await section.locator('a').evaluate(a => a.href);
+    const entries = (await fs.readFile(fileURLToPath(csv), 'utf8')).trim().split(/\r?\n/).slice(1);
+    const rates = new Map();
+    for (const entry of entries) {
+      const [, month, type, eligible, onTime] = entry.split(',');
+      rates.set(month + type, { eligible: Number(eligible), onTime: Number(onTime) });
+    }
+    const key = section.locator('details');
+    await key.locator('summary').click();
+    const rows = await key.locator('tbody tr').evaluateAll(items =>
+      items.map(row => [...row.cells].map(cell => parseFloat(cell.textContent))));
+    assert.deepEqual(rows.map(row => row[0]), [20, 60, 80, 100]);
+    function gain(share, unknownOnTime) {
+      let numerator = 0, denominator = 1;
+      for (const [type, weight] of [['routine', share], ['complex', 100 - share]]) {
+        const april = rates.get('April' + type), may = rates.get('May' + type);
+        const added = type === 'complex' ? unknownOnTime : 0;
+        const difference = (may.onTime + added) * april.eligible - april.onTime * may.eligible;
+        const divisor = april.eligible * may.eligible;
+        numerator = numerator * divisor + weight * difference * denominator;
+        denominator *= divisor;
+      }
+      return { points: numerator / denominator, meets: numerator >= 5 * denominator };
+    }
+    for (const [share, nine, ten] of rows) {
+      assert.equal(gain(share, 9).points, nine);
+      assert.equal(gain(share, 10).points, ten);
+    }
+    for (let share = 0; share <= 100; share++) {
+      for (let u = 0; u <= 15; u++) {
+        assert.equal(gain(share, u).meets, share === 100 || u >= 10);
+      }
+    }
+  } finally {
+    await browser.close();
+  }
+});
