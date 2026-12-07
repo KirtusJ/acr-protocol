@@ -93,3 +93,52 @@ test('the follow-up briefing supplies different bytes and a sender-only referenc
     await browser.close();
   }
 });
+
+test('the hosted case identifies the issued reference and preserves the first finding after correction', async () => {
+  const docs = path.join(__dirname, '../docs');
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage();
+    await page.route('https://desk.test/**', route => {
+      const pathname = new URL(route.request().url()).pathname;
+      return route.fulfill({ path: path.join(docs, pathname) });
+    });
+    for (const [slug, bytes, recordId, agrees, judgment] of cases) {
+      const folder = path.join(docs, 'north-quay', slug);
+      const record = JSON.parse(await fs.readFile(path.join(folder, 'reference.json'), 'utf8'));
+      const packet = await fs.readFile(path.join(folder, 'packet.txt'), 'utf8');
+      await page.goto(`https://desk.test/north-quay/${slug}/index.html`);
+      assert.equal(await page.locator('#claim').innerText(), packet.split(/Commission\r?\n/)[1].split(/\r?\n/)[0]);
+      const source = page.locator('dl.source').first();
+      assert.deepEqual(await source.locator('dd').allInnerTexts(), [
+        'Download received-copy.bin', recordId+' · '+record.source, record.provenance, record.expected_sha256,
+      ]);
+      await page.locator('#calculate').click();
+      await page.locator('#finding-form').waitFor();
+      assert.match(await page.locator('#measurement').innerText(), new RegExp(hash(bytes)));
+      const first = judgment === 'UNRESOLVED' ? 'SUPPORTED_IN_SCOPE' : 'UNRESOLVED';
+      await page.locator(`input[value="${first}"]`).check();
+      await page.locator('#reason').fill('Initial assessment.');
+      await page.getByRole('button', { name: 'Record the finding' }).click();
+      assert.match(await page.locator('#feedback').innerText(), /differs from the reference assessment/);
+
+      await page.locator(`input[value="${judgment}"]`).check();
+      assert.equal(await page.locator('#export').isVisible(), false);
+      await page.locator('#reason').fill('Rechecked the digest and the source of the reference.');
+      await page.getByRole('button', { name: 'Record the finding' }).click();
+      assert.match(await page.locator('#feedback').innerText(), /matches the reference assessment/);
+      const ready = page.waitForEvent('download');
+      await page.locator('#export').click();
+      const report = JSON.parse(await fs.readFile(await (await ready).path(), 'utf8'));
+      assert.equal(report.measurement.values_agree, agrees);
+      assert.equal(report.measurement.reference_source, record.source);
+      assert.equal(report.first_submission.finding, first);
+      assert.equal(report.first_submission.reason, 'Initial assessment.');
+      assert.equal(report.latest_submission.finding, judgment);
+      assert.equal(report.attempts, 2);
+      assert.equal(report.release_decision, null);
+    }
+  } finally {
+    await browser.close();
+  }
+});
