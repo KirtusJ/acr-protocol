@@ -90,6 +90,41 @@ test('WH-03 scores the finding independently of citation coverage and placement'
   }
 });
 
+test('an unscored record preserves the assigned packet and the response exactly as entered', async () => {
+  const example = JSON.parse(await fs.readFile(path.join(folder, 'wh-03-worked-assessment.json'), 'utf8'));
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage({ offline: true });
+    await page.goto(pathToFileURL(path.join(folder, 'worksheet.html')).href);
+    await page.locator('#assigned').selectOption('WH-03');
+    await page.locator('#response').fill(example.response_as_entered);
+    await page.locator('button[type=submit]').click();
+    await page.locator('#scope-rating').selectOption('Meets the criterion');
+    await page.locator('#assigned').selectOption('WH-02');
+    const { createHash } = require('node:crypto');
+    const packet = await fs.readFile(path.join(folder, 'wh-02.txt'));
+    for (const [raw, status] of [
+      [example.response_as_entered, 'Assignment mismatch'],
+      ['  {unfinished', 'Format failure'],
+      ['', 'No response'],
+    ]) {
+      await page.locator('#response').fill(raw);
+      await page.locator('button[type=submit]').click();
+      assert.ok(await page.locator('#save').isDisabled());
+      const receipt = await exported(page, '#unscored');
+      assert.equal(receipt.assigned_packet, 'WH-02');
+      assert.equal(receipt.packet_sha256, createHash('sha256').update(packet).digest('hex'));
+      assert.equal(receipt.response_as_entered, raw);
+      assert.equal(receipt.response_status, status);
+      assert.deepEqual(receipt.assessment_progress,
+        { status: 'Unscored', recorded: 0, required: 3, criteria_met: 0, criteria_missed: 0 });
+      assert.equal(Object.hasOwn(receipt, 'record_checks'), false);
+    }
+  } finally {
+    await browser.close();
+  }
+});
+
 test('reader evidence sheets present exactly the claim, access limits and rows in each issued packet', async () => {
   const { fileURLToPath } = require('node:url');
   const docs = path.resolve(__dirname, '../docs');
