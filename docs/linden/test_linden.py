@@ -48,6 +48,23 @@ class LindenControls(unittest.TestCase):
                 ar,ac,mr,mc = resolved
                 self.assertEqual(30*(mr-ar) + 20*(mc-ac),change)
 
+    def test_unequal_strata_with_unknown_outcomes_in_both_months(self):
+        # April has 3 routine and 10 complex requests; May has 12 and 5.
+        cells = [(2, 0, 1), (2, 6, 2), (9, 2, 1), (1, 3, 1)]
+        result = assess(fixture(cells))
+        pooled, fixed = [], []
+        for a, b, c, d in product(range(2), range(3), range(2), range(2)):
+            ar, ac, mr, mc = 2+a, 2+b, 9+c, 1+d
+            pooled.append(100 * (Fraction(mr+mc, 17) - Fraction(ar+ac, 13)))
+            fixed.append(60 * (Fraction(mr, 12) - Fraction(ar, 3))
+                         + 40 * (Fraction(mc, 5) - Fraction(ac, 10)))
+        for name, changes in [('pooled_change_pp', pooled), ('fixed_mix_change_pp', fixed)]:
+            self.assertEqual(result[name], {'lower': str(min(changes)), 'upper': str(max(changes))})
+        self.assertGreater(min(pooled), 0)
+        self.assertLess(min(fixed), 0)
+        self.assertGreater(max(fixed), 5)
+        self.assertEqual(result['finding'], 'NOT_IDENTIFIED_IN_SCOPE')
+
     def test_pooling_reverses_the_comparison(self):
         res = assess(fixture([(90,10,0),(10,10,0),(19,1,0),(60,40,0)]))
         self.assertEqual(Fraction(res['pooled_change_pp']['lower']), Fraction(-35,2))
