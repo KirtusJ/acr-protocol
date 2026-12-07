@@ -67,45 +67,59 @@ test('North Quay exports the selected bytes, reference custody and reader judgme
     await browser.close();
   }
 });
-test('replacing an enclosure during a read preserves the newer comparison', async () => {
-  const folder = path.join(__dirname, '../docs/north-quay/nq-01');
-  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
-  try {
-    const page = await browser.newPage({ offline: true });
-    await page.addInitScript(() => {
-      const read = File.prototype.arrayBuffer;
-      File.prototype.arrayBuffer = async function () {
-        if (this.name === 'original.bin') {
-          await new Promise(resolve => { window.releaseOriginal = resolve; });
-          throw new Error('The earlier read failed.');
-        }
-        return read.call(this);
-      };
-    });
-    await page.goto(pathToFileURL(path.join(folder, 'worksheet.html')).href);
-    const enclosure = page.locator('#enclosure');
-    await enclosure.setInputFiles({ name: 'original.bin', mimeType: 'application/octet-stream', buffer: Buffer.from('abc') });
-    await page.locator('#reference').setInputFiles(path.join(folder, 'reference.json'));
-    await page.locator('#calculate').click();
-    await page.waitForFunction(() => typeof window.releaseOriginal === 'function');
-    await enclosure.setInputFiles({ name: 'replacement.bin', mimeType: 'application/octet-stream', buffer: Buffer.from('abc\n') });
-    await page.locator('#calculate').click();
-    await page.locator('#assessment').waitFor();
-    await page.evaluate(() => { window.releaseOriginal(); });
-    assert.equal(await page.locator('#status').innerText(), 'Comparison recorded for the selected files.');
-    assert.equal(await page.locator('#calculate').isDisabled(), true);
-    await page.locator('#finding').selectOption('REFUTED_IN_SCOPE');
-    await page.locator('#reason').fill('The replacement file includes an extra newline.');
-    const ready = page.waitForEvent('download');
-    await page.locator('#save').click();
-    const report = JSON.parse(await fs.readFile(await (await ready).path(), 'utf8'));
-    assert.equal(report.measurement.enclosure_name, 'replacement.bin');
-    assert.equal(report.measurement.observed_sha256, hash('abc\n'));
-    assert.equal(report.measurement.values_agree, false);
-  } finally {
-    await browser.close();
-  }
-});
+for (const outcome of ['read failure', 'successful digest']) {
+  test('file replacement preserves the new comparison after an earlier ' + outcome, async () => {
+    const folder = path.join(__dirname, '../docs/north-quay/nq-01');
+    const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+    try {
+      const page = await browser.newPage({ offline: true });
+      await page.addInitScript(outcome => {
+        const hold = () => new Promise(resolve => { window.releaseOriginal = resolve; });
+        const read = File.prototype.arrayBuffer;
+        File.prototype.arrayBuffer = async function () {
+          if (outcome === 'read failure' && this.name === 'original.bin') {
+            await hold();
+            throw new Error('The earlier read failed.');
+          }
+          return read.call(this);
+        };
+        const digest = crypto.subtle.digest.bind(crypto.subtle);
+        crypto.subtle.digest = async (algorithm, bytes) => {
+          const result = await digest(algorithm, bytes);
+          if (outcome === 'successful digest' && bytes.byteLength === 3) await hold();
+          return result;
+        };
+      }, outcome);
+      await page.goto(pathToFileURL(path.join(folder, 'worksheet.html')).href);
+      const enclosure = page.locator('#enclosure');
+      await enclosure.setInputFiles({ name: 'original.bin', mimeType: 'application/octet-stream', buffer: Buffer.from('abc') });
+      await page.locator('#reference').setInputFiles(path.join(folder, 'reference.json'));
+      await page.locator('#calculate').click();
+      await page.waitForFunction(() => typeof window.releaseOriginal === 'function');
+      await enclosure.setInputFiles({ name: 'replacement.bin', mimeType: 'application/octet-stream', buffer: Buffer.from('abc\n') });
+      await page.locator('#calculate').click();
+      await page.locator('#assessment').waitFor();
+      await page.evaluate(async () => {
+        window.releaseOriginal();
+        // Let the resumed calculation finish its promise callbacks before inspecting the worksheet.
+        await new Promise(resolve => setTimeout(resolve, 0));
+      });
+      assert.equal(await page.locator('#values dt').count(), 6);
+      assert.equal(await page.locator('#status').innerText(), 'Comparison recorded for the selected files.');
+      assert.equal(await page.locator('#calculate').isDisabled(), true);
+      await page.locator('#finding').selectOption('REFUTED_IN_SCOPE');
+      await page.locator('#reason').fill('The replacement file includes an extra newline.');
+      const ready = page.waitForEvent('download');
+      await page.locator('#save').click();
+      const report = JSON.parse(await fs.readFile(await (await ready).path(), 'utf8'));
+      assert.equal(report.measurement.enclosure_name, 'replacement.bin');
+      assert.equal(report.measurement.observed_sha256, hash('abc\n'));
+      assert.equal(report.measurement.values_agree, false);
+    } finally {
+      await browser.close();
+    }
+  });
+}
 
 test('the follow-up briefing supplies different bytes and a sender-only reference', async () => {
   const { fileURLToPath } = require('node:url');
