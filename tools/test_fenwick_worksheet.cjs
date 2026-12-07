@@ -26,11 +26,26 @@ test('route coverage counts first specimens and uses the instant of inspection',
       await page.locator('[name=evidence]').first().check();
       await page.locator('#reason').fill('Count distinct first specimens within the commissioned trial.');
       await page.locator('#submit-review').click();
+      // Inspection of another route changes the handoff context and requires a fresh submission.
+      const route = 'North-connected';
+      await page.locator('[data-route="' + route + '"]').click();
+      assert.equal(await page.locator('#save-review').isVisible(), false);
+      await page.locator('#submit-review').click();
       const ready = page.waitForEvent('download');
       await page.locator('#save-review').click();
       const download = await ready;
       const result = JSON.parse(await fs.readFile(await download.path(), 'utf8'));
+      const packet = JSON.parse(await fs.readFile(path.join(folder, 'packets', id.toLowerCase(), 'record.json'), 'utf8'));
+      assert.deepEqual(result.source_record, packet);
+      assert.equal(result.attempts, 2);
+      assert.equal(result.first_submission.route_last_inspected, 'South-fallback');
+      assert.equal(result.latest_submission.route_last_inspected, route);
+      assert.equal(result.latest_submission.finding, finding);
       assert.equal(result.reference_finding, finding);
+      assert.equal(result.decision_owner, packet.owner);
+      for (const decision of ['exception_closure', 'containment_retirement', 'release_authorization']) {
+        assert.equal(result[decision], null, id + ' ' + decision);
+      }
       assert.equal(result.route_coverage.filter(route => route.evidence_ids.length).length, covered);
       if (id === 'FD-04') {
         const south = result.route_coverage.filter(route => route.route.startsWith('South'));
