@@ -45,6 +45,29 @@ class MatchingControls(unittest.TestCase):
             }
             self.assertEqual(check(partial)["finding"], expected[frozenset(can_assign)])
 
+    def test_three_by_three_partial_table_counts(self):
+        # Compute the count for each complete table by choosing one entry per row.
+        # Only triples that use three different reviewer columns are assignments.
+        counts = {}
+        for cells in product(('eligible', 'excluded'), repeat=9):
+            choices = [[j for j in range(3) if cells[3*i+j] == 'eligible'] for i in range(3)]
+            counts[cells] = sum(len(set(triple)) == 3 for triple in product(*choices))
+
+        for cells in product(('eligible', 'excluded', 'pending'), repeat=9):
+            options = [('eligible', 'excluded') if cell == 'pending' else (cell,) for cell in cells]
+            possible_counts = [counts[completed] for completed in product(*options)]
+            low, high = min(possible_counts), max(possible_counts)
+            if low > 0:
+                expected = 'SUPPORTED_IN_SCOPE'
+            elif high == 0:
+                expected = 'REFUTED_IN_SCOPE'
+            else:
+                expected = 'NOT_IDENTIFIED_IN_SCOPE'
+            result = check(record([list(cells[i:i+3]) for i in (0, 3, 6)]))
+            self.assertEqual(result['all_pending_excluded']['distinct_full_assignments'], low, cells)
+            self.assertEqual(result['all_pending_eligible']['distinct_full_assignments'], high, cells)
+            self.assertEqual(result['finding'], expected, cells)
+
     def test_empty_assignment_and_capacity(self):
         self.assertEqual(check(record([]))["all_pending_excluded"]["distinct_full_assignments"], 1)
         two_papers_one_reviewer = record([["eligible"], ["eligible"]])
