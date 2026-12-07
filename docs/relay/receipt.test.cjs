@@ -42,17 +42,39 @@ test('A failed boot cannot do work. Retry keeps both records under the same pare
   assert.equal(engine.view(engine.decide(challenged,'retry-b2',catalog)).boots.at(-1),'b2-02');
 });
 
-test('Pause has no hidden transition and an open checkpoint cannot be sealed',async()=>{
-  const open=run(route.slice(0,3)),paused=engine.decide(open,'pause',catalog);
-  const view=engine.view(paused);
-  assert.equal(view.stage,'branch-b');assert.deepEqual(view.choices.map(c=>c.id),['resume']);
-  assert.throws(()=>engine.decide(paused,'boot-b',catalog));
-  await assert.rejects(engine.seal(paused,catalog));
-  const resumed=engine.decide(paused,'resume',catalog);
-  assert.equal(engine.view(resumed).paused,false);
-  assert.equal(engine.view(resumed).stage,'branch-b');
-  const receipt=await engine.seal(route.slice(3).reduce((r,id)=>engine.decide(r,id,catalog),resumed),catalog);
-  assert.equal((await verifier.verify(receipt,catalog)).ok,true);
+test('the reader can pause and resume every active checkpoint before sealing the handoff', async () => {
+  let receipt = engine.start(catalog);
+  const stages = new Set();
+  for (const choice of route) {
+    const before = engine.view(receipt);
+    stages.add(before.stage);
+    if (before.stage === 'commission') {
+      assert.throws(() => engine.decide(receipt, 'pause', catalog));
+    } else {
+      const paused = engine.decide(receipt, 'pause', catalog);
+      const held = engine.view(paused);
+      assert.equal(held.stage, before.stage);
+      assert.equal(held.paused, true);
+      assert.deepEqual(held.choices.map(item => item.id), ['resume']);
+      await assert.rejects(engine.seal(paused, catalog));
+      for (const id of Object.keys(rules.choices).filter(id => id !== 'resume')) {
+        assert.throws(() => engine.decide(paused, id, catalog), before.stage + ': ' + id);
+      }
+      receipt = engine.decide(paused, 'resume', catalog);
+      const resumed = engine.view(receipt);
+      for (const key of ['stage', 'paused', 'choices', 'boots', 'calibrations', 'outcome']) {
+        assert.deepEqual(resumed[key], before[key], before.stage + ': ' + key);
+      }
+    }
+    receipt = engine.decide(receipt, choice, catalog);
+  }
+  stages.add(engine.view(receipt).stage);
+  assert.deepEqual(stages, new Set(Object.keys(rules.states)));
+  assert.throws(() => engine.decide(receipt, 'pause', catalog));
+  const verified = await verifier.verify(await engine.seal(receipt, catalog), catalog);
+  assert.ok(verified.ok, verified.errors.join(' '));
+  assert.equal(verified.decisions, route.length + 2 * (stages.size - 2));
+  assert.deepEqual(verified.outcome, final.disposition);
 });
 
 test('Both directions of challenge and the non-discriminating control remain in the disclosure trail',()=>{
