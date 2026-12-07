@@ -5,6 +5,7 @@ from datetime import datetime
 from html.parser import HTMLParser
 from hashlib import sha256
 import json
+import re
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -31,7 +32,10 @@ def instant(text):
     value = datetime.fromisoformat(text.replace('Z', '+00:00'))
     if value.tzinfo is None:
         raise ValueError('Trial times require a timezone.')
-    return value
+    # datetime retains six fractional digits. Compare any remaining digits exactly.
+    fraction = re.search(r'[T ]\d{2}:\d{2}:\d{2}[.,](\d+)', text)
+    remainder = fraction[1][6:].rstrip('0') if fraction else ''
+    return value, remainder
 
 
 def inspect_sources(base):

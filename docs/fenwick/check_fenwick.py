@@ -8,6 +8,7 @@ the four routes and the scope of T-17. This checker assesses that commission.
 import argparse
 import csv
 import json
+import re
 from datetime import datetime, timezone
 from hashlib import sha256
 from pathlib import Path
@@ -24,7 +25,10 @@ def instant(value):
     timestamp = datetime.fromisoformat(value.replace('Z', '+00:00'))
     if timestamp.tzinfo is None:
         raise ValueError('Timestamp must include its timezone.')
-    return timestamp.astimezone(timezone.utc)
+    # datetime retains six fractional digits. Compare any remaining digits exactly.
+    fraction = re.search(r'[T ]\d{2}:\d{2}:\d{2}[.,](\d+)', value)
+    remainder = fraction[1][6:].rstrip('0') if fraction else ''
+    return timestamp.astimezone(timezone.utc), remainder
 
 
 def ensure_scope(record):

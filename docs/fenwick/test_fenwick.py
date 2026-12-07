@@ -57,6 +57,8 @@ class TrialControls(unittest.TestCase):
         for when, separate_failure, finding, conflicts in [
             ('2026-12-03T11:00:00Z', False, 'UNRESOLVED', 1),
             ('2026-12-03T11:00:01Z', False, 'SUPPORTED_IN_SCOPE', 0),
+            ('2026-12-03T12:00:00.000000001+01:00', False, 'SUPPORTED_IN_SCOPE', 0),
+            ('2026-12-03T12:00:00.000000000+01:00', False, 'UNRESOLVED', 1),
             ('2026-12-03T11:00:00Z', True, 'REFUTED_IN_SCOPE', 1),
         ]:
             record = json.loads(path.read_bytes())

@@ -5,19 +5,24 @@
   const routeKey=r=>r.desk+'-'+r.mode;
   const trialStart=instant(q.trial_start), cutoff=instant(q.cutoff);
   function instant(text){
-    if (!/(?:Z|[+-]\d{2}:\d{2})$/i.test(text)) return NaN;
-    // Date.parse keeps milliseconds. Retain microseconds to match the packet checker.
+    if (!/(?:Z|[+-]\d{2}:\d{2})$/i.test(text)) return null;
+    const millis = Date.parse(text);
+    if (!Number.isFinite(millis)) return null;
+    // Date.parse retains three fractional digits. The rest break ties within a millisecond.
     const fraction = text.match(/\.(\d+)(?:Z|[+-]\d{2}:\d{2})$/i);
-    const remainder = fraction ? fraction[1].padEnd(6, '0').slice(3, 6) : '0';
-    return Date.parse(text) * 1000 + Number(remainder);
+    const remainder = fraction ? fraction[1].slice(3).replace(/0+$/, '') : '';
+    return {millis, remainder};
+  }
+  function atOrBefore(a, b){
+    return a.millis < b.millis || (a.millis === b.millis && a.remainder <= b.remainder);
   }
   function inWindow(text){
     const time=instant(text);
-    return time>=trialStart && time<=cutoff;
+    return time && trialStart && cutoff && atOrBefore(trialStart,time) && atOrBefore(time,cutoff);
   }
   function utcLabel(text){
     const time=instant(text);
-    return Number.isFinite(time) ? new Date(Math.floor(time / 1000)).toISOString().slice(11,16)+' UTC' : 'Time unavailable';
+    return time ? new Date(time.millis).toISOString().slice(11,16)+' UTC' : 'Time unavailable';
   }
   function firstEvidence(route){
     return q.observations.filter(o=>o.desk===route.desk && o.mode===route.mode && o.stage==='first' && o.specimen_id===route.first_specimen_id && o.trial===q.trial && o.configuration===q.configuration && inWindow(o.inspected_at));
