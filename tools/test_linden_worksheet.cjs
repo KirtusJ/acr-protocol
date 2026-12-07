@@ -118,3 +118,30 @@ test('the workload-mix answer key agrees with the four issued rows', async () =>
     await browser.close();
   }
 });
+
+test('the source table and the calculator use the issued register in each Linden case', async () => {
+  const folder = path.join(__dirname, '../docs/linden');
+  const browser = await chromium.launch({ channel: process.env.CHROMIUM_CHANNEL || undefined });
+  try {
+    const page = await browser.newPage({ offline: true });
+    for (const slug of ['ls-01', 'ls-02', 'ls-03', 'ls-04']) {
+      const file = slug === 'ls-01' ? 'index.html' : slug + '.html';
+      const register = JSON.parse(await fs.readFile(path.join(folder, 'packets', slug, 'record.json'), 'utf8'));
+      await page.goto(pathToFileURL(path.join(folder, file)).href);
+      assert.deepEqual(JSON.parse(await page.locator('#case-record').textContent()), register);
+      const table = page.getByRole('table', { name: 'Admitted aggregate counts \u00b7 ' + register.case, exact: true });
+      assert.ok(await table.isVisible());
+      assert.deepEqual(await table.getByRole('columnheader').allInnerTexts(),
+        ['Source row', 'Month', 'Class', 'Eligible', 'On time', 'Late', 'Unknown']);
+      const actual = await table.locator('tbody tr').evaluateAll(rows =>
+        rows.map(row => [...row.cells].map(cell => cell.innerText)));
+      const expected = register.rows.map(row => [
+        row.row_id, row.period, row.stratum[0].toUpperCase() + row.stratum.slice(1),
+        ...[row.eligible, row.on_time, row.late, row.unknown].map(String),
+      ]);
+      assert.deepEqual(actual, expected, slug);
+    }
+  } finally {
+    await browser.close();
+  }
+});
