@@ -1,0 +1,32 @@
+name: Verify Relay Core exercise
+on:
+  push:
+    paths:
+      - 'docs/relay/**'
+      - 'tools/test_relay_selections.cjs'
+      - '.github/workflows/verify-relay.yml'
+  pull_request:
+    paths:
+      - 'docs/relay/**'
+      - 'tools/test_relay_selections.cjs'
+      - '.github/workflows/verify-relay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node docs/relay/check-delivery.cjs
+      - run: node --test docs/relay/receipt.test.cjs
+      - name: Install browser runner
+        run: |
+          npm install --prefix "$RUNNER_TEMP/relay" --no-save playwright@1.55.1
+          "$RUNNER_TEMP/relay/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/relay/node_modules" >> "$GITHUB_ENV"
+      - run: node docs/relay/react/check.cjs
+      - run: node --test tools/test_relay_selections.cjs
