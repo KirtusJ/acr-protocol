@@ -57,6 +57,9 @@ test('route coverage counts first specimens and uses the instant of inspection',
     const url = pathToFileURL(path.join(folder, 'fd-01.html')).href;
     for (const [time, covered, shown] of [
       ['2026-12-03T12:00:00+01:00', 4, '11:00 UTC'],
+      ['2026-12-03T12:00:00.000000+01:00', 4, '11:00 UTC'],
+      ['2026-12-03T12:00:00.000001+01:00', 3, null],
+      ['2026-12-03T10:59:59.999999Z', 4, '10:59 UTC'],
       ['2026-12-03T10:15:00+01:00', 3, null],
     ]) {
       const variation = await browser.newPage({ offline: true });

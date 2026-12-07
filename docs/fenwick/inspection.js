@@ -3,9 +3,13 @@
   const get=id=>document.getElementById(id);
   const q=JSON.parse(get('case-record').textContent);
   const routeKey=r=>r.desk+'-'+r.mode;
-  const trialStart=Date.parse(q.trial_start), cutoff=Date.parse(q.cutoff);
+  const trialStart=instant(q.trial_start), cutoff=instant(q.cutoff);
   function instant(text){
-    return /(?:Z|[+-]\d{2}:\d{2})$/i.test(text) ? Date.parse(text) : NaN;
+    if (!/(?:Z|[+-]\d{2}:\d{2})$/i.test(text)) return NaN;
+    // Date.parse keeps milliseconds. Retain microseconds to match the packet checker.
+    const fraction = text.match(/\.(\d+)(?:Z|[+-]\d{2}:\d{2})$/i);
+    const remainder = fraction ? fraction[1].padEnd(6, '0').slice(3, 6) : '0';
+    return Date.parse(text) * 1000 + Number(remainder);
   }
   function inWindow(text){
     const time=instant(text);
@@ -13,7 +17,7 @@
   }
   function utcLabel(text){
     const time=instant(text);
-    return Number.isFinite(time) ? new Date(time).toISOString().slice(11,16)+' UTC' : 'Time unavailable';
+    return Number.isFinite(time) ? new Date(Math.floor(time / 1000)).toISOString().slice(11,16)+' UTC' : 'Time unavailable';
   }
   function firstEvidence(route){
     return q.observations.filter(o=>o.desk===route.desk && o.mode===route.mode && o.stage==='first' && o.specimen_id===route.first_specimen_id && o.trial===q.trial && o.configuration===q.configuration && inWindow(o.inspected_at));
