@@ -4,11 +4,13 @@ on:
     paths:
       - 'docs/relay/**'
       - 'tools/test_relay_selections.cjs'
+      - 'tools/verify_relay_archive.py'
       - '.github/workflows/verify-relay.yml'
   pull_request:
     paths:
       - 'docs/relay/**'
       - 'tools/test_relay_selections.cjs'
+      - 'tools/verify_relay_archive.py'
       - '.github/workflows/verify-relay.yml'
   workflow_dispatch:
 permissions:
@@ -21,6 +23,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - run: python3 tools/verify_relay_archive.py
       - run: node docs/relay/check-delivery.cjs
       - run: node --test docs/relay/receipt.test.cjs
       - name: Install browser runner
